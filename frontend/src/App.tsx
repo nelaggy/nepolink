@@ -1,39 +1,130 @@
-import { Users } from 'lucide-react'
+import { useEffect, useState } from 'react'
+import { resetDemoState } from './api/client'
+import { Navbar, type NavTab } from './components/Navbar'
+import { AuthProvider, useAuth } from './context/AuthContext'
+import { InspectorProvider, useInspector } from './context/InspectorContext'
+import { FeedPage } from './pages/FeedPage'
+import { GraphPage } from './pages/GraphPage'
+import { HoneypotPage } from './pages/HoneypotPage'
+import { JobsPage } from './pages/JobsPage'
+import { ProfilePage } from './pages/ProfilePage'
 
-function App() {
+function AppShell() {
+  const { activeAccount, activeAccountId, refreshAccounts } = useAuth()
+  const { isInspector } = useInspector()
+
+  const [activeTab, setActiveTab] = useState<NavTab>('feed')
+  const [inspectedProfileId, setInspectedProfileId] = useState<string | undefined>(undefined)
+  const [refreshKey, setRefreshKey] = useState(0)
+  const [resetting, setResetting] = useState(false)
+
+  const isOperative = Boolean(activeAccount?.is_operative)
+
+  useEffect(() => {
+    setInspectedProfileId(undefined)
+  }, [activeAccountId])
+
+  useEffect(() => {
+    if (activeTab === 'honeypot' && !isOperative) {
+      setActiveTab('feed')
+    } else if (activeTab === 'graph' && !isInspector) {
+      setActiveTab('feed')
+    }
+  }, [activeTab, isOperative, isInspector])
+
+  const effectiveTab: NavTab =
+    activeTab === 'honeypot' && !isOperative
+      ? 'feed'
+      : activeTab === 'graph' && !isInspector
+        ? 'feed'
+        : activeTab
+
+  function handleSelectTab(tab: NavTab) {
+    if (tab === 'profile') {
+      setInspectedProfileId(undefined)
+    }
+    setActiveTab(tab)
+  }
+
+  function handleOpenProfile(userId: string) {
+    setInspectedProfileId(userId)
+    setActiveTab('profile')
+  }
+
+  async function handleResetDemo() {
+    setResetting(true)
+    try {
+      await resetDemoState()
+      await refreshAccounts()
+      setRefreshKey((k) => k + 1)
+    } catch {
+      // Ignore if reset endpoint is unavailable
+    } finally {
+      setResetting(false)
+    }
+  }
+
   return (
     <div className="min-h-screen flex flex-col bg-[#f8f7f4] text-slate-900">
-      <header className="border-b border-slate-200 bg-white">
-        <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
-          <div className="flex items-center gap-2.5">
-            <div className="flex h-8 w-8 items-center justify-center rounded-md bg-slate-900 text-amber-300">
-              <Users className="h-4 w-4" aria-hidden="true" />
-            </div>
-            <h1 className="text-xl font-semibold tracking-tight text-slate-900">
-              NepoLink
-            </h1>
-          </div>
-          <span className="text-xs font-medium uppercase tracking-wider text-slate-500">
-            Professional Network
-          </span>
-        </div>
-      </header>
+      <Navbar activeTab={effectiveTab} onSelectTab={handleSelectTab} />
 
-      <main className="mx-auto flex w-full max-w-5xl flex-1 items-center justify-center px-6 py-12">
-        <div className="w-full max-w-lg rounded-xl border border-slate-200 bg-white p-8 shadow-sm">
-          <h2 className="text-lg font-semibold text-slate-900">
-            It&apos;s not what you know. It&apos;s who you know.
-          </h2>
-          <p className="mt-2 text-sm text-slate-600">
-            No skills section. No endorsements. Just meaningful relationships.
-          </p>
+      {isInspector && (
+        <div className="border-b border-emerald-500/30 bg-slate-900/95 text-slate-100 backdrop-blur">
+          <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-2 font-mono text-xs sm:px-6">
+            <div className="flex items-center gap-2 text-emerald-300">
+              <span className="inline-block h-2 w-2 rounded-full bg-emerald-400" aria-hidden="true" />
+              <span className="font-semibold tracking-wider">
+                INSPECTOR MODE ACTIVE — EXPOSING HIDDEN MACHINERY
+              </span>
+            </div>
+            <div className="flex items-center gap-3 text-slate-400">
+              <span>Ctrl/Cmd + Shift + I to toggle</span>
+              <button
+                type="button"
+                disabled={resetting}
+                onClick={() => void handleResetDemo()}
+                className="inline-flex items-center gap-1 rounded border border-slate-700 bg-slate-800 px-2 py-0.5 text-[11px] text-slate-200 hover:border-slate-500 hover:text-white disabled:opacity-50"
+              >
+                <span>{resetting ? 'Resetting…' : 'Reset Demo'}</span>
+              </button>
+            </div>
+          </div>
         </div>
+      )}
+
+      <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:px-6">
+        {effectiveTab === 'feed' && (
+          <FeedPage refreshKey={refreshKey} onOpenProfile={handleOpenProfile} />
+        )}
+        {effectiveTab === 'jobs' && <JobsPage refreshKey={refreshKey} />}
+        {effectiveTab === 'profile' && (
+          <ProfilePage
+            profileId={inspectedProfileId}
+            refreshKey={refreshKey}
+            onBackToOwnProfile={() => setInspectedProfileId(undefined)}
+            onOpenProfile={handleOpenProfile}
+          />
+        )}
+        {effectiveTab === 'honeypot' && isOperative && (
+          <HoneypotPage refreshKey={refreshKey} />
+        )}
+        {effectiveTab === 'graph' && isInspector && <GraphPage refreshKey={refreshKey} />}
       </main>
 
       <footer className="border-t border-slate-200 bg-white py-4 text-center text-xs text-slate-400">
         There are no scores here. We would never.
       </footer>
     </div>
+  )
+}
+
+function App() {
+  return (
+    <InspectorProvider>
+      <AuthProvider>
+        <AppShell />
+      </AuthProvider>
+    </InspectorProvider>
   )
 }
 
