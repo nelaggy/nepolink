@@ -4,9 +4,12 @@ from __future__ import annotations
 
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
+from pathlib import Path
 
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
 from app.config import CORS_ORIGINS, SEED
 from app.routers import accounts, feed, honeypot, inspector, jobs, messages, profiles
@@ -52,6 +55,27 @@ def create_app() -> FastAPI:
     application.include_router(honeypot.router)
     application.include_router(inspector.router)
     application.include_router(messages.router)
+
+    # Serve built React SPA when packaged for single-container deployment (e.g., Cloud Run).
+    static_dir = Path(__file__).resolve().parent.parent / "static"
+    index_html = static_dir / "index.html"
+    if index_html.is_file():
+        assets_dir = static_dir / "assets"
+        if assets_dir.is_dir():
+            application.mount("/assets", StaticFiles(directory=assets_dir), name="assets")
+
+        @application.get("/{full_path:path}", include_in_schema=False)
+        def serve_spa(full_path: str) -> FileResponse:
+            if full_path.startswith("api/") or full_path == "api":
+                raise HTTPException(status_code=404, detail="Not found")
+            candidate = (static_dir / full_path).resolve()
+            if (
+                full_path
+                and candidate.is_file()
+                and static_dir.resolve() in candidate.parents
+            ):
+                return FileResponse(candidate)
+            return FileResponse(index_html)
 
     return application
 

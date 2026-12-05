@@ -1,0 +1,19 @@
+.git
+.jj
+.gitignore
+.DS_Store
+README.md
+PLAN.md
+docs/
+
+# Python
+backend/.venv
+backend/.pytest_cache
+backend/tests
+**/__pycache__
+**/*.py[cod]
+
+# Frontend
+frontend/node_modules
+frontend/dist
+frontend/src/__tests__
