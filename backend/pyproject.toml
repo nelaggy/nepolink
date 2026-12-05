@@ -1,0 +1,22 @@
+[project]
+name = "nepolink-backend"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.165.1",
+    "google-genai>=3.7.0",
+    "networkx>=3.6.1",
+    "numpy>=2.4.6",
+    "pydantic>=2",
+    "uvicorn[standard]>=0.55.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
