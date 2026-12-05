@@ -221,7 +221,7 @@ def _build_employee_specs() -> dict[str, list[_EmployeeSpec]]:
             _EmployeeSpec("usr_apex_ic1_sales", "Hailey Novak", "Sales Development Rep", 1, "Sales", "Enterprise", "usr_apex_mgr_sales"),
         ],
         "comp_meridian": [
-            _EmployeeSpec("usr_meridian_ceo", "Jenson Hwang", "Co-Founder & CEO", 6, "Executive", "Executive", None),
+            _EmployeeSpec("usr_meridian_ceo", "Jenson Wong", "Co-Founder & CEO", 6, "Executive", "Executive", None),
             _EmployeeSpec("usr_meridian_vp_res", "Kieran Walsh", "VP Research", 5, "Research", "Foundation Models", "usr_meridian_ceo"),
             _EmployeeSpec("usr_meridian_vp_inf", "Camille Laurent", "VP Infrastructure", 5, "Engineering", "Training Infra", "usr_meridian_ceo"),
             _EmployeeSpec("usr_priya_nair", "Priya Nair", "Director of Applied AI", 4, "Research", "Alignment & Eval", "usr_meridian_vp_res"),

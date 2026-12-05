@@ -33,9 +33,9 @@ export function buildDefaultCoverInMail(target: HoneypotTarget): string {
   const firstName = target.name.trim().split(/\s+/)[0] || target.name
   if (
     target.executive_id === 'usr_meridian_ceo' ||
-    target.name.toLowerCase().includes('jenson hwang')
+    target.name.toLowerCase().includes('jenson wong')
   ) {
-    return "Hi Jenson — loved the keynote (and the leather jacket). GigaSpeed Singapore is spinning up 40,000 rack-scale GPUs and I'd love to discuss export-compliant cluster allocation over dinner in Taipei next week."
+    return "Hi Jenson — loved the keynote (and the leather jacket). Fellow Wong (no relation!) — GigaSpeed Singapore is spinning up 40,000 rack-scale GPUs and I'd love to discuss export-compliant cluster allocation over dinner in Taipei next week."
   }
   if (
     target.executive_id === 'usr_dave_miller' ||
@@ -48,6 +48,6 @@ export function buildDefaultCoverInMail(target: HoneypotTarget): string {
 
 export function getSwitchPersonaHint(executiveName: string): string {
   const lower = executiveName.toLowerCase()
-  const isMaleHero = lower.includes('dave miller') || lower.includes('jenson hwang')
+  const isMaleHero = lower.includes('dave miller') || lower.includes('jenson wong')
   return `Switch to ${executiveName} in the top bar to see ${isMaleHero ? 'his' : 'their'} side of this conversation.`
 }

@@ -93,8 +93,8 @@ def _build_cover_opener(op: User, exec_user: User, state: WorldState) -> str:
     if exec_user.id == "usr_meridian_ceo":
         return (
             f"Hi {first_name} — loved the keynote (and the leather jacket). "
-            f"GigaSpeed Singapore is spinning up 40,000 rack-scale GPUs and I'd love to discuss "
-            f"export-compliant cluster allocation over dinner in Taipei next week."
+            f"Fellow Wong (no relation!) — GigaSpeed Singapore is spinning up 40,000 rack-scale GPUs "
+            f"and I'd love to discuss export-compliant cluster allocation over dinner in Taipei next week."
         )
 
     if exec_user.id == "usr_dave_miller":
@@ -138,8 +138,8 @@ def _build_executive_reply(
     if exec_user.id == "usr_meridian_ceo":
         return (
             f"Hi {first_name} — loved the keynote (and the leather jacket). "
-            f"GigaSpeed Singapore is spinning up 40,000 rack-scale GPUs and I'd love to discuss "
-            f"export-compliant cluster allocation over dinner in Taipei next week."
+            f"Fellow Wong (no relation!) — GigaSpeed Singapore is spinning up 40,000 rack-scale GPUs "
+            f"and I'd love to discuss export-compliant cluster allocation over dinner in Taipei next week."
         )
 
     if exec_user.id == "usr_dave_miller":
