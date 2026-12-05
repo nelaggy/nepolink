@@ -1,18 +1,25 @@
-import { Award } from 'lucide-react'
+import { ShieldCheck } from 'lucide-react'
 
-interface CertifiedNepoBadgeProps {
+export interface CertifiedNepoBadgeProps {
   compact?: boolean
+  className?: string
 }
 
-export function CertifiedNepoBadge({ compact = false }: CertifiedNepoBadgeProps) {
+export function CertifiedNepoBadge({
+  compact = false,
+  className = '',
+}: CertifiedNepoBadgeProps) {
   return (
     <span
-      className={`inline-flex items-center gap-1 rounded-full border border-amber-400/90 bg-gradient-to-r from-amber-50 via-yellow-50 to-rose-50 font-semibold text-rose-900 shadow-xs ${
-        compact ? 'px-2 py-0.5 text-[11px]' : 'px-2.5 py-1 text-xs'
-      }`}
+      className={`inline-flex items-center gap-1 font-medium text-[#8a4b08] ${
+        compact ? 'text-[11px]' : 'text-xs'
+      } ${className}`}
       title="Mutually verified family connection"
     >
-      <Award className={compact ? 'h-3 w-3 text-amber-600' : 'h-3.5 w-3.5 text-amber-600'} aria-hidden="true" />
+      <ShieldCheck
+        className={`${compact ? 'h-3.5 w-3.5' : 'h-4 w-4'} shrink-0 fill-amber-100 text-[#b45309]`}
+        aria-hidden="true"
+      />
       <span>Certified Nepo</span>
     </span>
   )

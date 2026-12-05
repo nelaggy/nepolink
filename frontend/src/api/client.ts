@@ -65,6 +65,74 @@ export interface FeedResponse {
   rot_nudges: RotNudge[]
 }
 
+export interface CreateFeedPostRequest {
+  author_id: string
+  content: string
+}
+
+export interface ChatMessage {
+  id: string
+  sender_id: string
+  sender_name: string
+  recipient_id: string
+  content: string
+  timestamp: string
+}
+
+export interface MessageThreadSummary {
+  edge_id: string
+  partner_id: string
+  partner_name: string
+  partner_title: string
+  partner_company: string | null
+  relationship_label: string
+  last_message_preview: string
+  last_message_at: string | null
+  message_count: number
+  is_rotting: boolean
+  is_verified_family: boolean
+  edge_strength?: number
+  fam_factor?: number
+  sentiment_polarity?: number
+  formality_a_to_b?: number
+  formality_b_to_a?: number
+  reciprocity_ratio?: number
+}
+
+export interface MessageThreadsResponse {
+  user_id: string
+  threads: MessageThreadSummary[]
+}
+
+export interface MessageThreadDetailResponse {
+  edge_id: string
+  user_id: string
+  partner_id: string
+  partner_name: string
+  partner_title: string
+  partner_company: string | null
+  relationship_label: string
+  is_rotting: boolean
+  is_verified_family: boolean
+  messages: ChatMessage[]
+  edge_strength?: number
+  weight_breakdown?: EdgeWeightBreakdown | null
+}
+
+export interface SendMessageRequest {
+  sender_id: string
+  recipient_id: string
+  content: string
+}
+
+export interface SendMessageResponse {
+  edge_id: string
+  message: ChatMessage
+  is_rotting: boolean
+  edge_strength_before?: number
+  edge_strength_after?: number
+}
+
 export interface JobConnectionRef {
   id: string
   name: string
@@ -337,6 +405,51 @@ export function fetchAccounts(
 
 export function fetchFeed(userId: string, inspector = false): Promise<FeedResponse> {
   return requestJson<FeedResponse>(buildUrl('/api/feed', { user_id: userId }, inspector))
+}
+
+export function createFeedPost(
+  payload: CreateFeedPostRequest,
+  inspector = false
+): Promise<FeedPost> {
+  return requestJson<FeedPost>(buildUrl('/api/feed/posts', {}, inspector), {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload),
+  })
+}
+
+export function fetchMessageThreads(
+  userId: string,
+  inspector = false
+): Promise<MessageThreadsResponse> {
+  return requestJson<MessageThreadsResponse>(
+    buildUrl('/api/messages/threads', { user_id: userId }, inspector)
+  )
+}
+
+export function fetchThreadDetail(
+  edgeId: string,
+  userId: string,
+  inspector = false
+): Promise<MessageThreadDetailResponse> {
+  return requestJson<MessageThreadDetailResponse>(
+    buildUrl(
+      `/api/messages/threads/${encodeURIComponent(edgeId)}`,
+      { user_id: userId },
+      inspector
+    )
+  )
+}
+
+export function sendMessage(
+  payload: SendMessageRequest,
+  inspector = false
+): Promise<SendMessageResponse> {
+  return requestJson<SendMessageResponse>(buildUrl('/api/messages/send', {}, inspector), {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload),
+  })
 }
 
 export function fetchJobs(userId: string, inspector = false): Promise<JobsResponse> {
