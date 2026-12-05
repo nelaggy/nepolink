@@ -173,10 +173,10 @@ def test_inspector_mode_exposes_exact_telemetry_on_all_endpoints(readonly_client
     accounts = {a["id"]: a for a in acc_resp.json()["accounts"]}
     assert isinstance(accounts["usr_chloe_vance"]["nepo_score"], float)
     assert accounts["usr_chloe_vance"]["elo"] is None
-    assert isinstance(accounts["usr_elena_rostova"]["nepo_score"], float)
-    assert isinstance(accounts["usr_elena_rostova"]["elo"], float)
-    assert isinstance(accounts["usr_dave_miller"]["nepo_score"], float)
-    assert isinstance(accounts["usr_dave_miller"]["elo"], float)
+    assert isinstance(accounts["usr_op_viktor"]["nepo_score"], float)
+    assert isinstance(accounts["usr_op_viktor"]["elo"], float)
+    assert isinstance(accounts["usr_meridian_ceo"]["nepo_score"], float)
+    assert isinstance(accounts["usr_meridian_ceo"]["elo"], float)
 
     # 2) /api/feed?user_id=usr_chloe_vance&inspector=1
     feed_resp = readonly_client.get("/api/feed?user_id=usr_chloe_vance&inspector=1")
@@ -283,27 +283,27 @@ def test_honeypot_approach_blocks_industry_mismatch(fresh_client: TestClient) ->
 
 
 def test_accounts_returns_three_hero_demo_personas(readonly_client: TestClient) -> None:
-    """GET /api/accounts includes Chloe Vance, Elena Rostova, and Dave Miller with flags."""
+    """GET /api/accounts includes Chloe Vance, Alicia Wong, and Jenson Wong with flags."""
     resp = readonly_client.get("/api/accounts")
     assert resp.status_code == 200
     accounts = {a["id"]: a for a in resp.json()["accounts"]}
 
-    assert {"usr_chloe_vance", "usr_elena_rostova", "usr_dave_miller"}.issubset(accounts.keys())
+    assert set(accounts.keys()) == {"usr_chloe_vance", "usr_op_viktor", "usr_meridian_ceo"}
 
     chloe = accounts["usr_chloe_vance"]
     assert chloe["name"] == "Chloe Vance"
     assert chloe["is_operative"] is False
     assert chloe["certified_nepo"] is True
 
-    elena = accounts["usr_elena_rostova"]
-    assert elena["name"] == "Elena Rostova"
-    assert elena["is_operative"] is True
-    assert elena["certified_nepo"] is False
+    alicia = accounts["usr_op_viktor"]
+    assert alicia["name"] == "Alicia Wong"
+    assert alicia["is_operative"] is True
+    assert alicia["certified_nepo"] is False
 
-    dave = accounts["usr_dave_miller"]
-    assert dave["name"] == "Dave Miller"
-    assert dave["is_operative"] is False
-    assert dave["company"] == "Apex Cloud"
+    jenson = accounts["usr_meridian_ceo"]
+    assert jenson["name"] == "Jenson Wong"
+    assert jenson["is_operative"] is False
+    assert jenson["company"] == "Meridian AI"
 
 
 def test_feed_orders_chloe_connections_above_strangers_and_nudges_priya(readonly_client: TestClient) -> None:

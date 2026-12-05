@@ -19,8 +19,6 @@ DEMO_HERO_IDS: tuple[str, ...] = (
     "usr_chloe_vance",
     "usr_op_viktor",
     "usr_meridian_ceo",
-    "usr_elena_rostova",
-    "usr_dave_miller",
 )
 
 
