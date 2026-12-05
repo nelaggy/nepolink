@@ -65,6 +65,7 @@ class NepoRankResult(BaseModel):
     global_pagerank: dict[str, float]
     certified_nepo: dict[str, bool]
     rotting_edges: dict[str, list[str]]
+    ego_mass_scale: float = 0.0
 
 
 def _clamp(value: float, low: float, high: float) -> float:
@@ -179,6 +180,7 @@ def _build_column_stochastic_matrix(adj: np.ndarray) -> tuple[np.ndarray, np.nda
 def compute_neporank(
     world: WorldData,
     thread_analysis: dict[str, Any] | None = None,
+    ego_mass_scale: float | None = None,
 ) -> NepoRankResult:
     """Compute 6-factor edge weights, PageRank scores, badges, and rot flags."""
     user_ids = [u.id for u in world.users]
@@ -373,9 +375,11 @@ def compute_neporank(
         raw_ego_mass[idx] = float(np.dot(ego_pr, global_pr_vec)) * math.sqrt(deg_w)
 
     max_ego = float(raw_ego_mass.max()) if n_users > 0 else 0.0
-    if max_ego > 0.0:
+    # Leave headroom above the initial top node so confirming new family ties visibly raises their NepoScore.
+    scale = ego_mass_scale if (ego_mass_scale is not None and ego_mass_scale > 0.0) else max_ego * 1.14
+    if scale > 0.0:
         nepo_scores = {
-            uid: round(_clamp(100.0 * float(raw_ego_mass[idx]) / max_ego, 0.0, 100.0), 4)
+            uid: round(_clamp(100.0 * float(raw_ego_mass[idx]) / scale, 0.0, 100.0), 4)
             for idx, uid in enumerate(user_ids)
         }
     else:
@@ -387,4 +391,5 @@ def compute_neporank(
         global_pagerank=global_pagerank,
         certified_nepo=certified_nepo,
         rotting_edges=rotting_edges,
+        ego_mass_scale=scale,
     )
