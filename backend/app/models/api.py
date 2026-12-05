@@ -311,6 +311,7 @@ class HoneypotApproachRequest(BaseModel):
 
     operative_id: str
     executive_id: str
+    message: str | None = None
 
 
 class HoneypotApproachPublicResponse(BaseModel):
@@ -320,6 +321,7 @@ class HoneypotApproachPublicResponse(BaseModel):
     executive_id: str
     outcome: MatchOutcome
     outcome_text: str
+    edge_id: str | None = None
 
 
 class HoneypotApproachInspectorResponse(HoneypotApproachPublicResponse):
