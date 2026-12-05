@@ -19,6 +19,7 @@ function AppShell() {
   const [inspectedProfileId, setInspectedProfileId] = useState<string | undefined>(undefined)
   const [searchQuery, setSearchQuery] = useState('')
   const [refreshKey, setRefreshKey] = useState(0)
+  const [messagesRefreshKey, setMessagesRefreshKey] = useState(0)
   const [resetting, setResetting] = useState(false)
 
   const [drawerPartnerId, setDrawerPartnerId] = useState<string | null>(null)
@@ -99,6 +100,10 @@ function AppShell() {
     setRefreshKey((k) => k + 1)
   }, [])
 
+  const handleApproachResolved = useCallback(() => {
+    setMessagesRefreshKey((k) => k + 1)
+  }, [])
+
   async function handleResetDemo() {
     setResetting(true)
     try {
@@ -167,7 +172,7 @@ function AppShell() {
         )}
         {effectiveTab === 'messaging' && (
           <MessagingPage
-            refreshKey={refreshKey}
+            refreshKey={refreshKey + messagesRefreshKey}
             initialPartnerId={messagingPartnerId}
             onOpenProfile={handleOpenProfile}
             onMessageSent={handleMessageSent}
@@ -180,10 +185,16 @@ function AppShell() {
             onBackToOwnProfile={() => setInspectedProfileId(undefined)}
             onOpenProfile={handleOpenProfile}
             onMessageUser={handleMessageUser}
+            onApproachResolved={handleApproachResolved}
           />
         )}
         {effectiveTab === 'honeypot' && isOperative && (
-          <HoneypotPage refreshKey={refreshKey} />
+          <HoneypotPage
+            refreshKey={refreshKey}
+            onOpenProfile={handleOpenProfile}
+            onMessageUser={handleMessageUser}
+            onApproachResolved={handleApproachResolved}
+          />
         )}
         {effectiveTab === 'graph' && isInspector && <GraphPage refreshKey={refreshKey} />}
       </main>
@@ -196,7 +207,7 @@ function AppShell() {
         onClosePartner={handleCloseDrawerPartner}
         onMessageSent={handleMessageSent}
         onOpenProfile={handleOpenProfile}
-        refreshKey={refreshKey}
+        refreshKey={refreshKey + messagesRefreshKey}
       />
 
       <footer className="border-t border-[#e0dfdc] bg-white py-4 text-center text-xs text-[#666666]">

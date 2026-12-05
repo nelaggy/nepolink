@@ -265,6 +265,7 @@ export interface MatchEvent {
 export interface HoneypotApproachRequest {
   operative_id: string
   executive_id: string
+  message?: string
 }
 
 export interface HoneypotApproachResponse {
@@ -272,6 +273,7 @@ export interface HoneypotApproachResponse {
   executive_id: string
   outcome: MatchOutcome
   outcome_text: string
+  edge_id?: string | null
   elo_delta_op?: number
   elo_delta_exec?: number
   k_used?: number
@@ -491,6 +493,27 @@ export function fetchHoneypotTargets(
   return requestJson<HoneypotTargetsResponse>(
     buildUrl('/api/honeypot/targets', { operative_id: operativeId }, inspector)
   )
+}
+
+export async function fetchHoneypotTargetForExecutive(
+  operativeId: string,
+  executiveId: string,
+  inspector = false
+): Promise<HoneypotTarget | null> {
+  try {
+    return await requestJson<HoneypotTarget>(
+      buildUrl(
+        `/api/honeypot/target/${encodeURIComponent(executiveId)}`,
+        { operative_id: operativeId },
+        inspector
+      )
+    )
+  } catch (err) {
+    if (err instanceof ApiError && err.status === 404) {
+      return null
+    }
+    throw err
+  }
 }
 
 export function executeHoneypotApproach(

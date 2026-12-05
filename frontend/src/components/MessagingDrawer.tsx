@@ -215,7 +215,7 @@ export function MessagingDrawer({
     return () => {
       cancelled = true
     }
-  }, [activeEdgeId, activeAccountId, isInspector])
+  }, [activeEdgeId, activeAccountId, isInspector, refreshKey])
 
   // Keep scrolled to latest message when history updates.
   const messageCount = threadDetail?.messages.length ?? 0

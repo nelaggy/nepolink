@@ -1,9 +1,13 @@
-import { ArrowLeft, Check, Send, ShieldCheck, X } from 'lucide-react'
+import { ArrowLeft, Check, MessageSquareText, Send, ShieldCheck, Sparkles, X } from 'lucide-react'
 import { useCallback, useEffect, useState } from 'react'
 import {
   confirmFamilyClaim,
+  executeHoneypotApproach,
+  fetchHoneypotTargetForExecutive,
   fetchProfile,
   type FamilyConfirmResponse,
+  type HoneypotApproachResponse,
+  type HoneypotTarget,
   type ProfileResponse,
 } from '../api/client'
 import { Avatar, CompanyLogo } from '../components/Avatar'
@@ -11,6 +15,11 @@ import { CertifiedNepoBadge } from '../components/CertifiedNepoBadge'
 import { useAuth } from '../context/AuthContext'
 import { useInspector } from '../context/InspectorContext'
 import { getUserBannerGradient } from '../utils/avatars'
+import {
+  buildDefaultCoverInMail,
+  getSwitchPersonaHint,
+  PROSPECT_META,
+} from '../utils/honeypot'
 
 export interface ProfilePageProps {
   profileId?: string
@@ -22,6 +31,7 @@ export interface ProfilePageProps {
     meta?: { name: string; title?: string; company?: string | null },
     draft?: string
   ) => void
+  onApproachResolved?: () => void
 }
 
 function formatFamFactor(factor: number): string {
@@ -38,16 +48,24 @@ export function ProfilePage({
   onBackToOwnProfile,
   onOpenProfile,
   onMessageUser,
+  onApproachResolved,
 }: ProfilePageProps) {
-  const { activeAccountId, refreshAccounts } = useAuth()
+  const { activeAccount, activeAccountId, refreshAccounts } = useAuth()
   const { isInspector } = useInspector()
   const targetId = profileId ?? activeAccountId
+  const isOperativeViewingOther =
+    Boolean(activeAccount?.is_operative) && targetId !== activeAccountId
 
   const [profile, setProfile] = useState<ProfileResponse | null>(null)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
   const [submittingEdgeId, setSubmittingEdgeId] = useState<string | null>(null)
   const [lastClaimOutcome, setLastClaimOutcome] = useState<FamilyConfirmResponse | null>(null)
+
+  const [honeypotTarget, setHoneypotTarget] = useState<HoneypotTarget | null>(null)
+  const [approaching, setApproaching] = useState(false)
+  const [approachError, setApproachError] = useState<string | null>(null)
+  const [approachOutcome, setApproachOutcome] = useState<HoneypotApproachResponse | null>(null)
 
   const loadProfile = useCallback(async () => {
     setLoading(true)
@@ -62,10 +80,59 @@ export function ProfilePage({
     }
   }, [targetId, activeAccountId, isInspector])
 
+  const loadHoneypotTarget = useCallback(async () => {
+    if (!isOperativeViewingOther) {
+      setHoneypotTarget(null)
+      return
+    }
+    try {
+      const data = await fetchHoneypotTargetForExecutive(
+        activeAccountId,
+        targetId,
+        isInspector
+      )
+      setHoneypotTarget(data)
+    } catch {
+      setHoneypotTarget(null)
+    }
+  }, [isOperativeViewingOther, activeAccountId, targetId, isInspector])
+
   useEffect(() => {
     setLastClaimOutcome(null)
     void loadProfile()
   }, [loadProfile, refreshKey])
+
+  useEffect(() => {
+    setApproachOutcome(null)
+    setApproachError(null)
+  }, [activeAccountId, targetId, refreshKey])
+
+  useEffect(() => {
+    void loadHoneypotTarget()
+  }, [loadHoneypotTarget, refreshKey])
+
+  async function handleApproachFromProfile() {
+    if (!isOperativeViewingOther || !honeypotTarget) return
+    setApproaching(true)
+    setApproachError(null)
+    try {
+      const outcome = await executeHoneypotApproach(
+        {
+          operative_id: activeAccountId,
+          executive_id: honeypotTarget.executive_id,
+          message: buildDefaultCoverInMail(honeypotTarget),
+        },
+        isInspector
+      )
+      setApproachOutcome(outcome)
+      onApproachResolved?.()
+      await Promise.all([loadHoneypotTarget(), refreshAccounts()])
+    } catch (err) {
+      setApproachError(err instanceof Error ? err.message : 'Approach failed')
+    } finally {
+      setApproaching(false)
+    }
+  }
 
   async function handleFamilyDecision(edgeId: string, confirm: boolean) {
     setSubmittingEdgeId(edgeId)
@@ -207,6 +274,156 @@ export function ProfilePage({
           )}
         </div>
       </section>
+
+      {/* Operative-only LinkedIn Premium gold Sales Navigator brief */}
+      {isOperativeViewingOther && honeypotTarget && (
+        <section
+          aria-label="Premium Target Brief"
+          className="overflow-hidden rounded-lg border border-[#e0dfdc] bg-white"
+        >
+          <div
+            className="h-1 w-full bg-gradient-to-r from-[#915907] via-[#f8c77e] to-[#915907]"
+            aria-hidden="true"
+          />
+          <div className="px-6 py-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                <span
+                  className="flex h-5 w-5 shrink-0 items-center justify-center rounded-[3px] bg-[#f8c77e] text-[#915907]"
+                  aria-hidden="true"
+                >
+                  <Sparkles className="h-3 w-3" />
+                </span>
+                <h3 className="text-[15px] font-semibold text-[#191919]">
+                  Premium Target Brief
+                </h3>
+                <span className="text-xs text-[#666666]">· Private to you</span>
+              </div>
+
+              <span className="inline-flex items-center gap-1.5 text-xs font-semibold">
+                <span
+                  className={`h-2 w-2 rounded-full ${
+                    PROSPECT_META[honeypotTarget.prospect].dotClass
+                  }`}
+                  aria-hidden="true"
+                />
+                <span className={PROSPECT_META[honeypotTarget.prospect].textClass}>
+                  {PROSPECT_META[honeypotTarget.prospect].label}
+                </span>
+              </span>
+            </div>
+
+            <p className="mt-2.5 text-sm leading-relaxed text-[#191919]/90">
+              {honeypotTarget.dossier_summary}
+            </p>
+
+            {honeypotTarget.dossier_bullets.length > 0 && (
+              <ul className="mt-2.5 space-y-1.5">
+                {honeypotTarget.dossier_bullets.map((bullet) => (
+                  <li
+                    key={bullet}
+                    className="flex items-start gap-2.5 text-[13px] leading-relaxed text-[#444444]"
+                  >
+                    <span
+                      className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#915907]"
+                      aria-hidden="true"
+                    />
+                    <span>{bullet}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+
+            {isInspector && honeypotTarget.operative_elo !== undefined && (
+              <div className="mt-3.5 flex flex-wrap items-center gap-x-4 gap-y-1 rounded-md border border-slate-700 bg-slate-900 px-3.5 py-2 font-mono text-xs tabular-nums text-slate-200">
+                <span className="text-emerald-300">
+                  Op Elo {honeypotTarget.operative_elo.toFixed(1)}
+                </span>
+                <span className="text-slate-500" aria-hidden="true">
+                  vs
+                </span>
+                <span className="text-slate-100">
+                  Target Elo {(honeypotTarget.target_elo ?? 0).toFixed(1)}
+                </span>
+                <span className="text-slate-600" aria-hidden="true">
+                  |
+                </span>
+                <span className="text-sky-300">
+                  E_o = {((honeypotTarget.expected_win_prob ?? 0) * 100).toFixed(1)}%
+                </span>
+                <span className="text-slate-600" aria-hidden="true">
+                  |
+                </span>
+                <span className="text-amber-300">
+                  K = {(honeypotTarget.k_stakes ?? 0).toFixed(0)}
+                </span>
+              </div>
+            )}
+
+            {approachError && (
+              <p className="mt-3 text-xs text-rose-700" role="alert">
+                {approachError}
+              </p>
+            )}
+
+            <div className="mt-4 flex flex-wrap items-center gap-2.5">
+              <button
+                type="button"
+                disabled={approaching}
+                onClick={() => void handleApproachFromProfile()}
+                className="inline-flex cursor-pointer items-center gap-1.5 rounded-full bg-[#0a66c2] px-4 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-[#004182] disabled:cursor-not-allowed disabled:opacity-50"
+              >
+                <Send className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>{approaching ? 'Sending…' : 'Approach'}</span>
+              </button>
+
+              {approachOutcome && onMessageUser && (
+                <button
+                  type="button"
+                  onClick={() =>
+                    onMessageUser(profile.id, {
+                      name: profile.name,
+                      title: profile.title,
+                      company: profile.company_name,
+                    })
+                  }
+                  className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-[#0a66c2] bg-white px-4 py-1.5 text-xs font-semibold text-[#0a66c2] transition-colors hover:bg-[#0a66c2]/10"
+                >
+                  <MessageSquareText className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>Open in Messaging</span>
+                </button>
+              )}
+            </div>
+
+            {approachOutcome && (
+              <div
+                role="status"
+                className={`mt-3.5 rounded-md border px-3.5 py-2.5 text-xs ${
+                  approachOutcome.outcome === 'burned'
+                    ? 'border-rose-200 bg-rose-50/80 text-rose-950'
+                    : approachOutcome.outcome === 'rebuffed'
+                      ? 'border-[#f8c77e] bg-[#fdf8ef] text-[#191919]'
+                      : 'border-[#057642]/30 bg-[#057642]/5 text-[#191919]'
+                }`}
+              >
+                <p className="font-medium leading-relaxed">{approachOutcome.outcome_text}</p>
+                {isInspector && approachOutcome.elo_delta_op !== undefined && (
+                  <p className="mt-1.5 rounded bg-slate-900 px-2.5 py-1 font-mono text-[11px] tabular-nums text-emerald-300">
+                    outcome: {approachOutcome.outcome} · K ={' '}
+                    {(approachOutcome.k_used ?? 0).toFixed(1)} · Op Δ{' '}
+                    {approachOutcome.elo_delta_op >= 0 ? '+' : ''}
+                    {approachOutcome.elo_delta_op.toFixed(1)} →{' '}
+                    {(approachOutcome.operative_elo_after ?? 0).toFixed(1)}
+                  </p>
+                )}
+                <p className="mt-1.5 text-[11px] text-[#666666]">
+                  {getSwitchPersonaHint(profile.name)}
+                </p>
+              </div>
+            )}
+          </div>
+        </section>
+      )}
 
       {/* Inspector Mode family claim delta feedback */}
       {isInspector && lastClaimOutcome && lastClaimOutcome.nepo_score_after !== undefined && (

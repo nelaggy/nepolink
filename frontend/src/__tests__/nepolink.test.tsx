@@ -837,12 +837,8 @@ function createFetchMock(state: MockState) {
       )
     }
 
-    if (path === '/api/honeypot/targets' && method === 'GET') {
-      const operativeId = url.searchParams.get('operative_id') ?? ''
-      if (operativeId !== 'usr_elena_rostova') {
-        return jsonResponse({ detail: 'User is not a honeypot operative.' }, 403)
-      }
-      const daveTarget = {
+    const makeHoneypotTargets = () => [
+      {
         executive_id: 'usr_dave_miller',
         name: 'Dave Miller',
         title: 'VP Finance',
@@ -866,8 +862,8 @@ function createFetchMock(state: MockState) {
               industry_sim: 1.0,
             }
           : {}),
-      }
-      const secondTarget = {
+      },
+      {
         executive_id: 'usr_exec_loomis',
         name: 'Victor Sterling',
         title: 'Managing Partner',
@@ -888,11 +884,31 @@ function createFetchMock(state: MockState) {
               industry_sim: 0.65,
             }
           : {}),
+      },
+    ]
+
+    if (path === '/api/honeypot/targets' && method === 'GET') {
+      const operativeId = url.searchParams.get('operative_id') ?? ''
+      if (operativeId !== 'usr_elena_rostova') {
+        return jsonResponse({ detail: 'User is not a honeypot operative.' }, 403)
       }
       return jsonResponse({
         operative_id: operativeId,
-        targets: [daveTarget, secondTarget],
+        targets: makeHoneypotTargets(),
       })
+    }
+
+    if (path.startsWith('/api/honeypot/target/') && method === 'GET') {
+      const executiveId = decodeURIComponent(path.replace('/api/honeypot/target/', ''))
+      const operativeId = url.searchParams.get('operative_id') ?? ''
+      if (operativeId !== 'usr_elena_rostova') {
+        return jsonResponse({ detail: 'User is not a honeypot operative.' }, 403)
+      }
+      const match = makeHoneypotTargets().find((t) => t.executive_id === executiveId)
+      if (!match) {
+        return jsonResponse({ detail: 'Target not eligible.' }, 404)
+      }
+      return jsonResponse(match)
     }
 
     if (path === '/api/honeypot/approach' && method === 'POST') {
@@ -901,6 +917,7 @@ function createFetchMock(state: MockState) {
         return jsonResponse({ detail: 'User is not a honeypot operative.' }, 403)
       }
       state.approachedDave = true
+      const executiveId: string = body.executive_id ?? 'usr_dave_miller'
       const rOpBefore = state.elenaElo
       const rExecBefore = state.daveElo
       const delta = 22.8
@@ -910,7 +927,7 @@ function createFetchMock(state: MockState) {
         match_id: 'match_live_002',
         timestamp: '2026-04-02T12:30:00Z',
         operative_id: body.operative_id,
-        executive_id: body.executive_id ?? 'usr_dave_miller',
+        executive_id: executiveId,
         outcome: 'attention_won' as const,
         k_used: 54.0,
         r_op_before: rOpBefore,
@@ -920,11 +937,62 @@ function createFetchMock(state: MockState) {
         note: 'Replied in 4 minutes and suggested drinks.',
       }
       state.ledgerEntries = [entry, ...state.ledgerEntries]
+
+      const edgeId = `edge_cover_${executiveId}`
+      const openerText =
+        typeof body.message === 'string' && body.message.trim()
+          ? body.message.trim()
+          : 'Hi Dave — would love to compare notes after the SaaS Finance conference.'
+      const blendedMessages: MockMessage[] = [
+        {
+          id: `msg_cover_${state.nextMessageSeq++}`,
+          sender_id: 'usr_elena_rostova',
+          sender_name: 'Elena Rostova',
+          recipient_id: executiveId,
+          content: openerText,
+          timestamp: '2026-04-02T12:26:00Z',
+        },
+        {
+          id: `msg_cover_${state.nextMessageSeq++}`,
+          sender_id: executiveId,
+          sender_name: executiveId === 'usr_dave_miller' ? 'Dave Miller' : 'Victor Sterling',
+          recipient_id: 'usr_elena_rostova',
+          content:
+            'Hey Elena, great connecting! Always happy to compare notes with another SaaS CFO — coffee Thursday?',
+          timestamp: '2026-04-02T12:30:00Z',
+        },
+      ]
+      const existingElenaThread = state.threads.find(
+        (t) => t.owner_id === 'usr_elena_rostova' && t.partner_id === executiveId
+      )
+      if (existingElenaThread) {
+        existingElenaThread.messages = [...existingElenaThread.messages, ...blendedMessages]
+      } else {
+        state.threads = [
+          {
+            edge_id: edgeId,
+            owner_id: 'usr_elena_rostova',
+            partner_id: executiveId,
+            partner_name: executiveId === 'usr_dave_miller' ? 'Dave Miller' : 'Victor Sterling',
+            partner_title: executiveId === 'usr_dave_miller' ? 'VP Finance' : 'Managing Partner',
+            partner_company: executiveId === 'usr_dave_miller' ? 'Apex Cloud' : 'Loomis Capital',
+            relationship_label: 'InMail · Fractional SaaS CFO',
+            is_rotting: false,
+            is_verified_family: false,
+            edge_strength: 0.48,
+            fam_factor: 1.0,
+            messages: blendedMessages,
+          },
+          ...state.threads,
+        ]
+      }
+
       const base = {
         operative_id: body.operative_id,
-        executive_id: body.executive_id ?? 'usr_dave_miller',
+        executive_id: executiveId,
         outcome: 'attention_won',
         outcome_text: 'He replied in 4 minutes and suggested drinks after the SaaS CFO summit.',
+        edge_id: edgeId,
       }
       return jsonResponse(
         inspector
@@ -1232,12 +1300,12 @@ describe('NepoLink Frontend — Public Score-Free Mode & Inspector Mode', () => 
       await user.click(honeypotTab)
 
       const main = screen.getByRole('main')
-      await within(main).findByText(/Dave Miller/)
-      expect(within(main).getByText(/VP Finance/)).toBeInTheDocument()
-      expect(within(main).getByText(/Apex Cloud/)).toBeInTheDocument()
+      await within(main).findByRole('heading', { name: /Dave Miller/i })
+      expect(within(main).getAllByText(/VP Finance/).length).toBeGreaterThanOrEqual(1)
+      expect(within(main).getAllByText(/Apex Cloud/).length).toBeGreaterThanOrEqual(1)
       expect(within(main).getByText(/attends 4 conferences a year/i)).toBeInTheDocument()
       expect(within(main).getByText(/NDA/i)).toBeInTheDocument()
-      expect(within(main).getByText(/promising/i)).toBeInTheDocument()
+      expect(within(main).getAllByText(/promising/i).length).toBeGreaterThanOrEqual(1)
 
       const approachBtn = screen.getByRole('button', { name: /^Approach$/i })
       const passBtn = screen.getByRole('button', { name: /^Pass$/i })
@@ -1252,13 +1320,19 @@ describe('NepoLink Frontend — Public Score-Free Mode & Inspector Mode', () => 
         })
         expect(approachCall).toBeDefined()
         const body = JSON.parse(String(approachCall![1]?.body))
-        expect(body).toEqual({
+        expect(body).toMatchObject({
           operative_id: 'usr_elena_rostova',
           executive_id: 'usr_dave_miller',
         })
+        expect(typeof body.message).toBe('string')
+        expect(body.message.length).toBeGreaterThan(10)
       })
 
       await screen.findByText(/He replied in 4 minutes and suggested drinks after the SaaS CFO summit\./i)
+      expect(screen.getByRole('button', { name: /Open in Messaging/i })).toBeInTheDocument()
+      expect(
+        screen.getByText(/Switch to Dave Miller in the top bar to see his side of this conversation\./i)
+      ).toBeInTheDocument()
       expect(screen.queryByText(/Match Ledger/i)).not.toBeInTheDocument()
       expectZeroScoresInPublicUI()
     })
@@ -1274,15 +1348,64 @@ describe('NepoLink Frontend — Public Score-Free Mode & Inspector Mode', () => 
       await user.click(await within(nav).findByRole('button', { name: /Honeypot/i }))
 
       const main = screen.getByRole('main')
-      await within(main).findByText(/Dave Miller/)
+      await within(main).findByRole('heading', { name: /Dave Miller/i })
       expect(within(main).getByText(/Target 1 of 2/i)).toBeInTheDocument()
 
       await user.click(screen.getByRole('button', { name: /^Pass$/i }))
 
-      await within(main).findByText(/Victor Sterling/)
-      expect(within(main).getByText(/Managing Partner/)).toBeInTheDocument()
-      expect(within(main).getByText(/delicate/i)).toBeInTheDocument()
+      await within(main).findByRole('heading', { name: /Victor Sterling/i })
+      expect(within(main).getAllByText(/Managing Partner/).length).toBeGreaterThanOrEqual(1)
+      expect(within(main).getAllByText(/delicate/i).length).toBeGreaterThanOrEqual(1)
       expect(within(main).getByText(/Target 2 of 2/i)).toBeInTheDocument()
+      expectZeroScoresInPublicUI()
+    })
+
+    it('Elena Rostova viewing Dave Miller profile sees Premium Target Brief and can Approach, while Dave viewing his own profile sees zero espionage UI', async () => {
+      const user = userEvent.setup()
+      render(<App />)
+
+      await screen.findByText(/Richard Vance/)
+      await switchPersona(user, 'Elena Rostova')
+
+      // From Elena's Honeypot view, click View Full Profile to open Dave Miller's normal LinkedIn profile
+      const nav = screen.getByRole('navigation')
+      await user.click(await within(nav).findByRole('button', { name: /Honeypot/i }))
+      const main = screen.getByRole('main')
+      await within(main).findByRole('heading', { name: /Dave Miller/i })
+
+      await user.click(within(main).getByRole('button', { name: /View Full Profile/i }))
+
+      // Now on Dave Miller's normal ProfilePage with subtle Premium Target Brief below hero
+      const brief = await within(main).findByRole('region', { name: /Premium Target Brief/i })
+      expect(within(brief).getByText(/Premium Target Brief/i)).toBeInTheDocument()
+      expect(within(brief).getByText(/attends 4 conferences a year/i)).toBeInTheDocument()
+      expect(within(brief).getByText(/Promising/i)).toBeInTheDocument()
+      expectZeroScoresInPublicUI()
+
+      // Approach directly from Dave's normal LinkedIn profile
+      await user.click(within(brief).getByRole('button', { name: /^Approach$/i }))
+
+      await within(brief).findByText(
+        /He replied in 4 minutes and suggested drinks after the SaaS CFO summit\./i
+      )
+      expect(within(brief).getByRole('button', { name: /Open in Messaging/i })).toBeInTheDocument()
+      expectZeroScoresInPublicUI()
+
+      // Switch to Dave Miller and view his own Profile: zero espionage UI & zero /api/honeypot/target calls for Dave
+      fetchMock.mockClear()
+      await switchPersona(user, 'Dave Miller')
+      await clickNavTab(user, /Profile/i)
+
+      await within(main).findByRole('heading', { name: /Dave Miller/i })
+      expect(screen.queryByText(/Premium Target Brief/i)).not.toBeInTheDocument()
+      expect(screen.queryByText(/attends 4 conferences a year/i)).not.toBeInTheDocument()
+      expect(screen.queryByText(/Honeypot/i)).not.toBeInTheDocument()
+
+      const targetCallsForDave = fetchMock.mock.calls.filter(([reqUrl]) => {
+        const u = typeof reqUrl === 'string' ? reqUrl : reqUrl.toString()
+        return u.includes('/api/honeypot/target/')
+      })
+      expect(targetCallsForDave).toHaveLength(0)
       expectZeroScoresInPublicUI()
     })
 

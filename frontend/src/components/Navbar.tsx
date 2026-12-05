@@ -128,14 +128,14 @@ export function Navbar({
                 'border-transparent text-[#666666] hover:text-[#191919]'
               if (isActive) {
                 if (item.tone === 'operative') {
-                  stateClasses = 'border-rose-700 text-rose-700'
+                  stateClasses = 'border-[#915907] text-[#915907]'
                 } else if (item.tone === 'inspector') {
                   stateClasses = 'border-emerald-700 text-emerald-700'
                 } else {
                   stateClasses = 'border-[#191919] text-[#191919]'
                 }
               } else if (item.tone === 'operative') {
-                stateClasses = 'border-transparent text-rose-700/80 hover:text-rose-800'
+                stateClasses = 'border-transparent text-[#915907]/85 hover:text-[#915907]'
               } else if (item.tone === 'inspector') {
                 stateClasses = 'border-transparent text-emerald-700/85 hover:text-emerald-800'
               }
