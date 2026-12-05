@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from datetime import timedelta
+import os
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 
@@ -22,6 +23,19 @@ from app.models.honeypot import MatchOutcome
 from app.state import WorldState, get_world_state, pair_key
 
 router = APIRouter(prefix="/api/honeypot", tags=["honeypot"])
+
+# Targets whose replies are always handled manually by switching persona (never auto-replied).
+MANUAL_REPLY_TARGETS: set[str] = {"usr_dave_miller"}
+
+
+def _reply_delay_seconds(executive_id: str) -> float:
+    """Return realistic wall-clock delay before a non-manual target replies."""
+    env_val = os.getenv("NEPOLINK_HONEYPOT_REPLY_DELAY_SECONDS")
+    if env_val is not None:
+        return max(0.0, float(env_val))
+    # Vary between 5.0s and 9.0s deterministically per target so replies feel organic.
+    jitter = (sum(ord(ch) for ch in executive_id) % 5)
+    return 5.0 + float(jitter)
 
 
 def _next_id(prefix: str, existing_ids: set[str], start: int) -> str:
@@ -238,28 +252,46 @@ def approach_target(
         )
     )
 
-    reply_content = _build_executive_reply(op, exec_user, result.outcome, state)
-    if reply_content is not None:
-        reply_delay = (
-            timedelta(minutes=4)
-            if result.outcome == MatchOutcome.ATTENTION_WON
-            else timedelta(minutes=2)
-        )
-        reply_msg_id = _next_id("msg_live", existing_msg_ids, len(state.world.messages) + 1)
-        state.world.messages.append(
-            Message(
-                id=reply_msg_id,
-                sender_id=payload.executive_id,
-                recipient_id=payload.operative_id,
-                content=reply_content,
-                timestamp=opener_ts + reply_delay,
-            )
-        )
-
     state._rebuild_indexes()
     updated_msgs = state.messages_by_pair.get(pk, [])
     state.thread_analyses[edge.id] = analyze_thread_fallback(edge, updated_msgs)
     state.recompute()
+
+    # Dave Miller never auto-replies (we switch to Dave and reply manually).
+    # Other targets either take several seconds to reply or never reply at all (if rebuffed).
+    if payload.executive_id not in MANUAL_REPLY_TARGETS:
+        reply_content = _build_executive_reply(op, exec_user, result.outcome, state)
+        if reply_content is not None:
+            reply_offset = (
+                timedelta(minutes=4)
+                if result.outcome == MatchOutcome.ATTENTION_WON
+                else timedelta(minutes=2)
+            )
+            edge_id_captured = edge.id
+            op_id_captured = payload.operative_id
+            exec_id_captured = payload.executive_id
+            reply_ts = opener_ts + reply_offset
+
+            def _deliver_delayed_reply() -> None:
+                cur_ids = {m.id for m in state.world.messages}
+                reply_msg_id = _next_id("msg_live", cur_ids, len(state.world.messages) + 1)
+                state.world.messages.append(
+                    Message(
+                        id=reply_msg_id,
+                        sender_id=exec_id_captured,
+                        recipient_id=op_id_captured,
+                        content=reply_content,
+                        timestamp=reply_ts,
+                    )
+                )
+                state._rebuild_indexes()
+                cur_edge = state.edges_by_id.get(edge_id_captured)
+                if cur_edge is not None:
+                    cur_msgs = state.messages_by_pair.get(pk, [])
+                    state.thread_analyses[cur_edge.id] = analyze_thread_fallback(cur_edge, cur_msgs)
+                state.recompute()
+
+            state.schedule_delayed_action(_reply_delay_seconds(payload.executive_id), _deliver_delayed_reply)
 
     if inspector:
         return HoneypotApproachInspectorResponse(

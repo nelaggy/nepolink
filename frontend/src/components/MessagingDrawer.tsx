@@ -212,8 +212,19 @@ export function MessagingDrawer({
         }
       })
 
+    const intervalId = window.setInterval(() => {
+      fetchThreadDetail(activeEdgeId, activeAccountId, isInspector)
+        .then((detail) => {
+          if (!cancelled) setThreadDetail(detail)
+        })
+        .catch(() => {
+          // Ignore transient poll errors
+        })
+    }, 3000)
+
     return () => {
       cancelled = true
+      window.clearInterval(intervalId)
     }
   }, [activeEdgeId, activeAccountId, isInspector, refreshKey])
 

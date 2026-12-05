@@ -173,12 +173,6 @@ export function HoneypotPage({
   }
 
   const outcomeTarget = lastOutcomeTarget ?? currentTarget
-  const outcomeTone =
-    lastOutcome?.outcome === 'burned'
-      ? 'border-rose-200 bg-rose-50/80 text-rose-950'
-      : lastOutcome?.outcome === 'rebuffed'
-        ? 'border-[#f8c77e] bg-[#fdf8ef] text-[#191919]'
-        : 'border-[#057642]/30 bg-[#057642]/5 text-[#191919]'
 
   return (
     <div className="space-y-4">
@@ -473,13 +467,15 @@ export function HoneypotPage({
                   </div>
                 </div>
 
-                {/* Live Approach Outcome + Messaging Handoff */}
+                {/* Neutral InMail Sent Confirmation + Messaging Handoff (no instant outcome spoiler) */}
                 {lastOutcome && outcomeTarget && (
                   <div
                     role="status"
-                    className={`mt-4 rounded-lg border px-4 py-3.5 text-sm ${outcomeTone}`}
+                    className="mt-4 rounded-lg border border-[#e0dfdc] bg-[#f4f2ee]/60 px-4 py-3 text-sm text-[#191919]"
                   >
-                    <p className="font-medium leading-relaxed">{lastOutcome.outcome_text}</p>
+                    <p className="font-medium leading-relaxed">
+                      InMail sent to {outcomeTarget.name}.
+                    </p>
 
                     {isInspector && lastOutcome.elo_delta_op !== undefined && (
                       <p className="mt-2 rounded bg-slate-900 px-3 py-1.5 font-mono text-xs tabular-nums text-emerald-300">
@@ -493,7 +489,7 @@ export function HoneypotPage({
                       </p>
                     )}
 
-                    <div className="mt-3 flex flex-wrap items-center gap-3">
+                    <div className="mt-2.5 flex flex-wrap items-center gap-3">
                       {onMessageUser && (
                         <button
                           type="button"

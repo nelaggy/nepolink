@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from datetime import datetime, timedelta
 import json
+import time
 from typing import Any, Iterator
 
 from fastapi.testclient import TestClient
@@ -151,20 +152,8 @@ def test_elena_approach_creates_blended_thread_visible_to_both_and_clean_for_dav
     assert "saas finance" in msgs[0]["content"].lower()
     assert "arr" in msgs[0]["content"].lower() or "fp&a" in msgs[0]["content"].lower()
 
-    if body["outcome"] == "attention_won":
-        assert len(msgs) == 2
-        assert msgs[1]["sender_id"] == "usr_dave_miller"
-        assert datetime.fromisoformat(msgs[1]["timestamp"]) - datetime.fromisoformat(
-            msgs[0]["timestamp"]
-        ) == timedelta(minutes=4)
-    elif body["outcome"] == "burned":
-        assert len(msgs) == 2
-        assert msgs[1]["sender_id"] == "usr_dave_miller"
-        assert datetime.fromisoformat(msgs[1]["timestamp"]) - datetime.fromisoformat(
-            msgs[0]["timestamp"]
-        ) == timedelta(minutes=2)
-    else:
-        assert len(msgs) == 1
+    # Dave Miller never auto-replies: only Elena's cover InMail is present until Dave replies manually.
+    assert len(msgs) == 1
 
     # Dave's public profile remains 100% score-free and espionage-free after approach
     dave_profile_resp = client.get("/api/profiles/usr_dave_miller?viewer_id=usr_dave_miller")
@@ -198,7 +187,53 @@ def test_elena_approach_creates_blended_thread_visible_to_both_and_clean_for_dav
 def test_honeypot_approach_custom_message_and_all_three_outcome_branches(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    """Custom message is used when provided, and attention_won / burned / rebuffed append expected replies."""
+    """Dave Miller never auto-replies; other targets reply after a delay on attention_won/burned or stay silent on rebuffed."""
+    monkeypatch.setenv("NEPOLINK_HONEYPOT_REPLY_DELAY_SECONDS", "0.06")
+
+    # 1. Dave Miller: never auto-replies even when outcome is attention_won
+    app_dave = create_app()
+    with TestClient(app_dave) as test_client:
+        state = app_dave.state.world_state
+
+        def _force_win(operative_id: str, executive_id: str, timestamp=None) -> ApproachResult:
+            event = state.honeypot.record_match(
+                operative_id=operative_id,
+                executive_id=executive_id,
+                outcome=MatchOutcome.ATTENTION_WON,
+                timestamp=timestamp,
+                note="Forced attention_won",
+            )
+            return ApproachResult(
+                operative_id=operative_id,
+                executive_id=executive_id,
+                outcome=MatchOutcome.ATTENTION_WON,
+                outcome_text="Forced attention_won outcome.",
+                match_event=event,
+                elo_delta_op=event.r_op_after - event.r_op_before,
+                elo_delta_exec=event.r_exec_after - event.r_exec_before,
+                k_used=event.k_used,
+                operative_elo_after=event.r_op_after,
+                executive_elo_after=event.r_exec_after,
+            )
+
+        monkeypatch.setattr(state.honeypot, "execute_approach", _force_win)
+        custom_opener = "Hi Dave! Saw your SaaS Finance keynote — coffee to swap FP&A notes?"
+        resp = test_client.post(
+            "/api/honeypot/approach?inspector=1",
+            json={
+                "operative_id": "usr_elena_rostova",
+                "executive_id": "usr_dave_miller",
+                "message": custom_opener,
+            },
+        )
+        assert resp.status_code == 200
+        edge_id = resp.json()["edge_id"]
+        time.sleep(0.15)
+        detail = test_client.get(f"/api/messages/threads/{edge_id}?user_id=usr_dave_miller").json()
+        assert len(detail["messages"]) == 1
+        assert detail["messages"][0]["content"] == custom_opener
+
+    # 2. Other targets (e.g. Gavin Price): delayed reply on attention_won / burned, no reply on rebuffed
     for outcome in (MatchOutcome.ATTENTION_WON, MatchOutcome.BURNED, MatchOutcome.REBUFFED):
         app = create_app()
         with TestClient(app) as test_client:
@@ -230,12 +265,12 @@ def test_honeypot_approach_custom_message_and_all_three_outcome_branches(
 
             monkeypatch.setattr(state.honeypot, "execute_approach", _make_fake_execute(outcome))
 
-            custom_opener = "Hi Dave! Saw your SaaS Finance keynote — coffee to swap FP&A notes?"
+            custom_opener = "Hi Gavin! Would love to trade notes on SaaS FP&A over coffee."
             resp = test_client.post(
                 "/api/honeypot/approach?inspector=1",
                 json={
                     "operative_id": "usr_elena_rostova",
-                    "executive_id": "usr_dave_miller",
+                    "executive_id": "usr_apex_dir_fin",
                     "message": custom_opener,
                 },
             )
@@ -245,26 +280,31 @@ def test_honeypot_approach_custom_message_and_all_three_outcome_branches(
             edge_id = data["edge_id"]
             assert isinstance(edge_id, str) and edge_id
 
-            detail = test_client.get(
-                f"/api/messages/threads/{edge_id}?user_id=usr_dave_miller"
+            # Immediately after approach: no instant reply yet
+            immediate = test_client.get(
+                f"/api/messages/threads/{edge_id}?user_id=usr_apex_dir_fin"
             ).json()
-            _assert_score_free(detail, context=f"Dave thread detail ({outcome.value})")
-            _assert_no_espionage_terms(detail, context=f"Dave thread detail ({outcome.value})")
+            assert len(immediate["messages"]) == 1
+            assert immediate["messages"][0]["content"] == custom_opener
+
+            # After the reply delay elapses:
+            time.sleep(0.15)
+            detail = test_client.get(
+                f"/api/messages/threads/{edge_id}?user_id=usr_apex_dir_fin"
+            ).json()
+            _assert_score_free(detail, context=f"Target thread detail ({outcome.value})")
+            _assert_no_espionage_terms(detail, context=f"Target thread detail ({outcome.value})")
 
             msgs = detail["messages"]
-            assert msgs[0]["sender_id"] == "usr_elena_rostova"
-            assert msgs[0]["content"] == custom_opener
-
             if outcome == MatchOutcome.ATTENTION_WON:
                 assert len(msgs) == 2
-                assert msgs[1]["sender_id"] == "usr_dave_miller"
-                assert "nda" in msgs[1]["content"].lower()
+                assert msgs[1]["sender_id"] == "usr_apex_dir_fin"
                 assert datetime.fromisoformat(msgs[1]["timestamp"]) - datetime.fromisoformat(
                     msgs[0]["timestamp"]
                 ) == timedelta(minutes=4)
             elif outcome == MatchOutcome.BURNED:
                 assert len(msgs) == 2
-                assert msgs[1]["sender_id"] == "usr_dave_miller"
+                assert msgs[1]["sender_id"] == "usr_apex_dir_fin"
                 assert "stop messaging me" in msgs[1]["content"].lower()
                 assert datetime.fromisoformat(msgs[1]["timestamp"]) - datetime.fromisoformat(
                     msgs[0]["timestamp"]

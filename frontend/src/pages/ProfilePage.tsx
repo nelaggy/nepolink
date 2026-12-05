@@ -398,15 +398,9 @@ export function ProfilePage({
             {approachOutcome && (
               <div
                 role="status"
-                className={`mt-3.5 rounded-md border px-3.5 py-2.5 text-xs ${
-                  approachOutcome.outcome === 'burned'
-                    ? 'border-rose-200 bg-rose-50/80 text-rose-950'
-                    : approachOutcome.outcome === 'rebuffed'
-                      ? 'border-[#f8c77e] bg-[#fdf8ef] text-[#191919]'
-                      : 'border-[#057642]/30 bg-[#057642]/5 text-[#191919]'
-                }`}
+                className="mt-3.5 rounded-md border border-[#e0dfdc] bg-[#f4f2ee]/60 px-3.5 py-2.5 text-xs text-[#191919]"
               >
-                <p className="font-medium leading-relaxed">{approachOutcome.outcome_text}</p>
+                <p className="font-medium leading-relaxed">InMail sent to {profile.name}.</p>
                 {isInspector && approachOutcome.elo_delta_op !== undefined && (
                   <p className="mt-1.5 rounded bg-slate-900 px-2.5 py-1 font-mono text-[11px] tabular-nums text-emerald-300">
                     outcome: {approachOutcome.outcome} · K ={' '}

@@ -1328,7 +1328,10 @@ describe('NepoLink Frontend — Public Score-Free Mode & Inspector Mode', () => 
         expect(body.message.length).toBeGreaterThan(10)
       })
 
-      await screen.findByText(/He replied in 4 minutes and suggested drinks after the SaaS CFO summit\./i)
+      await screen.findByText(/InMail sent to Dave Miller\./i)
+      expect(
+        screen.queryByText(/He replied in 4 minutes and suggested drinks after the SaaS CFO summit\./i)
+      ).not.toBeInTheDocument()
       expect(screen.getByRole('button', { name: /Open in Messaging/i })).toBeInTheDocument()
       expect(
         screen.getByText(/Switch to Dave Miller in the top bar to see his side of this conversation\./i)
@@ -1385,9 +1388,12 @@ describe('NepoLink Frontend — Public Score-Free Mode & Inspector Mode', () => 
       // Approach directly from Dave's normal LinkedIn profile
       await user.click(within(brief).getByRole('button', { name: /^Approach$/i }))
 
-      await within(brief).findByText(
-        /He replied in 4 minutes and suggested drinks after the SaaS CFO summit\./i
-      )
+      await within(brief).findByText(/InMail sent to Dave Miller\./i)
+      expect(
+        within(brief).queryByText(
+          /He replied in 4 minutes and suggested drinks after the SaaS CFO summit\./i
+        )
+      ).not.toBeInTheDocument()
       expect(within(brief).getByRole('button', { name: /Open in Messaging/i })).toBeInTheDocument()
       expectZeroScoresInPublicUI()
 
@@ -1498,7 +1504,10 @@ describe('NepoLink Frontend — Public Score-Free Mode & Inspector Mode', () => 
 
       // Live Approach in Inspector Mode updates ledger and preserves outcome delta banner
       await user.click(screen.getByRole('button', { name: /^Approach$/i }))
-      await screen.findByText(/He replied in 4 minutes and suggested drinks after the SaaS CFO summit\./i)
+      await screen.findByText(/InMail sent to Dave Miller\./i)
+      expect(
+        screen.queryByText(/He replied in 4 minutes and suggested drinks after the SaaS CFO summit\./i)
+      ).not.toBeInTheDocument()
       expect(screen.getByText(/Op Δ \+22\.8/i)).toBeInTheDocument()
       await waitFor(() => {
         expect(within(screen.getByRole('table')).getByText(/match_live_002/)).toBeInTheDocument()

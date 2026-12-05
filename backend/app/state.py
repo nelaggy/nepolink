@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import threading
+from typing import Callable
+
 from fastapi import HTTPException, Request
 
 from app.config import SEED, THREAD_ANALYSIS_CACHE_PATH
@@ -43,6 +46,9 @@ class WorldState:
         self.messages_by_pair: dict[tuple[str, str], list[Message]] = {}
         self.global_rank_by_user: dict[str, int] = {}
         self._ego_mass_scale: float | None = None
+        self._lock = threading.RLock()
+        self._pending_timers: list[threading.Timer] = []
+        self._reset_generation: int = 0
 
         self.reset()
 
@@ -89,8 +95,38 @@ class WorldState:
                 eid: bd.weight for eid, bd in self.neporank.edge_weights.items()
             }
 
+    def cancel_pending_timers(self) -> None:
+        """Cancel any scheduled delayed replies (called on reset)."""
+        with self._lock:
+            self._reset_generation += 1
+            for timer in self._pending_timers:
+                timer.cancel()
+            self._pending_timers.clear()
+
+    def schedule_delayed_action(self, delay_seconds: float, fn: Callable[[], None]) -> None:
+        """Schedule a thread-safe delayed mutation that auto-cancels if reset() is called."""
+        with self._lock:
+            gen = self._reset_generation
+
+        def _runner() -> None:
+            with self._lock:
+                if gen != self._reset_generation:
+                    return
+                fn()
+
+        if delay_seconds <= 0:
+            _runner()
+            return
+
+        timer = threading.Timer(delay_seconds, _runner)
+        timer.daemon = True
+        with self._lock:
+            self._pending_timers.append(timer)
+        timer.start()
+
     def reset(self) -> None:
         """Restore the world, analyses, NepoRank, and Honeypot ledger to clean seeded state."""
+        self.cancel_pending_timers()
         self.world = generate_world(seed=self.seed)
         self.thread_analyses = load_or_compute_thread_analyses(
             world=self.world,
