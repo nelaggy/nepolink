@@ -2,17 +2,21 @@
 
 from __future__ import annotations
 
-from fastapi import APIRouter, Depends, Query
+from datetime import timedelta
+
+from fastapi import APIRouter, Depends, HTTPException, Query
 
 from app.engine.narratives import narrate_edge_relationship, narrate_rot_nudge
 from app.engine.neporank import EdgeWeightBreakdown
 from app.models.api import (
+    CreateFeedPostRequest,
     FeedInspectorResponse,
     FeedPostInspector,
     FeedPostPublic,
     FeedPublicResponse,
     RotNudgePublic,
 )
+from app.models.domain import Post
 from app.state import WorldState, get_world_state, pair_key
 
 router = APIRouter(prefix="/api", tags=["feed"])
@@ -148,3 +152,69 @@ def get_feed(
         for _, _, _, row in ranked_rows
     ]
     return FeedPublicResponse(user_id=user_id, posts=pub_posts, rot_nudges=rot_nudges)
+
+
+@router.post("/feed/posts", response_model=None)
+def create_feed_post(
+    payload: CreateFeedPostRequest,
+    inspector: bool = Query(default=False),
+    state: WorldState = Depends(get_world_state),
+) -> FeedPostPublic | FeedPostInspector:
+    """Publish a new social feed post authored by `author_id`."""
+    author = state.require_user(payload.author_id)
+    cleaned_content = payload.content.strip()
+    if not cleaned_content:
+        raise HTTPException(status_code=400, detail="Post content must not be empty.")
+
+    latest_post_ts = max((p.timestamp for p in state.world.posts), default=None)
+    if latest_post_ts is not None:
+        post_ts = max(state.world.reference_time, latest_post_ts + timedelta(minutes=1))
+    else:
+        post_ts = state.world.reference_time
+
+    existing_ids = {p.id for p in state.world.posts}
+    idx = len(state.world.posts) + 1
+    while f"post_live_{idx:04d}" in existing_ids:
+        idx += 1
+    post_id = f"post_live_{idx:04d}"
+
+    new_post = Post(
+        id=post_id,
+        author_id=author.id,
+        content=cleaned_content,
+        timestamp=post_ts,
+    )
+    state.world.posts.append(new_post)
+
+    author_company = (
+        state.companies_by_id.get(author.company_id) if author.company_id else None
+    )
+    certified_nepo = state.neporank.certified_nepo.get(author.id, False)
+
+    if inspector:
+        return FeedPostInspector(
+            id=new_post.id,
+            author_id=author.id,
+            author_name=author.name,
+            author_title=author.title,
+            author_company=author_company.name if author_company else None,
+            author_certified_nepo=certified_nepo,
+            content=new_post.content,
+            timestamp=new_post.timestamp,
+            relationship_tag="you",
+            rank_position=1,
+            edge_strength=1.0,
+            weight_breakdown=None,
+        )
+
+    return FeedPostPublic(
+        id=new_post.id,
+        author_id=author.id,
+        author_name=author.name,
+        author_title=author.title,
+        author_company=author_company.name if author_company else None,
+        author_certified_nepo=certified_nepo,
+        content=new_post.content,
+        timestamp=new_post.timestamp,
+        relationship_tag="you",
+    )

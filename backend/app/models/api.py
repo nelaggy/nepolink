@@ -102,6 +102,13 @@ class FeedInspectorResponse(BaseModel):
     rot_nudges: list[RotNudgePublic]
 
 
+class CreateFeedPostRequest(BaseModel):
+    """Request body for publishing a new social feed post."""
+
+    author_id: str
+    content: str
+
+
 # ---------------------------------------------------------------------------
 # Jobs (nepo_fit)
 # ---------------------------------------------------------------------------
@@ -425,3 +432,105 @@ class AnalyzeThreadResponse(BaseModel):
 
     analysis: ThreadAnalysis
     edge_strength: float
+
+
+# ---------------------------------------------------------------------------
+# Direct Messaging & Conversation Threads
+# ---------------------------------------------------------------------------
+
+
+class MessageItem(BaseModel):
+    """Single direct message inside a conversation thread."""
+
+    id: str
+    sender_id: str
+    sender_name: str
+    recipient_id: str
+    content: str
+    timestamp: datetime
+
+
+class MessageThreadSummaryPublic(BaseModel):
+    """Score-free conversation thread summary for the inbox list."""
+
+    edge_id: str
+    partner_id: str
+    partner_name: str
+    partner_title: str
+    partner_company: str | None = None
+    relationship_label: str
+    last_message_preview: str
+    last_message_at: datetime | None = None
+    message_count: int
+    is_rotting: bool
+    is_verified_family: bool
+
+
+class MessageThreadSummaryInspector(MessageThreadSummaryPublic):
+    """Inspector-mode thread summary exposing edge strength and thread telemetry."""
+
+    edge_strength: float
+    fam_factor: float
+    sentiment_polarity: float
+    formality_a_to_b: float
+    formality_b_to_a: float
+    reciprocity_ratio: float
+
+
+class MessageThreadsPublicResponse(BaseModel):
+    """Public GET /api/messages/threads payload."""
+
+    user_id: str
+    threads: list[MessageThreadSummaryPublic]
+
+
+class MessageThreadsInspectorResponse(BaseModel):
+    """Inspector GET /api/messages/threads payload."""
+
+    user_id: str
+    threads: list[MessageThreadSummaryInspector]
+
+
+class MessageThreadDetailPublicResponse(BaseModel):
+    """Public GET /api/messages/threads/{edge_id} payload."""
+
+    edge_id: str
+    user_id: str
+    partner_id: str
+    partner_name: str
+    partner_title: str
+    partner_company: str | None = None
+    relationship_label: str
+    is_rotting: bool
+    is_verified_family: bool
+    messages: list[MessageItem]
+
+
+class MessageThreadDetailInspectorResponse(MessageThreadDetailPublicResponse):
+    """Inspector GET /api/messages/threads/{edge_id} payload with full 6-factor breakdown."""
+
+    edge_strength: float
+    weight_breakdown: EdgeWeightBreakdown
+
+
+class SendMessageRequest(BaseModel):
+    """Request body for sending a live direct message."""
+
+    sender_id: str
+    recipient_id: str
+    content: str
+
+
+class SendMessagePublicResponse(BaseModel):
+    """Public score-free response after sending a direct message."""
+
+    edge_id: str
+    message: MessageItem
+    is_rotting: bool
+
+
+class SendMessageInspectorResponse(SendMessagePublicResponse):
+    """Inspector-mode response after sending a direct message with before/after edge strength."""
+
+    edge_strength_before: float
+    edge_strength_after: float

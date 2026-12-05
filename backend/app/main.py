@@ -9,7 +9,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import CORS_ORIGINS, SEED
-from app.routers import accounts, feed, honeypot, inspector, jobs, profiles
+from app.routers import accounts, feed, honeypot, inspector, jobs, messages, profiles
 from app.state import WorldState
 
 
@@ -51,6 +51,7 @@ def create_app() -> FastAPI:
     application.include_router(jobs.router)
     application.include_router(honeypot.router)
     application.include_router(inspector.router)
+    application.include_router(messages.router)
 
     return application
 
