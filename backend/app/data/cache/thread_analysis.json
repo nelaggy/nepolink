@@ -1,74 +1,74 @@
 {
   "edge_0001": {
     "edge_id": "edge_0001",
-    "sentiment_polarity": 0.4241,
-    "formality_a_to_b": 0.4073,
-    "formality_b_to_a": 0.4008,
+    "sentiment_polarity": 0.3469,
+    "formality_a_to_b": 0.4142,
+    "formality_b_to_a": 0.4333,
     "relationship_label": "extended family",
-    "summary_clue": "5 msg(s); warm, balanced register: Haha love that for you. Keep me posted on how the chat goes!",
+    "summary_clue": "6 msg(s); warm, balanced register: Just saw your update, so proud of you!! Let's grab coffee...",
     "source": "fallback"
   },
   "edge_0002": {
     "edge_id": "edge_0002",
-    "sentiment_polarity": 0.3111,
-    "formality_a_to_b": 0.4158,
-    "formality_b_to_a": 0.4399,
+    "sentiment_polarity": 0.41,
+    "formality_a_to_b": 0.3967,
+    "formality_b_to_a": 0.401,
     "relationship_label": "cousin",
-    "summary_clue": "5 msg(s); warm, balanced register: Always got your back. Text me when you're free to catch up",
+    "summary_clue": "6 msg(s); warm, balanced register: Wait that's amazing news, let's celebrate Friday after work",
     "source": "fallback"
   },
   "edge_0003": {
     "edge_id": "edge_0003",
-    "sentiment_polarity": 0.3564,
-    "formality_a_to_b": 0.4223,
-    "formality_b_to_a": 0.3976,
+    "sentiment_polarity": 0.3357,
+    "formality_a_to_b": 0.3988,
+    "formality_b_to_a": 0.4443,
     "relationship_label": "close family",
-    "summary_clue": "5 msg(s); warm, balanced register: You crushed it. Seriously don't stress, we'll figure it o...",
+    "summary_clue": "6 msg(s); warm, balanced register: Just saw your update, so proud of you!! Let's grab coffee...",
     "source": "fallback"
   },
   "edge_0004": {
     "edge_id": "edge_0004",
-    "sentiment_polarity": 0.4544,
-    "formality_a_to_b": 0.4028,
-    "formality_b_to_a": 0.4227,
+    "sentiment_polarity": 0.3423,
+    "formality_a_to_b": 0.4269,
+    "formality_b_to_a": 0.4072,
     "relationship_label": "extended family",
     "summary_clue": "7 msg(s); warm, balanced register: Just landed back in SF \u2014 brunch this weekend?",
     "source": "fallback"
   },
   "edge_0005": {
     "edge_id": "edge_0005",
-    "sentiment_polarity": 0.3407,
-    "formality_a_to_b": 0.4399,
-    "formality_b_to_a": 0.4168,
+    "sentiment_polarity": 0.242,
+    "formality_a_to_b": 0.429,
+    "formality_b_to_a": 0.4399,
     "relationship_label": "close family",
-    "summary_clue": "4 msg(s); warm, balanced register: Just landed back in SF \u2014 brunch this weekend?",
+    "summary_clue": "5 msg(s); neutral, balanced register: Dropped your name at lunch today, everyone's already exci...",
     "source": "fallback"
   },
   "edge_0006": {
     "edge_id": "edge_0006",
-    "sentiment_polarity": 0.363,
-    "formality_a_to_b": 0.408,
-    "formality_b_to_a": 0.4201,
+    "sentiment_polarity": 0.465,
+    "formality_a_to_b": 0.4201,
+    "formality_b_to_a": 0.4433,
     "relationship_label": "extended family",
-    "summary_clue": "4 msg(s); warm, balanced register: Sending you that deck tonight! Also happy early birthday!!",
+    "summary_clue": "5 msg(s); warm, balanced register: Family group chat is unhinged today, thought you'd apprec...",
     "source": "fallback"
   },
   "edge_0007": {
     "edge_id": "edge_0007",
-    "sentiment_polarity": 0.3294,
-    "formality_a_to_b": 0.4286,
-    "formality_b_to_a": 0.4399,
+    "sentiment_polarity": 0.4029,
+    "formality_a_to_b": 0.4333,
+    "formality_b_to_a": 0.4334,
     "relationship_label": "cousin",
-    "summary_clue": "7 msg(s); warm, balanced register: Just landed back in SF \u2014 brunch this weekend?",
+    "summary_clue": "6 msg(s); warm, balanced register: Haha love that for you. Keep me posted on how the chat goes!",
     "source": "fallback"
   },
   "edge_0008": {
     "edge_id": "edge_0008",
-    "sentiment_polarity": 0.2929,
-    "formality_a_to_b": 0.5517,
-    "formality_b_to_a": 0.4703,
+    "sentiment_polarity": 0.2452,
+    "formality_a_to_b": 0.5211,
+    "formality_b_to_a": 0.5269,
     "relationship_label": "in-law",
-    "summary_clue": "4 msg(s); warm, balanced register: Good work today. Let's grab a quick coffee before the Thu...",
+    "summary_clue": "5 msg(s); neutral, balanced register: Trusted read on the situation. Thanks for flagging early.",
     "source": "fallback"
   },
   "edge_0009": {
@@ -82,20 +82,20 @@
   },
   "edge_0010": {
     "edge_id": "edge_0010",
-    "sentiment_polarity": 0.1971,
+    "sentiment_polarity": 0.1059,
     "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.5269,
+    "formality_b_to_a": 0.4531,
     "relationship_label": "alleged family",
-    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "summary_clue": "2 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
     "source": "fallback"
   },
   "edge_0011": {
     "edge_id": "edge_0011",
-    "sentiment_polarity": 0.1746,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.5182,
+    "sentiment_polarity": 0.3952,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5766,
     "relationship_label": "alleged family",
-    "summary_clue": "4 msg(s); neutral, balanced register: Received. Thank you for the update.",
+    "summary_clue": "3 msg(s); warm, balanced register: Thanks for looping me in on the partner call, went smoothly.",
     "source": "fallback"
   },
   "edge_0012": {
@@ -109,420 +109,285 @@
   },
   "edge_0013": {
     "edge_id": "edge_0013",
-    "sentiment_polarity": 0.4683,
-    "formality_a_to_b": 0.5,
-    "formality_b_to_a": 0.4531,
-    "relationship_label": "trusted friend",
-    "summary_clue": "3 msg(s); warm, balanced register: Wait are you going to the mixer on Thursday? Would love t...",
+    "sentiment_polarity": 0.4815,
+    "formality_a_to_b": 0.4431,
+    "formality_b_to_a": 0.3628,
+    "relationship_label": "close confidant",
+    "summary_clue": "3 msg(s); warm, balanced register: Let's catch up soon!! Feels like forever since we got ramen",
     "source": "fallback"
   },
   "edge_0014": {
     "edge_id": "edge_0014",
-    "sentiment_polarity": 0.4241,
-    "formality_a_to_b": 0.3628,
-    "formality_b_to_a": 0.4531,
-    "relationship_label": "trusted friend",
-    "summary_clue": "2 msg(s); warm, balanced register: Still laughing about that panel Q&A. Drinks next week?",
+    "sentiment_polarity": 0.5752,
+    "formality_a_to_b": 0.4431,
+    "formality_b_to_a": 0.4465,
+    "relationship_label": "close confidant",
+    "summary_clue": "3 msg(s); warm, balanced register: Haha classic. Honestly miss having you around the office",
     "source": "fallback"
   },
   "edge_0015": {
     "edge_id": "edge_0015",
-    "sentiment_polarity": 0.1303,
-    "formality_a_to_b": 0.4934,
+    "sentiment_polarity": 0.363,
+    "formality_a_to_b": 0.5269,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "summer internship peer",
-    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "relationship_label": "trusted friend",
+    "summary_clue": "2 msg(s); warm, balanced register: Thanks for looping me in on the partner call, went smoothly.",
     "source": "fallback"
   },
   "edge_0016": {
     "edge_id": "edge_0016",
-    "sentiment_polarity": 0.2154,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.4934,
-    "relationship_label": "trusted friend",
-    "summary_clue": "4 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "sentiment_polarity": 0.0939,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "college finance club",
+    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
     "source": "fallback"
   },
   "edge_0017": {
     "edge_id": "edge_0017",
-    "sentiment_polarity": 0.1992,
-    "formality_a_to_b": 0.4136,
-    "formality_b_to_a": 0.5049,
-    "relationship_label": "trusted deputy",
-    "summary_clue": "3 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "sentiment_polarity": 0.2582,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4465,
+    "relationship_label": "trusted friend",
+    "summary_clue": "3 msg(s); warm, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
     "source": "fallback"
   },
   "edge_0018": {
     "edge_id": "edge_0018",
-    "sentiment_polarity": 0.1303,
+    "sentiment_polarity": 0.191,
     "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4934,
+    "formality_b_to_a": 0.5766,
     "relationship_label": "golf partner",
-    "summary_clue": "3 msg(s); neutral, balanced register: Trusted read on the situation. Thanks for flagging early.",
+    "summary_clue": "2 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
     "source": "fallback"
   },
   "edge_0019": {
     "edge_id": "edge_0019",
-    "sentiment_polarity": 0.2276,
-    "formality_a_to_b": 0.4168,
-    "formality_b_to_a": 0.4598,
+    "sentiment_polarity": 0.2516,
+    "formality_a_to_b": 0.4531,
+    "formality_b_to_a": 0.4201,
     "relationship_label": "close family",
-    "summary_clue": "3 msg(s); neutral, balanced register: You crushed it. Seriously don't stress, we'll figure it o...",
+    "summary_clue": "3 msg(s); warm, balanced register: Can you believe Dad tried to explain Kubernetes at Thanks...",
     "source": "fallback"
   },
   "edge_0020": {
     "edge_id": "edge_0020",
-    "sentiment_polarity": 0.3313,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.4399,
+    "sentiment_polarity": 0.2773,
+    "formality_a_to_b": 0.4565,
+    "formality_b_to_a": 0.4008,
     "relationship_label": "in-law",
-    "summary_clue": "4 msg(s); warm, balanced register: Always got your back. Text me when you're free to catch up",
+    "summary_clue": "4 msg(s); warm, balanced register: You crushed it. Seriously don't stress, we'll figure it o...",
     "source": "fallback"
   },
   "edge_0021": {
     "edge_id": "edge_0021",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5517,
-    "formality_b_to_a": 0.5766,
+    "sentiment_polarity": 0.0531,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.49,
     "relationship_label": "mentor",
-    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0022": {
     "edge_id": "edge_0022",
-    "sentiment_polarity": 0.289,
-    "formality_a_to_b": 0.4168,
-    "formality_b_to_a": 0.4201,
+    "sentiment_polarity": 0.5258,
+    "formality_a_to_b": 0.4565,
+    "formality_b_to_a": 0.3628,
     "relationship_label": "cousin",
-    "summary_clue": "4 msg(s); warm, balanced register: Wait that's amazing news, let's celebrate Friday after work",
+    "summary_clue": "4 msg(s); warm, balanced register: Just saw your update, so proud of you!! Let's grab coffee...",
     "source": "fallback"
   },
   "edge_0023": {
     "edge_id": "edge_0023",
-    "sentiment_polarity": 0.4199,
-    "formality_a_to_b": 0.4161,
-    "formality_b_to_a": 0.4433,
+    "sentiment_polarity": 0.4282,
+    "formality_a_to_b": 0.4201,
+    "formality_b_to_a": 0.4399,
     "relationship_label": "extended family",
-    "summary_clue": "5 msg(s); warm, balanced register: Uncle Rich said you're looking around right now \u2014 serious...",
+    "summary_clue": "5 msg(s); warm, balanced register: Sending you that deck tonight! Also happy early birthday!!",
     "source": "fallback"
   },
   "edge_0024": {
     "edge_id": "edge_0024",
-    "sentiment_polarity": 0.191,
-    "formality_a_to_b": 0.49,
-    "formality_b_to_a": 0.5149,
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5766,
     "relationship_label": "former coworker",
-    "summary_clue": "4 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
     "source": "fallback"
   },
   "edge_0025": {
     "edge_id": "edge_0025",
-    "sentiment_polarity": 0.2503,
+    "sentiment_polarity": 0.0064,
     "formality_a_to_b": 0.5269,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "trusted friend",
-    "summary_clue": "3 msg(s); warm, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "relationship_label": "research collaborator",
+    "summary_clue": "3 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
   "edge_0026": {
     "edge_id": "edge_0026",
-    "sentiment_polarity": 0.1303,
-    "formality_a_to_b": 0.5517,
-    "formality_b_to_a": 0.5269,
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4531,
     "relationship_label": "reporting colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
     "source": "fallback"
   },
   "edge_0027": {
     "edge_id": "edge_0027",
-    "sentiment_polarity": 0.1303,
-    "formality_a_to_b": 0.5517,
-    "formality_b_to_a": 0.5269,
+    "sentiment_polarity": 0.1456,
+    "formality_a_to_b": 0.49,
+    "formality_b_to_a": 0.4598,
     "relationship_label": "reporting colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
     "source": "fallback"
   },
   "edge_0028": {
     "edge_id": "edge_0028",
-    "sentiment_polarity": 0.363,
-    "formality_a_to_b": 0.5269,
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.49,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "warm colleague",
-    "summary_clue": "2 msg(s); warm, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "relationship_label": "reporting colleague",
+    "summary_clue": "3 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
     "source": "fallback"
   },
   "edge_0029": {
     "edge_id": "edge_0029",
-    "sentiment_polarity": 0.1303,
-    "formality_a_to_b": 0.4598,
+    "sentiment_polarity": 0.0531,
+    "formality_a_to_b": 0.603,
     "formality_b_to_a": 0.4934,
     "relationship_label": "reporting colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "summary_clue": "4 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
     "source": "fallback"
   },
   "edge_0030": {
     "edge_id": "edge_0030",
-    "sentiment_polarity": 0.1386,
-    "formality_a_to_b": 0.5182,
+    "sentiment_polarity": 0.1992,
+    "formality_a_to_b": 0.4934,
     "formality_b_to_a": 0.4332,
     "relationship_label": "reporting colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0031": {
     "edge_id": "edge_0031",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.4531,
-    "formality_b_to_a": 0.5766,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "sentiment_polarity": 0.291,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4332,
+    "relationship_label": "warm colleague",
+    "summary_clue": "2 msg(s); warm, balanced register: Great running into you at the all-hands! Let's follow up...",
     "source": "fallback"
   },
   "edge_0032": {
     "edge_id": "edge_0032",
-    "sentiment_polarity": 0.1122,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.4332,
+    "sentiment_polarity": 0.0686,
+    "formality_a_to_b": 0.5517,
+    "formality_b_to_a": 0.4531,
     "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
+    "summary_clue": "3 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
     "source": "fallback"
   },
   "edge_0033": {
     "edge_id": "edge_0033",
-    "sentiment_polarity": 0.0686,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.4598,
+    "sentiment_polarity": 0.1059,
+    "formality_a_to_b": 0.4465,
+    "formality_b_to_a": 0.5182,
     "relationship_label": "reporting colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "summary_clue": "4 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
     "source": "fallback"
   },
   "edge_0034": {
     "edge_id": "edge_0034",
-    "sentiment_polarity": 0.0531,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.5149,
+    "sentiment_polarity": 0.1456,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.4934,
     "relationship_label": "reporting colleague",
-    "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
     "source": "fallback"
   },
   "edge_0035": {
     "edge_id": "edge_0035",
-    "sentiment_polarity": 0.2356,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5766,
-    "relationship_label": "warm colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.49,
+    "formality_b_to_a": 0.5502,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "3 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
     "source": "fallback"
   },
   "edge_0036": {
     "edge_id": "edge_0036",
-    "sentiment_polarity": 0.0686,
+    "sentiment_polarity": 0.0531,
     "formality_a_to_b": 0.4934,
     "formality_b_to_a": 0.5269,
     "relationship_label": "reporting colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
     "source": "fallback"
   },
   "edge_0037": {
     "edge_id": "edge_0037",
-    "sentiment_polarity": 0.191,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.6791,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Noted. Please send the revised numbers prior to 3pm.",
+    "sentiment_polarity": 0.2134,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.6279,
+    "relationship_label": "warm colleague",
+    "summary_clue": "4 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
     "source": "fallback"
   },
   "edge_0038": {
     "edge_id": "edge_0038",
-    "sentiment_polarity": 0.0771,
-    "formality_a_to_b": 0.5517,
-    "formality_b_to_a": 0.4332,
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.5269,
     "relationship_label": "mentor",
-    "summary_clue": "3 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
+    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0039": {
     "edge_id": "edge_0039",
-    "sentiment_polarity": 0.0064,
+    "sentiment_polarity": 0.0995,
     "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5766,
+    "formality_b_to_a": 0.4598,
     "relationship_label": "mentor",
-    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "summary_clue": "2 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
     "source": "fallback"
   },
   "edge_0040": {
     "edge_id": "edge_0040",
-    "sentiment_polarity": 0.0064,
+    "sentiment_polarity": 0.0995,
     "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
+    "formality_b_to_a": 0.4598,
     "relationship_label": "former project lead",
-    "summary_clue": "3 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
+    "summary_clue": "2 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
     "source": "fallback"
   },
   "edge_0041": {
     "edge_id": "edge_0041",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4531,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "teammate",
+    "summary_clue": "3 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
     "source": "fallback"
   },
   "edge_0042": {
     "edge_id": "edge_0042",
-    "sentiment_polarity": 0.1456,
-    "formality_a_to_b": 0.49,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "sentiment_polarity": 0.1303,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "teammate",
+    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0043": {
     "edge_id": "edge_0043",
-    "sentiment_polarity": 0.191,
-    "formality_a_to_b": 0.49,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "mentor",
-    "summary_clue": "3 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5517,
+    "formality_b_to_a": 0.5766,
+    "relationship_label": "teammate",
+    "summary_clue": "4 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
     "source": "fallback"
   },
   "edge_0044": {
     "edge_id": "edge_0044",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "former project lead",
-    "summary_clue": "4 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
-    "source": "fallback"
-  },
-  "edge_0045": {
-    "edge_id": "edge_0045",
-    "sentiment_polarity": 0.1992,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.4332,
-    "relationship_label": "teammate",
-    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0046": {
-    "edge_id": "edge_0046",
-    "sentiment_polarity": 0.1122,
-    "formality_a_to_b": 0.6791,
-    "formality_b_to_a": 0.4332,
-    "relationship_label": "mentor",
-    "summary_clue": "2 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
-    "source": "fallback"
-  },
-  "edge_0047": {
-    "edge_id": "edge_0047",
-    "sentiment_polarity": 0.0686,
-    "formality_a_to_b": 0.5517,
-    "formality_b_to_a": 0.4531,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "3 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
-    "source": "fallback"
-  },
-  "edge_0048": {
-    "edge_id": "edge_0048",
-    "sentiment_polarity": 0.1059,
-    "formality_a_to_b": 0.4465,
-    "formality_b_to_a": 0.5182,
-    "relationship_label": "teammate",
-    "summary_clue": "4 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
-    "source": "fallback"
-  },
-  "edge_0049": {
-    "edge_id": "edge_0049",
-    "sentiment_polarity": 0.1456,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.4934,
-    "relationship_label": "former project lead",
-    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
-    "source": "fallback"
-  },
-  "edge_0050": {
-    "edge_id": "edge_0050",
-    "sentiment_polarity": 0.2503,
-    "formality_a_to_b": 0.4531,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "trusted friend",
-    "summary_clue": "3 msg(s); warm, balanced register: Thanks for looping me in on the partner call, went smoothly.",
-    "source": "fallback"
-  },
-  "edge_0051": {
-    "edge_id": "edge_0051",
-    "sentiment_polarity": 0.1684,
-    "formality_a_to_b": 0.5766,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "teammate",
-    "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
-    "source": "fallback"
-  },
-  "edge_0052": {
-    "edge_id": "edge_0052",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "close colleague",
-    "summary_clue": "4 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
-    "source": "fallback"
-  },
-  "edge_0053": {
-    "edge_id": "edge_0053",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0054": {
-    "edge_id": "edge_0054",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.6791,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "2 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
-    "source": "fallback"
-  },
-  "edge_0055": {
-    "edge_id": "edge_0055",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.6791,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "teammate",
-    "summary_clue": "2 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
-    "source": "fallback"
-  },
-  "edge_0056": {
-    "edge_id": "edge_0056",
-    "sentiment_polarity": 0.147,
-    "formality_a_to_b": 0.4399,
-    "formality_b_to_a": 0.4332,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "3 msg(s); neutral, balanced register: Yeah totally down for Friday! What time works?",
-    "source": "fallback"
-  },
-  "edge_0057": {
-    "edge_id": "edge_0057",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5517,
-    "formality_b_to_a": 0.4934,
-    "relationship_label": "teammate",
-    "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0058": {
-    "edge_id": "edge_0058",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5766,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "2 msg(s); neutral, balanced register: On my calendar. Will follow up Monday.",
-    "source": "fallback"
-  },
-  "edge_0059": {
-    "edge_id": "edge_0059",
     "sentiment_polarity": 0.0594,
     "formality_a_to_b": 0.4598,
     "formality_b_to_a": 0.48,
@@ -530,8 +395,8 @@
     "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
-  "edge_0060": {
-    "edge_id": "edge_0060",
+  "edge_0045": {
+    "edge_id": "edge_0045",
     "sentiment_polarity": 0.0686,
     "formality_a_to_b": 0.5149,
     "formality_b_to_a": 0.5269,
@@ -539,125 +404,125 @@
     "summary_clue": "3 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
     "source": "fallback"
   },
-  "edge_0061": {
-    "edge_id": "edge_0061",
+  "edge_0046": {
+    "edge_id": "edge_0046",
     "sentiment_polarity": 0.0064,
     "formality_a_to_b": 0.4934,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "close colleague",
+    "relationship_label": "cross-functional partner",
     "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
-  "edge_0062": {
-    "edge_id": "edge_0062",
-    "sentiment_polarity": 0.0064,
+  "edge_0047": {
+    "edge_id": "edge_0047",
+    "sentiment_polarity": 0.1226,
     "formality_a_to_b": 0.5269,
     "formality_b_to_a": 0.5517,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "4 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "relationship_label": "cross-functional partner",
+    "summary_clue": "4 msg(s); neutral, balanced register: On my calendar. Will follow up Monday.",
     "source": "fallback"
   },
-  "edge_0063": {
-    "edge_id": "edge_0063",
+  "edge_0048": {
+    "edge_id": "edge_0048",
     "sentiment_polarity": 0.0594,
     "formality_a_to_b": 0.4934,
     "formality_b_to_a": 0.4465,
-    "relationship_label": "reporting colleague",
+    "relationship_label": "mentor",
     "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
-  "edge_0064": {
-    "edge_id": "edge_0064",
+  "edge_0049": {
+    "edge_id": "edge_0049",
     "sentiment_polarity": 0.1518,
     "formality_a_to_b": 0.48,
     "formality_b_to_a": 0.4934,
-    "relationship_label": "reporting colleague",
+    "relationship_label": "teammate",
     "summary_clue": "4 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
     "source": "fallback"
   },
-  "edge_0065": {
-    "edge_id": "edge_0065",
-    "sentiment_polarity": 0.191,
+  "edge_0050": {
+    "edge_id": "edge_0050",
+    "sentiment_polarity": 0.4029,
     "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "formality_b_to_a": 0.5766,
+    "relationship_label": "trusted friend",
+    "summary_clue": "2 msg(s); warm, balanced register: Received. Thank you for the update.",
     "source": "fallback"
   },
-  "edge_0066": {
-    "edge_id": "edge_0066",
-    "sentiment_polarity": 0.0531,
+  "edge_0051": {
+    "edge_id": "edge_0051",
+    "sentiment_polarity": 0.0995,
     "formality_a_to_b": 0.49,
-    "formality_b_to_a": 0.5517,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "teammate",
+    "summary_clue": "4 msg(s); neutral, balanced register: Appreciate the work on the Q3 board deck.",
     "source": "fallback"
   },
-  "edge_0067": {
-    "edge_id": "edge_0067",
+  "edge_0052": {
+    "edge_id": "edge_0052",
     "sentiment_polarity": 0.0064,
     "formality_a_to_b": 0.4598,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "reporting colleague",
+    "relationship_label": "mentor",
     "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
-  "edge_0068": {
-    "edge_id": "edge_0068",
+  "edge_0053": {
+    "edge_id": "edge_0053",
     "sentiment_polarity": 0.191,
     "formality_a_to_b": 0.4934,
     "formality_b_to_a": 0.49,
-    "relationship_label": "reporting colleague",
+    "relationship_label": "cross-functional partner",
     "summary_clue": "4 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
     "source": "fallback"
   },
-  "edge_0069": {
-    "edge_id": "edge_0069",
+  "edge_0054": {
+    "edge_id": "edge_0054",
     "sentiment_polarity": 0.1303,
     "formality_a_to_b": 0.49,
     "formality_b_to_a": 0.4531,
-    "relationship_label": "reporting colleague",
+    "relationship_label": "teammate",
     "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
     "source": "fallback"
   },
-  "edge_0070": {
-    "edge_id": "edge_0070",
+  "edge_0055": {
+    "edge_id": "edge_0055",
     "sentiment_polarity": 0.0064,
     "formality_a_to_b": 0.5269,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "reporting colleague",
+    "relationship_label": "former project lead",
     "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
-  "edge_0071": {
-    "edge_id": "edge_0071",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.4531,
+  "edge_0056": {
+    "edge_id": "edge_0056",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5502,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "relationship_label": "former project lead",
+    "summary_clue": "2 msg(s); neutral, balanced register: Acknowledged. Will review Thursday.",
     "source": "fallback"
   },
-  "edge_0072": {
-    "edge_id": "edge_0072",
-    "sentiment_polarity": 0.0064,
+  "edge_0057": {
+    "edge_id": "edge_0057",
+    "sentiment_polarity": 0.0995,
     "formality_a_to_b": 0.4598,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "relationship_label": "mentor",
+    "summary_clue": "2 msg(s); neutral, balanced register: Good catch. Let's align before the board call.",
     "source": "fallback"
   },
-  "edge_0073": {
-    "edge_id": "edge_0073",
+  "edge_0058": {
+    "edge_id": "edge_0058",
     "sentiment_polarity": 0.1122,
     "formality_a_to_b": 0.5269,
     "formality_b_to_a": 0.4332,
-    "relationship_label": "teammate",
+    "relationship_label": "mentor",
     "summary_clue": "2 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
     "source": "fallback"
   },
-  "edge_0074": {
-    "edge_id": "edge_0074",
+  "edge_0059": {
+    "edge_id": "edge_0059",
     "sentiment_polarity": 0.0995,
     "formality_a_to_b": 0.49,
     "formality_b_to_a": 0.5149,
@@ -665,332 +530,350 @@
     "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
     "source": "fallback"
   },
-  "edge_0075": {
-    "edge_id": "edge_0075",
-    "sentiment_polarity": 0.0995,
+  "edge_0060": {
+    "edge_id": "edge_0060",
+    "sentiment_polarity": 0.191,
     "formality_a_to_b": 0.5269,
     "formality_b_to_a": 0.4531,
-    "relationship_label": "close colleague",
+    "relationship_label": "cross-functional partner",
     "summary_clue": "2 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "source": "fallback"
+  },
+  "edge_0061": {
+    "edge_id": "edge_0061",
+    "sentiment_polarity": 0.1386,
+    "formality_a_to_b": 0.5182,
+    "formality_b_to_a": 0.4332,
+    "relationship_label": "teammate",
+    "summary_clue": "3 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "source": "fallback"
+  },
+  "edge_0062": {
+    "edge_id": "edge_0062",
+    "sentiment_polarity": 0.1122,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4332,
+    "relationship_label": "mentor",
+    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "source": "fallback"
+  },
+  "edge_0063": {
+    "edge_id": "edge_0063",
+    "sentiment_polarity": 0.0594,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.48,
+    "relationship_label": "cross-functional partner",
+    "summary_clue": "4 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
+    "source": "fallback"
+  },
+  "edge_0064": {
+    "edge_id": "edge_0064",
+    "sentiment_polarity": 0.0686,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "teammate",
+    "summary_clue": "3 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
+    "source": "fallback"
+  },
+  "edge_0065": {
+    "edge_id": "edge_0065",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "mentor",
+    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "source": "fallback"
+  },
+  "edge_0066": {
+    "edge_id": "edge_0066",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5517,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "3 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "source": "fallback"
+  },
+  "edge_0067": {
+    "edge_id": "edge_0067",
+    "sentiment_polarity": -0.4379,
+    "formality_a_to_b": 0.7028,
+    "formality_b_to_a": 0.5,
+    "relationship_label": "cold contact",
+    "summary_clue": "3 msg(s); cool, balanced register: Following up politely on my previous correspondence regar...",
+    "source": "fallback"
+  },
+  "edge_0068": {
+    "edge_id": "edge_0068",
+    "sentiment_polarity": 0.0531,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.49,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "4 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "source": "fallback"
+  },
+  "edge_0069": {
+    "edge_id": "edge_0069",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5182,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "3 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "source": "fallback"
+  },
+  "edge_0070": {
+    "edge_id": "edge_0070",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4934,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "source": "fallback"
+  },
+  "edge_0071": {
+    "edge_id": "edge_0071",
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
+    "source": "fallback"
+  },
+  "edge_0072": {
+    "edge_id": "edge_0072",
+    "sentiment_polarity": 0.1386,
+    "formality_a_to_b": 0.4465,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "source": "fallback"
+  },
+  "edge_0073": {
+    "edge_id": "edge_0073",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.4531,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
+    "source": "fallback"
+  },
+  "edge_0074": {
+    "edge_id": "edge_0074",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "2 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "source": "fallback"
+  },
+  "edge_0075": {
+    "edge_id": "edge_0075",
+    "sentiment_polarity": 0.0686,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
     "source": "fallback"
   },
   "edge_0076": {
     "edge_id": "edge_0076",
-    "sentiment_polarity": 0.1386,
-    "formality_a_to_b": 0.5182,
-    "formality_b_to_a": 0.4332,
-    "relationship_label": "mentor",
+    "sentiment_polarity": 0.0771,
+    "formality_a_to_b": 0.5049,
+    "formality_b_to_a": 0.5766,
+    "relationship_label": "reporting colleague",
     "summary_clue": "3 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
     "source": "fallback"
   },
   "edge_0077": {
     "edge_id": "edge_0077",
     "sentiment_polarity": 0.1122,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4332,
+    "formality_a_to_b": 0.4332,
+    "formality_b_to_a": 0.5269,
     "relationship_label": "teammate",
-    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
   "edge_0078": {
     "edge_id": "edge_0078",
-    "sentiment_polarity": 0.2694,
+    "sentiment_polarity": 0.1518,
     "formality_a_to_b": 0.4465,
-    "formality_b_to_a": 0.4665,
-    "relationship_label": "trusted friend",
-    "summary_clue": "4 msg(s); warm, balanced register: Happy to introduce you anytime, just say the word!",
+    "formality_b_to_a": 0.4934,
+    "relationship_label": "teammate",
+    "summary_clue": "4 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
     "source": "fallback"
   },
   "edge_0079": {
     "edge_id": "edge_0079",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4531,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.6551,
+    "formality_b_to_a": 0.5,
+    "relationship_label": "mentor",
+    "summary_clue": "3 msg(s); neutral, balanced register: Following up politely on my previous correspondence regar...",
     "source": "fallback"
   },
   "edge_0080": {
     "edge_id": "edge_0080",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
+    "sentiment_polarity": 0.1122,
+    "formality_a_to_b": 0.4332,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "teammate",
-    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
+    "relationship_label": "former project lead",
+    "summary_clue": "2 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
     "source": "fallback"
   },
   "edge_0081": {
     "edge_id": "edge_0081",
-    "sentiment_polarity": 0.0594,
-    "formality_a_to_b": 0.4465,
+    "sentiment_polarity": 0.0686,
+    "formality_a_to_b": 0.5766,
     "formality_b_to_a": 0.5182,
-    "relationship_label": "close colleague",
-    "summary_clue": "4 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "relationship_label": "teammate",
+    "summary_clue": "3 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
     "source": "fallback"
   },
   "edge_0082": {
     "edge_id": "edge_0082",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5182,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "close colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.4531,
+    "relationship_label": "teammate",
+    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0083": {
     "edge_id": "edge_0083",
-    "sentiment_polarity": 0.0531,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.49,
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.4598,
     "relationship_label": "close colleague",
-    "summary_clue": "4 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "summary_clue": "2 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
     "source": "fallback"
   },
   "edge_0084": {
     "edge_id": "edge_0084",
     "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5182,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "3 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "mentor",
+    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
     "source": "fallback"
   },
   "edge_0085": {
     "edge_id": "edge_0085",
     "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4934,
-    "relationship_label": "close colleague",
-    "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "formality_a_to_b": 0.5766,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "teammate",
+    "summary_clue": "2 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
     "source": "fallback"
   },
   "edge_0086": {
     "edge_id": "edge_0086",
-    "sentiment_polarity": 0.191,
+    "sentiment_polarity": 0.0064,
     "formality_a_to_b": 0.6791,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "close colleague",
+    "relationship_label": "mentor",
     "summary_clue": "2 msg(s); neutral, balanced register: Noted. Please send the revised numbers prior to 3pm.",
     "source": "fallback"
   },
   "edge_0087": {
     "edge_id": "edge_0087",
-    "sentiment_polarity": 0.1386,
-    "formality_a_to_b": 0.4465,
+    "sentiment_polarity": 0.0686,
+    "formality_a_to_b": 0.49,
     "formality_b_to_a": 0.4598,
-    "relationship_label": "teammate",
-    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "relationship_label": "former project lead",
+    "summary_clue": "3 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
     "source": "fallback"
   },
   "edge_0088": {
     "edge_id": "edge_0088",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.6791,
-    "formality_b_to_a": 0.4531,
-    "relationship_label": "former project lead",
-    "summary_clue": "2 msg(s); neutral, balanced register: Noted. Please send the revised numbers prior to 3pm.",
+    "sentiment_polarity": 0.1386,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.4332,
+    "relationship_label": "cross-functional partner",
+    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
     "source": "fallback"
   },
   "edge_0089": {
     "edge_id": "edge_0089",
-    "sentiment_polarity": 0.0319,
-    "formality_a_to_b": 0.4267,
-    "formality_b_to_a": 0.4731,
-    "relationship_label": "close colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Just sent over the notes \u2014 hope they help with your prep!",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "cross-functional partner",
+    "summary_clue": "3 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
   "edge_0090": {
     "edge_id": "edge_0090",
-    "sentiment_polarity": 0.1992,
-    "formality_a_to_b": 0.4565,
-    "formality_b_to_a": 0.4332,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "3 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5517,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "close colleague",
+    "summary_clue": "3 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
   "edge_0091": {
     "edge_id": "edge_0091",
-    "sentiment_polarity": 0.0594,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.48,
-    "relationship_label": "teammate",
-    "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.6791,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "cross-functional partner",
+    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0092": {
     "edge_id": "edge_0092",
-    "sentiment_polarity": 0.191,
-    "formality_a_to_b": 0.49,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "teammate",
-    "summary_clue": "3 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "sentiment_polarity": 0.1303,
+    "formality_a_to_b": 0.6791,
+    "formality_b_to_a": 0.4934,
+    "relationship_label": "mentor",
+    "summary_clue": "3 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
     "source": "fallback"
   },
   "edge_0093": {
     "edge_id": "edge_0093",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "close colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
+    "sentiment_polarity": 0.2582,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.4332,
+    "relationship_label": "trusted friend",
+    "summary_clue": "3 msg(s); warm, balanced register: Thanks for looping me in on the partner call, went smoothly.",
     "source": "fallback"
   },
   "edge_0094": {
     "edge_id": "edge_0094",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.5269,
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4531,
     "relationship_label": "close colleague",
-    "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "summary_clue": "3 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
     "source": "fallback"
   },
   "edge_0095": {
     "edge_id": "edge_0095",
-    "sentiment_polarity": 0.0771,
-    "formality_a_to_b": 0.5049,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "3 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "close colleague",
+    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0096": {
     "edge_id": "edge_0096",
-    "sentiment_polarity": 0.0531,
-    "formality_a_to_b": 0.4565,
-    "formality_b_to_a": 0.4934,
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4598,
     "relationship_label": "teammate",
-    "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
+    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
   "edge_0097": {
     "edge_id": "edge_0097",
-    "sentiment_polarity": 0.0064,
+    "sentiment_polarity": 0.0995,
     "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4598,
+    "formality_b_to_a": 0.4531,
     "relationship_label": "former project lead",
-    "summary_clue": "2 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "summary_clue": "2 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
     "source": "fallback"
   },
   "edge_0098": {
     "edge_id": "edge_0098",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5766,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "2 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
-    "source": "fallback"
-  },
-  "edge_0099": {
-    "edge_id": "edge_0099",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "former project lead",
-    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0100": {
-    "edge_id": "edge_0100",
-    "sentiment_polarity": 0.0686,
-    "formality_a_to_b": 0.49,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
-    "source": "fallback"
-  },
-  "edge_0101": {
-    "edge_id": "edge_0101",
-    "sentiment_polarity": 0.1386,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.4332,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
-    "source": "fallback"
-  },
-  "edge_0102": {
-    "edge_id": "edge_0102",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
-    "source": "fallback"
-  },
-  "edge_0103": {
-    "edge_id": "edge_0103",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5517,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
-    "source": "fallback"
-  },
-  "edge_0104": {
-    "edge_id": "edge_0104",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0105": {
-    "edge_id": "edge_0105",
-    "sentiment_polarity": 0.1303,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
-    "source": "fallback"
-  },
-  "edge_0106": {
-    "edge_id": "edge_0106",
-    "sentiment_polarity": 0.2582,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.4332,
-    "relationship_label": "warm colleague",
-    "summary_clue": "3 msg(s); warm, balanced register: Thanks for looping me in on the partner call, went smoothly.",
-    "source": "fallback"
-  },
-  "edge_0107": {
-    "edge_id": "edge_0107",
-    "sentiment_polarity": 0.191,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4531,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
-    "source": "fallback"
-  },
-  "edge_0108": {
-    "edge_id": "edge_0108",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0109": {
-    "edge_id": "edge_0109",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
-    "source": "fallback"
-  },
-  "edge_0110": {
-    "edge_id": "edge_0110",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4531,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "2 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
-    "source": "fallback"
-  },
-  "edge_0111": {
-    "edge_id": "edge_0111",
     "sentiment_polarity": 0.1122,
     "formality_a_to_b": 0.48,
     "formality_b_to_a": 0.48,
@@ -998,13 +881,130 @@
     "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
     "source": "fallback"
   },
-  "edge_0112": {
-    "edge_id": "edge_0112",
+  "edge_0099": {
+    "edge_id": "edge_0099",
     "sentiment_polarity": 0.2793,
     "formality_a_to_b": 0.5269,
     "formality_b_to_a": 0.4598,
-    "relationship_label": "trusted friend",
+    "relationship_label": "warm colleague",
     "summary_clue": "2 msg(s); warm, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "source": "fallback"
+  },
+  "edge_0100": {
+    "edge_id": "edge_0100",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4531,
+    "relationship_label": "teammate",
+    "summary_clue": "2 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "source": "fallback"
+  },
+  "edge_0101": {
+    "edge_id": "edge_0101",
+    "sentiment_polarity": 0.2503,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "warm colleague",
+    "summary_clue": "3 msg(s); warm, balanced register: Quick question on the vendor timeline before Friday's sta...",
+    "source": "fallback"
+  },
+  "edge_0102": {
+    "edge_id": "edge_0102",
+    "sentiment_polarity": 0.0771,
+    "formality_a_to_b": 0.4465,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "3 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
+    "source": "fallback"
+  },
+  "edge_0103": {
+    "edge_id": "edge_0103",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5517,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "source": "fallback"
+  },
+  "edge_0104": {
+    "edge_id": "edge_0104",
+    "sentiment_polarity": 0.0771,
+    "formality_a_to_b": 0.5049,
+    "formality_b_to_a": 0.5766,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "3 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "source": "fallback"
+  },
+  "edge_0105": {
+    "edge_id": "edge_0105",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4531,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "source": "fallback"
+  },
+  "edge_0106": {
+    "edge_id": "edge_0106",
+    "sentiment_polarity": 0.0531,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.5517,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "4 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "source": "fallback"
+  },
+  "edge_0107": {
+    "edge_id": "edge_0107",
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "2 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "source": "fallback"
+  },
+  "edge_0108": {
+    "edge_id": "edge_0108",
+    "sentiment_polarity": 0.1518,
+    "formality_a_to_b": 0.49,
+    "formality_b_to_a": 0.4431,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "4 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "source": "fallback"
+  },
+  "edge_0109": {
+    "edge_id": "edge_0109",
+    "sentiment_polarity": 0.1518,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.48,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "source": "fallback"
+  },
+  "edge_0110": {
+    "edge_id": "edge_0110",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4531,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "source": "fallback"
+  },
+  "edge_0111": {
+    "edge_id": "edge_0111",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4565,
+    "formality_b_to_a": 0.49,
+    "relationship_label": "cross-functional partner",
+    "summary_clue": "4 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "source": "fallback"
+  },
+  "edge_0112": {
+    "edge_id": "edge_0112",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5182,
+    "formality_b_to_a": 0.5766,
+    "relationship_label": "close colleague",
+    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0113": {
@@ -1012,183 +1012,57 @@
     "sentiment_polarity": 0.0995,
     "formality_a_to_b": 0.5269,
     "formality_b_to_a": 0.4531,
-    "relationship_label": "close colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "relationship_label": "cross-functional partner",
+    "summary_clue": "2 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
     "source": "fallback"
   },
   "edge_0114": {
     "edge_id": "edge_0114",
-    "sentiment_polarity": 0.2503,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.5269,
+    "sentiment_polarity": 0.2154,
+    "formality_a_to_b": 0.4267,
+    "formality_b_to_a": 0.4332,
     "relationship_label": "trusted friend",
-    "summary_clue": "3 msg(s); warm, balanced register: Quick question on the vendor timeline before Friday's sta...",
+    "summary_clue": "2 msg(s); neutral, balanced register: Yeah totally down for Friday! What time works?",
     "source": "fallback"
   },
   "edge_0115": {
     "edge_id": "edge_0115",
-    "sentiment_polarity": 0.0771,
-    "formality_a_to_b": 0.4465,
-    "formality_b_to_a": 0.5269,
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4565,
     "relationship_label": "teammate",
-    "summary_clue": "3 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
+    "summary_clue": "4 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
     "source": "fallback"
   },
   "edge_0116": {
     "edge_id": "edge_0116",
     "sentiment_polarity": 0.0995,
     "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5517,
-    "relationship_label": "close colleague",
-    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "formality_b_to_a": 0.4531,
+    "relationship_label": "teammate",
+    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
   "edge_0117": {
     "edge_id": "edge_0117",
-    "sentiment_polarity": 0.0771,
-    "formality_a_to_b": 0.5049,
-    "formality_b_to_a": 0.5766,
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5182,
+    "formality_b_to_a": 0.4598,
     "relationship_label": "mentor",
-    "summary_clue": "3 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0118": {
     "edge_id": "edge_0118",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.4531,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "mentor",
-    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "sentiment_polarity": 0.1456,
+    "formality_a_to_b": 0.49,
+    "formality_b_to_a": 0.5517,
+    "relationship_label": "teammate",
+    "summary_clue": "4 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
     "source": "fallback"
   },
   "edge_0119": {
     "edge_id": "edge_0119",
-    "sentiment_polarity": 0.0531,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.5517,
-    "relationship_label": "former project lead",
-    "summary_clue": "4 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
-    "source": "fallback"
-  },
-  "edge_0120": {
-    "edge_id": "edge_0120",
-    "sentiment_polarity": 0.191,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "2 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
-    "source": "fallback"
-  },
-  "edge_0121": {
-    "edge_id": "edge_0121",
-    "sentiment_polarity": 0.1518,
-    "formality_a_to_b": 0.49,
-    "formality_b_to_a": 0.4431,
-    "relationship_label": "teammate",
-    "summary_clue": "4 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
-    "source": "fallback"
-  },
-  "edge_0122": {
-    "edge_id": "edge_0122",
-    "sentiment_polarity": 0.1518,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.48,
-    "relationship_label": "teammate",
-    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
-    "source": "fallback"
-  },
-  "edge_0123": {
-    "edge_id": "edge_0123",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.4531,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
-    "source": "fallback"
-  },
-  "edge_0124": {
-    "edge_id": "edge_0124",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.4565,
-    "formality_b_to_a": 0.49,
-    "relationship_label": "teammate",
-    "summary_clue": "4 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
-    "source": "fallback"
-  },
-  "edge_0125": {
-    "edge_id": "edge_0125",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5182,
-    "formality_b_to_a": 0.5766,
-    "relationship_label": "close colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0126": {
-    "edge_id": "edge_0126",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4531,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "2 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
-    "source": "fallback"
-  },
-  "edge_0127": {
-    "edge_id": "edge_0127",
-    "sentiment_polarity": 0.291,
-    "formality_a_to_b": 0.4332,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "trusted friend",
-    "summary_clue": "2 msg(s); warm, balanced register: Great running into you at the all-hands! Let's follow up...",
-    "source": "fallback"
-  },
-  "edge_0128": {
-    "edge_id": "edge_0128",
-    "sentiment_polarity": 0.0531,
-    "formality_a_to_b": 0.5766,
-    "formality_b_to_a": 0.5182,
-    "relationship_label": "teammate",
-    "summary_clue": "4 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
-    "source": "fallback"
-  },
-  "edge_0129": {
-    "edge_id": "edge_0129",
-    "sentiment_polarity": 0.191,
-    "formality_a_to_b": 0.4531,
-    "formality_b_to_a": 0.4531,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "2 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
-    "source": "fallback"
-  },
-  "edge_0130": {
-    "edge_id": "edge_0130",
-    "sentiment_polarity": -0.4379,
-    "formality_a_to_b": 0.5,
-    "formality_b_to_a": 0.6876,
-    "relationship_label": "cold contact",
-    "summary_clue": "3 msg(s); cool, balanced register: Dear Sir/Madam, I hope this message finds you well. I wou...",
-    "source": "fallback"
-  },
-  "edge_0131": {
-    "edge_id": "edge_0131",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "former project lead",
-    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0132": {
-    "edge_id": "edge_0132",
-    "sentiment_polarity": 0.1456,
-    "formality_a_to_b": 0.49,
-    "formality_b_to_a": 0.5517,
-    "relationship_label": "former project lead",
-    "summary_clue": "4 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
-    "source": "fallback"
-  },
-  "edge_0133": {
-    "edge_id": "edge_0133",
     "sentiment_polarity": 0.1456,
     "formality_a_to_b": 0.4934,
     "formality_b_to_a": 0.4934,
@@ -1196,611 +1070,611 @@
     "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
     "source": "fallback"
   },
-  "edge_0134": {
-    "edge_id": "edge_0134",
+  "edge_0120": {
+    "edge_id": "edge_0120",
     "sentiment_polarity": 0.0064,
     "formality_a_to_b": 0.5269,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "teammate",
+    "relationship_label": "former project lead",
     "summary_clue": "2 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "source": "fallback"
+  },
+  "edge_0121": {
+    "edge_id": "edge_0121",
+    "sentiment_polarity": 0.0686,
+    "formality_a_to_b": 0.5182,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "cross-functional partner",
+    "summary_clue": "3 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "source": "fallback"
+  },
+  "edge_0122": {
+    "edge_id": "edge_0122",
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.4531,
+    "relationship_label": "former project lead",
+    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "source": "fallback"
+  },
+  "edge_0123": {
+    "edge_id": "edge_0123",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "cross-functional partner",
+    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "source": "fallback"
+  },
+  "edge_0124": {
+    "edge_id": "edge_0124",
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4934,
+    "relationship_label": "cross-functional partner",
+    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "source": "fallback"
+  },
+  "edge_0125": {
+    "edge_id": "edge_0125",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "former project lead",
+    "summary_clue": "2 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "source": "fallback"
+  },
+  "edge_0126": {
+    "edge_id": "edge_0126",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "cross-functional partner",
+    "summary_clue": "2 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "source": "fallback"
+  },
+  "edge_0127": {
+    "edge_id": "edge_0127",
+    "sentiment_polarity": 0.158,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.4332,
+    "relationship_label": "teammate",
+    "summary_clue": "4 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
+    "source": "fallback"
+  },
+  "edge_0128": {
+    "edge_id": "edge_0128",
+    "sentiment_polarity": 0.0686,
+    "formality_a_to_b": 0.49,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "close colleague",
+    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "source": "fallback"
+  },
+  "edge_0129": {
+    "edge_id": "edge_0129",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.5182,
+    "relationship_label": "mentor",
+    "summary_clue": "4 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "source": "fallback"
+  },
+  "edge_0130": {
+    "edge_id": "edge_0130",
+    "sentiment_polarity": 0.1059,
+    "formality_a_to_b": 0.4565,
+    "formality_b_to_a": 0.48,
+    "relationship_label": "mentor",
+    "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
+    "source": "fallback"
+  },
+  "edge_0131": {
+    "edge_id": "edge_0131",
+    "sentiment_polarity": 0.0531,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.4934,
+    "relationship_label": "former project lead",
+    "summary_clue": "4 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "source": "fallback"
+  },
+  "edge_0132": {
+    "edge_id": "edge_0132",
+    "sentiment_polarity": 0.0531,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.49,
+    "relationship_label": "cross-functional partner",
+    "summary_clue": "4 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "source": "fallback"
+  },
+  "edge_0133": {
+    "edge_id": "edge_0133",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "teammate",
+    "summary_clue": "3 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "source": "fallback"
+  },
+  "edge_0134": {
+    "edge_id": "edge_0134",
+    "sentiment_polarity": 0.0686,
+    "formality_a_to_b": 0.5517,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "mentor",
+    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
     "source": "fallback"
   },
   "edge_0135": {
     "edge_id": "edge_0135",
-    "sentiment_polarity": 0.0686,
-    "formality_a_to_b": 0.5182,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "close colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.5766,
+    "relationship_label": "mentor",
+    "summary_clue": "4 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
     "source": "fallback"
   },
   "edge_0136": {
     "edge_id": "edge_0136",
-    "sentiment_polarity": 0.3306,
-    "formality_a_to_b": 0.5,
-    "formality_b_to_a": 0.4465,
-    "relationship_label": "warm colleague",
-    "summary_clue": "3 msg(s); warm, balanced register: Thank you!! You saved me on that last-minute review",
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "cross-functional partner",
+    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
   "edge_0137": {
     "edge_id": "edge_0137",
     "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.5766,
-    "relationship_label": "former project lead",
-    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "teammate",
+    "summary_clue": "3 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
   "edge_0138": {
     "edge_id": "edge_0138",
-    "sentiment_polarity": 0.191,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "former project lead",
-    "summary_clue": "2 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.5517,
+    "formality_b_to_a": 0.4934,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
     "source": "fallback"
   },
   "edge_0139": {
     "edge_id": "edge_0139",
-    "sentiment_polarity": 0.3741,
-    "formality_a_to_b": 0.5,
-    "formality_b_to_a": 0.5,
-    "relationship_label": "warm colleague",
-    "summary_clue": "4 msg(s); warm, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "sentiment_polarity": 0.1518,
+    "formality_a_to_b": 0.48,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
     "source": "fallback"
   },
   "edge_0140": {
     "edge_id": "edge_0140",
-    "sentiment_polarity": 0.2073,
-    "formality_a_to_b": 0.4465,
-    "formality_b_to_a": 0.4332,
-    "relationship_label": "warm colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "3 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
   "edge_0141": {
     "edge_id": "edge_0141",
-    "sentiment_polarity": 0.191,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4598,
+    "sentiment_polarity": 0.1226,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.5517,
     "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "summary_clue": "4 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
     "source": "fallback"
   },
   "edge_0142": {
     "edge_id": "edge_0142",
     "sentiment_polarity": 0.0995,
     "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.5269,
+    "formality_b_to_a": 0.4531,
     "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "summary_clue": "2 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
     "source": "fallback"
   },
   "edge_0143": {
     "edge_id": "edge_0143",
-    "sentiment_polarity": 0.1184,
-    "formality_a_to_b": 0.4531,
-    "formality_b_to_a": 0.5,
+    "sentiment_polarity": 0.0686,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.6791,
     "relationship_label": "reporting colleague",
-    "summary_clue": "4 msg(s); neutral, balanced register: Just sent over the notes \u2014 hope they help with your prep!",
+    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
     "source": "fallback"
   },
   "edge_0144": {
     "edge_id": "edge_0144",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.5766,
-    "formality_b_to_a": 0.4598,
+    "sentiment_polarity": 0.1971,
+    "formality_a_to_b": 0.48,
+    "formality_b_to_a": 0.5149,
     "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Good catch. Let's align before the board call.",
+    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
     "source": "fallback"
   },
   "edge_0145": {
     "edge_id": "edge_0145",
-    "sentiment_polarity": 0.1386,
-    "formality_a_to_b": 0.4465,
-    "formality_b_to_a": 0.4598,
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.4934,
     "relationship_label": "reporting colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0146": {
     "edge_id": "edge_0146",
-    "sentiment_polarity": 0.0531,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.49,
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5269,
     "relationship_label": "reporting colleague",
-    "summary_clue": "4 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "summary_clue": "2 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
     "source": "fallback"
   },
   "edge_0147": {
     "edge_id": "edge_0147",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.5269,
+    "sentiment_polarity": 0.1122,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4332,
     "relationship_label": "reporting colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
     "source": "fallback"
   },
   "edge_0148": {
     "edge_id": "edge_0148",
-    "sentiment_polarity": 0.0686,
-    "formality_a_to_b": 0.5517,
-    "formality_b_to_a": 0.4598,
+    "sentiment_polarity": 0.1971,
+    "formality_a_to_b": 0.4565,
+    "formality_b_to_a": 0.48,
     "relationship_label": "reporting colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
     "source": "fallback"
   },
   "edge_0149": {
     "edge_id": "edge_0149",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.5766,
+    "sentiment_polarity": 0.0594,
+    "formality_a_to_b": 0.5517,
+    "formality_b_to_a": 0.4465,
     "relationship_label": "reporting colleague",
     "summary_clue": "4 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
     "source": "fallback"
   },
   "edge_0150": {
     "edge_id": "edge_0150",
-    "sentiment_polarity": 0.191,
+    "sentiment_polarity": 0.0064,
     "formality_a_to_b": 0.5269,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "reporting colleague",
+    "relationship_label": "cross-functional partner",
     "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
   "edge_0151": {
     "edge_id": "edge_0151",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.6791,
+    "sentiment_polarity": 0.1122,
+    "formality_a_to_b": 0.4332,
     "formality_b_to_a": 0.5269,
     "relationship_label": "teammate",
-    "summary_clue": "3 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
+    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
   "edge_0152": {
     "edge_id": "edge_0152",
-    "sentiment_polarity": 0.1518,
-    "formality_a_to_b": 0.5517,
-    "formality_b_to_a": 0.4465,
-    "relationship_label": "teammate",
-    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "sentiment_polarity": 0.0686,
+    "formality_a_to_b": 0.4565,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "mentor",
+    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0153": {
     "edge_id": "edge_0153",
-    "sentiment_polarity": 0.1059,
-    "formality_a_to_b": 0.603,
-    "formality_b_to_a": 0.48,
-    "relationship_label": "mentor",
-    "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "former project lead",
+    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
     "source": "fallback"
   },
   "edge_0154": {
     "edge_id": "edge_0154",
     "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4934,
+    "formality_a_to_b": 0.5517,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "teammate",
+    "relationship_label": "cross-functional partner",
     "summary_clue": "3 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
   "edge_0155": {
     "edge_id": "edge_0155",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5517,
-    "formality_b_to_a": 0.4934,
-    "relationship_label": "teammate",
-    "summary_clue": "4 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "sentiment_polarity": 0.1059,
+    "formality_a_to_b": 0.48,
+    "formality_b_to_a": 0.49,
+    "relationship_label": "cross-functional partner",
+    "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
     "source": "fallback"
   },
   "edge_0156": {
     "edge_id": "edge_0156",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.4531,
-    "relationship_label": "close colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5766,
+    "relationship_label": "former project lead",
+    "summary_clue": "2 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
     "source": "fallback"
   },
   "edge_0157": {
     "edge_id": "edge_0157",
     "sentiment_polarity": 0.0686,
-    "formality_a_to_b": 0.5269,
+    "formality_a_to_b": 0.49,
     "formality_b_to_a": 0.4598,
-    "relationship_label": "mentor",
-    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "relationship_label": "former project lead",
+    "summary_clue": "3 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
     "source": "fallback"
   },
   "edge_0158": {
     "edge_id": "edge_0158",
-    "sentiment_polarity": 0.2753,
-    "formality_a_to_b": 0.4565,
-    "formality_b_to_a": 0.398,
-    "relationship_label": "trusted friend",
-    "summary_clue": "4 msg(s); warm, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "former project lead",
+    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
     "source": "fallback"
   },
   "edge_0159": {
     "edge_id": "edge_0159",
-    "sentiment_polarity": 0.1456,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.4565,
-    "relationship_label": "former project lead",
-    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
-    "source": "fallback"
-  },
-  "edge_0160": {
-    "edge_id": "edge_0160",
-    "sentiment_polarity": 0.0771,
-    "formality_a_to_b": 0.48,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "mentor",
-    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0161": {
-    "edge_id": "edge_0161",
-    "sentiment_polarity": 0.1971,
-    "formality_a_to_b": 0.4565,
-    "formality_b_to_a": 0.48,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
-    "source": "fallback"
-  },
-  "edge_0162": {
-    "edge_id": "edge_0162",
-    "sentiment_polarity": 0.0594,
-    "formality_a_to_b": 0.5517,
-    "formality_b_to_a": 0.4465,
-    "relationship_label": "mentor",
-    "summary_clue": "4 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
-    "source": "fallback"
-  },
-  "edge_0163": {
-    "edge_id": "edge_0163",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "mentor",
-    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
-    "source": "fallback"
-  },
-  "edge_0164": {
-    "edge_id": "edge_0164",
-    "sentiment_polarity": 0.1122,
-    "formality_a_to_b": 0.4332,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
-    "source": "fallback"
-  },
-  "edge_0165": {
-    "edge_id": "edge_0165",
-    "sentiment_polarity": 0.0686,
-    "formality_a_to_b": 0.4565,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "mentor",
-    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0166": {
-    "edge_id": "edge_0166",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "mentor",
-    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
-    "source": "fallback"
-  },
-  "edge_0167": {
-    "edge_id": "edge_0167",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5517,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "former project lead",
-    "summary_clue": "3 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
-    "source": "fallback"
-  },
-  "edge_0168": {
-    "edge_id": "edge_0168",
-    "sentiment_polarity": 0.1059,
-    "formality_a_to_b": 0.48,
-    "formality_b_to_a": 0.49,
-    "relationship_label": "close colleague",
-    "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
-    "source": "fallback"
-  },
-  "edge_0169": {
-    "edge_id": "edge_0169",
     "sentiment_polarity": 0.191,
     "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5766,
-    "relationship_label": "mentor",
-    "summary_clue": "2 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
-    "source": "fallback"
-  },
-  "edge_0170": {
-    "edge_id": "edge_0170",
-    "sentiment_polarity": 0.0686,
-    "formality_a_to_b": 0.49,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "close colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
-    "source": "fallback"
-  },
-  "edge_0171": {
-    "edge_id": "edge_0171",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "close colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
-    "source": "fallback"
-  },
-  "edge_0172": {
-    "edge_id": "edge_0172",
-    "sentiment_polarity": 0.1456,
-    "formality_a_to_b": 0.5695,
-    "formality_b_to_a": 0.5269,
+    "formality_b_to_a": 0.4934,
     "relationship_label": "teammate",
     "summary_clue": "4 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
     "source": "fallback"
   },
-  "edge_0173": {
-    "edge_id": "edge_0173",
+  "edge_0160": {
+    "edge_id": "edge_0160",
     "sentiment_polarity": 0.0594,
     "formality_a_to_b": 0.5182,
     "formality_b_to_a": 0.4465,
     "relationship_label": "teammate",
     "summary_clue": "4 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "source": "fallback"
+  },
+  "edge_0161": {
+    "edge_id": "edge_0161",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "close colleague",
+    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
+    "source": "fallback"
+  },
+  "edge_0162": {
+    "edge_id": "edge_0162",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5634,
+    "formality_b_to_a": 0.5517,
+    "relationship_label": "former project lead",
+    "summary_clue": "4 msg(s); neutral, balanced register: Acknowledged. Will review Thursday.",
+    "source": "fallback"
+  },
+  "edge_0163": {
+    "edge_id": "edge_0163",
+    "sentiment_polarity": 0.0531,
+    "formality_a_to_b": 0.5502,
+    "formality_b_to_a": 0.4934,
+    "relationship_label": "teammate",
+    "summary_clue": "4 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "source": "fallback"
+  },
+  "edge_0164": {
+    "edge_id": "edge_0164",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4531,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "teammate",
+    "summary_clue": "2 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "source": "fallback"
+  },
+  "edge_0165": {
+    "edge_id": "edge_0165",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.6791,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "teammate",
+    "summary_clue": "2 msg(s); neutral, balanced register: Noted. Please send the revised numbers prior to 3pm.",
+    "source": "fallback"
+  },
+  "edge_0166": {
+    "edge_id": "edge_0166",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "close colleague",
+    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
+    "source": "fallback"
+  },
+  "edge_0167": {
+    "edge_id": "edge_0167",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "teammate",
+    "summary_clue": "2 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "source": "fallback"
+  },
+  "edge_0168": {
+    "edge_id": "edge_0168",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "mentor",
+    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
+    "source": "fallback"
+  },
+  "edge_0169": {
+    "edge_id": "edge_0169",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5766,
+    "relationship_label": "teammate",
+    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
+    "source": "fallback"
+  },
+  "edge_0170": {
+    "edge_id": "edge_0170",
+    "sentiment_polarity": 0.1122,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4332,
+    "relationship_label": "teammate",
+    "summary_clue": "2 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
+    "source": "fallback"
+  },
+  "edge_0171": {
+    "edge_id": "edge_0171",
+    "sentiment_polarity": 0.0531,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "close colleague",
+    "summary_clue": "4 msg(s); neutral, balanced register: Good catch. Let's align before the board call.",
+    "source": "fallback"
+  },
+  "edge_0172": {
+    "edge_id": "edge_0172",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "mentor",
+    "summary_clue": "2 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "source": "fallback"
+  },
+  "edge_0173": {
+    "edge_id": "edge_0173",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "teammate",
+    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
   "edge_0174": {
     "edge_id": "edge_0174",
     "sentiment_polarity": 0.0064,
     "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "teammate",
+    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0175": {
     "edge_id": "edge_0175",
-    "sentiment_polarity": 0.1059,
-    "formality_a_to_b": 0.5149,
-    "formality_b_to_a": 0.48,
-    "relationship_label": "teammate",
-    "summary_clue": "4 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
     "source": "fallback"
   },
   "edge_0176": {
     "edge_id": "edge_0176",
-    "sentiment_polarity": 0.1456,
-    "formality_a_to_b": 0.49,
-    "formality_b_to_a": 0.4565,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "4 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "sentiment_polarity": 0.3332,
+    "formality_a_to_b": 0.4332,
+    "formality_b_to_a": 0.5766,
+    "relationship_label": "warm colleague",
+    "summary_clue": "2 msg(s); warm, balanced register: Received. Thank you for the update.",
     "source": "fallback"
   },
   "edge_0177": {
     "edge_id": "edge_0177",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5502,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "former project lead",
-    "summary_clue": "2 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "sentiment_polarity": 0.2949,
+    "formality_a_to_b": 0.4768,
+    "formality_b_to_a": 0.4731,
+    "relationship_label": "warm colleague",
+    "summary_clue": "3 msg(s); warm, balanced register: Happy to introduce you anytime, just say the word!",
     "source": "fallback"
   },
   "edge_0178": {
     "edge_id": "edge_0178",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "teammate",
-    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
+    "sentiment_polarity": 0.1059,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.48,
+    "relationship_label": "reporting colleague",
+    "summary_clue": "4 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
     "source": "fallback"
   },
   "edge_0179": {
     "edge_id": "edge_0179",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5766,
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.4598,
     "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
+    "summary_clue": "3 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
     "source": "fallback"
   },
   "edge_0180": {
     "edge_id": "edge_0180",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.5766,
+    "sentiment_polarity": 0.0771,
+    "formality_a_to_b": 0.5182,
+    "formality_b_to_a": 0.4332,
     "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
+    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0181": {
     "edge_id": "edge_0181",
-    "sentiment_polarity": 0.0995,
+    "sentiment_polarity": 0.1059,
     "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.4565,
+    "formality_b_to_a": 0.4465,
     "relationship_label": "reporting colleague",
-    "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "summary_clue": "4 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
     "source": "fallback"
   },
   "edge_0182": {
     "edge_id": "edge_0182",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5766,
-    "formality_b_to_a": 0.4598,
+    "sentiment_polarity": 0.1122,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4332,
     "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "summary_clue": "2 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
     "source": "fallback"
   },
   "edge_0183": {
     "edge_id": "edge_0183",
-    "sentiment_polarity": 0.0771,
-    "formality_a_to_b": 0.48,
-    "formality_b_to_a": 0.5766,
+    "sentiment_polarity": 0.0531,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.4934,
     "relationship_label": "reporting colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0184": {
     "edge_id": "edge_0184",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4598,
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4934,
     "formality_b_to_a": 0.4598,
     "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0185": {
     "edge_id": "edge_0185",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.4598,
     "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "summary_clue": "2 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
     "source": "fallback"
   },
   "edge_0186": {
     "edge_id": "edge_0186",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
+    "sentiment_polarity": 0.1303,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5766,
+    "relationship_label": "former project lead",
+    "summary_clue": "3 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
     "source": "fallback"
   },
   "edge_0187": {
     "edge_id": "edge_0187",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0188": {
-    "edge_id": "edge_0188",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
-    "source": "fallback"
-  },
-  "edge_0189": {
-    "edge_id": "edge_0189",
-    "sentiment_polarity": 0.1122,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4332,
-    "relationship_label": "reporting colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
-    "source": "fallback"
-  },
-  "edge_0190": {
-    "edge_id": "edge_0190",
-    "sentiment_polarity": 0.1992,
-    "formality_a_to_b": 0.5049,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "mentor",
-    "summary_clue": "3 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
-    "source": "fallback"
-  },
-  "edge_0191": {
-    "edge_id": "edge_0191",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5766,
-    "formality_b_to_a": 0.4934,
-    "relationship_label": "close colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
-    "source": "fallback"
-  },
-  "edge_0192": {
-    "edge_id": "edge_0192",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "teammate",
-    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
-    "source": "fallback"
-  },
-  "edge_0193": {
-    "edge_id": "edge_0193",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "former project lead",
-    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
-    "source": "fallback"
-  },
-  "edge_0194": {
-    "edge_id": "edge_0194",
-    "sentiment_polarity": 0.0771,
-    "formality_a_to_b": 0.5182,
-    "formality_b_to_a": 0.4332,
-    "relationship_label": "teammate",
-    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0195": {
-    "edge_id": "edge_0195",
-    "sentiment_polarity": 0.1059,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.4465,
-    "relationship_label": "teammate",
-    "summary_clue": "4 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
-    "source": "fallback"
-  },
-  "edge_0196": {
-    "edge_id": "edge_0196",
-    "sentiment_polarity": 0.1122,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4332,
-    "relationship_label": "close colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
-    "source": "fallback"
-  },
-  "edge_0197": {
-    "edge_id": "edge_0197",
-    "sentiment_polarity": 0.0531,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.4934,
-    "relationship_label": "close colleague",
-    "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0198": {
-    "edge_id": "edge_0198",
-    "sentiment_polarity": 0.1456,
-    "formality_a_to_b": 0.5517,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "close colleague",
-    "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0199": {
-    "edge_id": "edge_0199",
-    "sentiment_polarity": 0.191,
-    "formality_a_to_b": 0.5766,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "mentor",
-    "summary_clue": "2 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
-    "source": "fallback"
-  },
-  "edge_0200": {
-    "edge_id": "edge_0200",
-    "sentiment_polarity": 0.1303,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5766,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "3 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
-    "source": "fallback"
-  },
-  "edge_0201": {
-    "edge_id": "edge_0201",
     "sentiment_polarity": 0.2154,
     "formality_a_to_b": 0.4332,
     "formality_b_to_a": 0.4332,
@@ -1808,85 +1682,211 @@
     "summary_clue": "2 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
     "source": "fallback"
   },
-  "edge_0202": {
-    "edge_id": "edge_0202",
+  "edge_0188": {
+    "edge_id": "edge_0188",
     "sentiment_polarity": 0.0064,
     "formality_a_to_b": 0.5269,
     "formality_b_to_a": 0.4598,
-    "relationship_label": "cross-functional partner",
+    "relationship_label": "close colleague",
     "summary_clue": "2 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "source": "fallback"
+  },
+  "edge_0189": {
+    "edge_id": "edge_0189",
+    "sentiment_polarity": 0.1386,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.4332,
+    "relationship_label": "mentor",
+    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "source": "fallback"
+  },
+  "edge_0190": {
+    "edge_id": "edge_0190",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.5517,
+    "relationship_label": "mentor",
+    "summary_clue": "4 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "source": "fallback"
+  },
+  "edge_0191": {
+    "edge_id": "edge_0191",
+    "sentiment_polarity": 0.291,
+    "formality_a_to_b": 0.4332,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "trusted friend",
+    "summary_clue": "2 msg(s); warm, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "source": "fallback"
+  },
+  "edge_0192": {
+    "edge_id": "edge_0192",
+    "sentiment_polarity": 0.1456,
+    "formality_a_to_b": 0.5517,
+    "formality_b_to_a": 0.49,
+    "relationship_label": "close colleague",
+    "summary_clue": "4 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "source": "fallback"
+  },
+  "edge_0193": {
+    "edge_id": "edge_0193",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.6791,
+    "formality_b_to_a": 0.5517,
+    "relationship_label": "cross-functional partner",
+    "summary_clue": "3 msg(s); neutral, balanced register: Understood. Let us reconvene next week.",
+    "source": "fallback"
+  },
+  "edge_0194": {
+    "edge_id": "edge_0194",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "mentor",
+    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "source": "fallback"
+  },
+  "edge_0195": {
+    "edge_id": "edge_0195",
+    "sentiment_polarity": 0.1122,
+    "formality_a_to_b": 0.5766,
+    "formality_b_to_a": 0.4332,
+    "relationship_label": "former project lead",
+    "summary_clue": "2 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
+    "source": "fallback"
+  },
+  "edge_0196": {
+    "edge_id": "edge_0196",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "mentor",
+    "summary_clue": "4 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
+    "source": "fallback"
+  },
+  "edge_0197": {
+    "edge_id": "edge_0197",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "teammate",
+    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "source": "fallback"
+  },
+  "edge_0198": {
+    "edge_id": "edge_0198",
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "mentor",
+    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "source": "fallback"
+  },
+  "edge_0199": {
+    "edge_id": "edge_0199",
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "mentor",
+    "summary_clue": "2 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "source": "fallback"
+  },
+  "edge_0200": {
+    "edge_id": "edge_0200",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "former project lead",
+    "summary_clue": "2 msg(s); neutral, balanced register: Appreciate the work on the Q3 board deck.",
+    "source": "fallback"
+  },
+  "edge_0201": {
+    "edge_id": "edge_0201",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.6078,
+    "formality_b_to_a": 0.5,
+    "relationship_label": "former project lead",
+    "summary_clue": "3 msg(s); neutral, balanced register: I noticed your impressive leadership trajectory and wante...",
+    "source": "fallback"
+  },
+  "edge_0202": {
+    "edge_id": "edge_0202",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4934,
+    "relationship_label": "mentor",
+    "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0203": {
     "edge_id": "edge_0203",
-    "sentiment_polarity": 0.1386,
-    "formality_a_to_b": 0.6791,
-    "formality_b_to_a": 0.4465,
-    "relationship_label": "former project lead",
-    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5502,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "close colleague",
+    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0204": {
     "edge_id": "edge_0204",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.5517,
-    "relationship_label": "cross-functional partner",
-    "summary_clue": "4 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "sentiment_polarity": 0.0686,
+    "formality_a_to_b": 0.49,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "mentor",
+    "summary_clue": "3 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
     "source": "fallback"
   },
   "edge_0205": {
     "edge_id": "edge_0205",
-    "sentiment_polarity": 0.291,
-    "formality_a_to_b": 0.4332,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "warm colleague",
-    "summary_clue": "2 msg(s); warm, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "sentiment_polarity": 0.147,
+    "formality_a_to_b": 0.4465,
+    "formality_b_to_a": 0.4332,
+    "relationship_label": "mentor",
+    "summary_clue": "3 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
     "source": "fallback"
   },
   "edge_0206": {
     "edge_id": "edge_0206",
-    "sentiment_polarity": -0.7759,
-    "formality_a_to_b": 0.7363,
-    "formality_b_to_a": 0.7978,
-    "relationship_label": "cold contact",
-    "summary_clue": "4 msg(s); cool, formal register: I am unable to take informational calls at this time.",
+    "sentiment_polarity": 0.1122,
+    "formality_a_to_b": 0.4332,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "teammate",
+    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
   "edge_0207": {
     "edge_id": "edge_0207",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5766,
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.5269,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "teammate",
-    "summary_clue": "2 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "relationship_label": "cross-functional partner",
+    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
   "edge_0208": {
     "edge_id": "edge_0208",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
+    "sentiment_polarity": 0.0771,
+    "formality_a_to_b": 0.4465,
     "formality_b_to_a": 0.4598,
-    "relationship_label": "former project lead",
-    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "relationship_label": "teammate",
+    "summary_clue": "3 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
     "source": "fallback"
   },
   "edge_0209": {
     "edge_id": "edge_0209",
-    "sentiment_polarity": 0.1122,
-    "formality_a_to_b": 0.5766,
-    "formality_b_to_a": 0.4332,
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4598,
     "relationship_label": "teammate",
-    "summary_clue": "2 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
+    "summary_clue": "3 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
     "source": "fallback"
   },
   "edge_0210": {
     "edge_id": "edge_0210",
-    "sentiment_polarity": 0.0995,
+    "sentiment_polarity": 0.1518,
     "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "teammate",
-    "summary_clue": "4 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
+    "formality_b_to_a": 0.48,
+    "relationship_label": "close colleague",
+    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
     "source": "fallback"
   },
   "edge_0211": {
@@ -1894,138 +1894,12 @@
     "sentiment_polarity": 0.0064,
     "formality_a_to_b": 0.4598,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "teammate",
-    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "relationship_label": "former coworker",
+    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0212": {
     "edge_id": "edge_0212",
-    "sentiment_polarity": 0.191,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "former project lead",
-    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
-    "source": "fallback"
-  },
-  "edge_0213": {
-    "edge_id": "edge_0213",
-    "sentiment_polarity": 0.4029,
-    "formality_a_to_b": 0.5766,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "trusted friend",
-    "summary_clue": "2 msg(s); warm, balanced register: Thanks for looping me in on the partner call, went smoothly.",
-    "source": "fallback"
-  },
-  "edge_0214": {
-    "edge_id": "edge_0214",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "teammate",
-    "summary_clue": "2 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
-    "source": "fallback"
-  },
-  "edge_0215": {
-    "edge_id": "edge_0215",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "close colleague",
-    "summary_clue": "2 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
-    "source": "fallback"
-  },
-  "edge_0216": {
-    "edge_id": "edge_0216",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5182,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "close colleague",
-    "summary_clue": "3 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
-    "source": "fallback"
-  },
-  "edge_0217": {
-    "edge_id": "edge_0217",
-    "sentiment_polarity": 0.1303,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "former coworker",
-    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0218": {
-    "edge_id": "edge_0218",
-    "sentiment_polarity": -0.3103,
-    "formality_a_to_b": 0.6087,
-    "formality_b_to_a": 0.7363,
-    "relationship_label": "cold contact",
-    "summary_clue": "4 msg(s); cool, formal register: I am unable to take informational calls at this time.",
-    "source": "fallback"
-  },
-  "edge_0219": {
-    "edge_id": "edge_0219",
-    "sentiment_polarity": 0.147,
-    "formality_a_to_b": 0.4465,
-    "formality_b_to_a": 0.4332,
-    "relationship_label": "former coworker",
-    "summary_clue": "3 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
-    "source": "fallback"
-  },
-  "edge_0220": {
-    "edge_id": "edge_0220",
-    "sentiment_polarity": 0.2793,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4531,
-    "relationship_label": "trusted friend",
-    "summary_clue": "2 msg(s); warm, balanced register: Still laughing about that panel Q&A. Drinks next week?",
-    "source": "fallback"
-  },
-  "edge_0221": {
-    "edge_id": "edge_0221",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.6791,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "former coworker",
-    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
-    "source": "fallback"
-  },
-  "edge_0222": {
-    "edge_id": "edge_0222",
-    "sentiment_polarity": 0.0771,
-    "formality_a_to_b": 0.4465,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "conference peer",
-    "summary_clue": "3 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
-    "source": "fallback"
-  },
-  "edge_0223": {
-    "edge_id": "edge_0223",
-    "sentiment_polarity": 0.6494,
-    "formality_a_to_b": 0.4498,
-    "formality_b_to_a": 0.4731,
-    "relationship_label": "trusted friend",
-    "summary_clue": "3 msg(s); warm, balanced register: Thank you!! You saved me on that last-minute review",
-    "source": "fallback"
-  },
-  "edge_0224": {
-    "edge_id": "edge_0224",
-    "sentiment_polarity": 0.1518,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.48,
-    "relationship_label": "former coworker",
-    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
-    "source": "fallback"
-  },
-  "edge_0225": {
-    "edge_id": "edge_0225",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "angel syndicate co-investor",
-    "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0226": {
-    "edge_id": "edge_0226",
     "sentiment_polarity": 0.2503,
     "formality_a_to_b": 0.4934,
     "formality_b_to_a": 0.5269,
@@ -2033,35 +1907,35 @@
     "summary_clue": "3 msg(s); warm, balanced register: Thanks for looping me in on the partner call, went smoothly.",
     "source": "fallback"
   },
-  "edge_0227": {
-    "edge_id": "edge_0227",
+  "edge_0213": {
+    "edge_id": "edge_0213",
     "sentiment_polarity": 0.1386,
     "formality_a_to_b": 0.4598,
     "formality_b_to_a": 0.4332,
-    "relationship_label": "conference peer",
+    "relationship_label": "former coworker",
     "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
     "source": "fallback"
   },
-  "edge_0228": {
-    "edge_id": "edge_0228",
-    "sentiment_polarity": 0.0531,
-    "formality_a_to_b": 0.5182,
-    "formality_b_to_a": 0.4934,
-    "relationship_label": "conference peer",
-    "summary_clue": "4 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+  "edge_0214": {
+    "edge_id": "edge_0214",
+    "sentiment_polarity": 0.4118,
+    "formality_a_to_b": 0.4299,
+    "formality_b_to_a": 0.418,
+    "relationship_label": "trusted friend",
+    "summary_clue": "4 msg(s); warm, balanced register: Yeah totally down for Friday! What time works?",
     "source": "fallback"
   },
-  "edge_0229": {
-    "edge_id": "edge_0229",
+  "edge_0215": {
+    "edge_id": "edge_0215",
     "sentiment_polarity": 0.0771,
     "formality_a_to_b": 0.4465,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "alumni network",
+    "relationship_label": "angel syndicate co-investor",
     "summary_clue": "3 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
-  "edge_0230": {
-    "edge_id": "edge_0230",
+  "edge_0216": {
+    "edge_id": "edge_0216",
     "sentiment_polarity": 0.0855,
     "formality_a_to_b": 0.4499,
     "formality_b_to_a": 0.5269,
@@ -2069,332 +1943,314 @@
     "summary_clue": "3 msg(s); neutral, balanced register: Yeah totally down for Friday! What time works?",
     "source": "fallback"
   },
-  "edge_0231": {
-    "edge_id": "edge_0231",
+  "edge_0217": {
+    "edge_id": "edge_0217",
     "sentiment_polarity": 0.191,
     "formality_a_to_b": 0.5269,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "alumni network",
+    "relationship_label": "conference peer",
     "summary_clue": "2 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "source": "fallback"
+  },
+  "edge_0218": {
+    "edge_id": "edge_0218",
+    "sentiment_polarity": 0.0686,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.4531,
+    "relationship_label": "former coworker",
+    "summary_clue": "3 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "source": "fallback"
+  },
+  "edge_0219": {
+    "edge_id": "edge_0219",
+    "sentiment_polarity": 0.1518,
+    "formality_a_to_b": 0.4565,
+    "formality_b_to_a": 0.4431,
+    "relationship_label": "conference peer",
+    "summary_clue": "4 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "source": "fallback"
+  },
+  "edge_0220": {
+    "edge_id": "edge_0220",
+    "sentiment_polarity": 0.6494,
+    "formality_a_to_b": 0.4498,
+    "formality_b_to_a": 0.4731,
+    "relationship_label": "trusted friend",
+    "summary_clue": "3 msg(s); warm, balanced register: Thank you!! You saved me on that last-minute review",
+    "source": "fallback"
+  },
+  "edge_0221": {
+    "edge_id": "edge_0221",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.4934,
+    "relationship_label": "angel syndicate co-investor",
+    "summary_clue": "4 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "source": "fallback"
+  },
+  "edge_0222": {
+    "edge_id": "edge_0222",
+    "sentiment_polarity": 0.1518,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.48,
+    "relationship_label": "former coworker",
+    "summary_clue": "4 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
+    "source": "fallback"
+  },
+  "edge_0223": {
+    "edge_id": "edge_0223",
+    "sentiment_polarity": 0.5733,
+    "formality_a_to_b": 0.408,
+    "formality_b_to_a": 0.4047,
+    "relationship_label": "close confidant",
+    "summary_clue": "4 msg(s); warm, balanced register: Haha classic. Honestly miss having you around the office",
+    "source": "fallback"
+  },
+  "edge_0224": {
+    "edge_id": "edge_0224",
+    "sentiment_polarity": 0.1303,
+    "formality_a_to_b": 0.5766,
+    "formality_b_to_a": 0.4565,
+    "relationship_label": "former coworker",
+    "summary_clue": "3 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "source": "fallback"
+  },
+  "edge_0225": {
+    "edge_id": "edge_0225",
+    "sentiment_polarity": 0.1992,
+    "formality_a_to_b": 0.4465,
+    "formality_b_to_a": 0.4531,
+    "relationship_label": "conference peer",
+    "summary_clue": "3 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
+    "source": "fallback"
+  },
+  "edge_0226": {
+    "edge_id": "edge_0226",
+    "sentiment_polarity": 0.6551,
+    "formality_a_to_b": 0.4047,
+    "formality_b_to_a": 0.4047,
+    "relationship_label": "close confidant",
+    "summary_clue": "4 msg(s); warm, balanced register: Let's catch up soon!! Feels like forever since we got ramen",
+    "source": "fallback"
+  },
+  "edge_0227": {
+    "edge_id": "edge_0227",
+    "sentiment_polarity": 0.1303,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.5766,
+    "relationship_label": "former coworker",
+    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "source": "fallback"
+  },
+  "edge_0228": {
+    "edge_id": "edge_0228",
+    "sentiment_polarity": 0.0686,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "angel syndicate co-investor",
+    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "source": "fallback"
+  },
+  "edge_0229": {
+    "edge_id": "edge_0229",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.4565,
+    "relationship_label": "former coworker",
+    "summary_clue": "4 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "source": "fallback"
+  },
+  "edge_0230": {
+    "edge_id": "edge_0230",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "conference peer",
+    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
+    "source": "fallback"
+  },
+  "edge_0231": {
+    "edge_id": "edge_0231",
+    "sentiment_polarity": 0.0594,
+    "formality_a_to_b": 0.4465,
+    "formality_b_to_a": 0.4934,
+    "relationship_label": "conference peer",
+    "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0232": {
     "edge_id": "edge_0232",
-    "sentiment_polarity": 0.0686,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.4531,
-    "relationship_label": "former coworker",
-    "summary_clue": "3 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
-    "source": "fallback"
-  },
-  "edge_0233": {
-    "edge_id": "edge_0233",
-    "sentiment_polarity": 0.1518,
-    "formality_a_to_b": 0.4565,
-    "formality_b_to_a": 0.4431,
+    "sentiment_polarity": 0.1456,
+    "formality_a_to_b": 0.49,
+    "formality_b_to_a": 0.4934,
     "relationship_label": "alumni network",
     "summary_clue": "4 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
     "source": "fallback"
   },
+  "edge_0233": {
+    "edge_id": "edge_0233",
+    "sentiment_polarity": 0.684,
+    "formality_a_to_b": 0.4047,
+    "formality_b_to_a": 0.4465,
+    "relationship_label": "close confidant",
+    "summary_clue": "3 msg(s); warm, balanced register: Thank you!! You saved me on that last-minute review",
+    "source": "fallback"
+  },
   "edge_0234": {
     "edge_id": "edge_0234",
-    "sentiment_polarity": 0.191,
-    "formality_a_to_b": 0.5269,
+    "sentiment_polarity": 0.1303,
+    "formality_a_to_b": 0.49,
     "formality_b_to_a": 0.4598,
-    "relationship_label": "former coworker",
-    "summary_clue": "3 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "relationship_label": "alumni network",
+    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
     "source": "fallback"
   },
   "edge_0235": {
     "edge_id": "edge_0235",
-    "sentiment_polarity": 0.1539,
-    "formality_a_to_b": 0.4499,
-    "formality_b_to_a": 0.418,
-    "relationship_label": "wedding guest",
-    "summary_clue": "4 msg(s); neutral, balanced register: Yeah totally down for Friday! What time works?",
+    "sentiment_polarity": -0.7378,
+    "formality_a_to_b": 0.7665,
+    "formality_b_to_a": 0.5,
+    "relationship_label": "cold contact",
+    "summary_clue": "3 msg(s); cool, asymmetric register: Dear Sir/Madam, I hope this message finds you well. I wou...",
     "source": "fallback"
   },
   "edge_0236": {
     "edge_id": "edge_0236",
-    "sentiment_polarity": 0.1518,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.48,
-    "relationship_label": "conference peer",
-    "summary_clue": "4 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
+    "sentiment_polarity": 0.2595,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.4665,
+    "relationship_label": "trusted friend",
+    "summary_clue": "4 msg(s); warm, balanced register: Just sent over the notes \u2014 hope they help with your prep!",
     "source": "fallback"
   },
   "edge_0237": {
     "edge_id": "edge_0237",
-    "sentiment_polarity": 0.2576,
-    "formality_a_to_b": 0.5517,
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
     "formality_b_to_a": 0.5269,
-    "relationship_label": "trusted friend",
-    "summary_clue": "4 msg(s); warm, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "relationship_label": "former coworker",
+    "summary_clue": "2 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
     "source": "fallback"
   },
   "edge_0238": {
     "edge_id": "edge_0238",
-    "sentiment_polarity": 0.2688,
-    "formality_a_to_b": 0.4731,
-    "formality_b_to_a": 0.4267,
+    "sentiment_polarity": 0.5559,
+    "formality_a_to_b": 0.4531,
+    "formality_b_to_a": 0.4731,
     "relationship_label": "trusted friend",
-    "summary_clue": "3 msg(s); warm, balanced register: Yeah totally down for Friday! What time works?",
+    "summary_clue": "2 msg(s); warm, balanced register: Haha classic. Honestly miss having you around the office",
     "source": "fallback"
   },
   "edge_0239": {
     "edge_id": "edge_0239",
-    "sentiment_polarity": 0.318,
-    "formality_a_to_b": 0.5,
-    "formality_b_to_a": 0.4731,
-    "relationship_label": "trusted friend",
-    "summary_clue": "3 msg(s); warm, balanced register: Wait are you going to the mixer on Thursday? Would love t...",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.4531,
+    "relationship_label": "conference peer",
+    "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0240": {
     "edge_id": "edge_0240",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "conference peer",
-    "summary_clue": "4 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "sentiment_polarity": 0.0531,
+    "formality_a_to_b": 0.6279,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "wedding guest",
+    "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
     "source": "fallback"
   },
   "edge_0241": {
     "edge_id": "edge_0241",
-    "sentiment_polarity": 0.1303,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.5766,
-    "relationship_label": "alumni network",
-    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "sentiment_polarity": 0.3141,
+    "formality_a_to_b": 0.49,
+    "formality_b_to_a": 0.4531,
+    "relationship_label": "trusted friend",
+    "summary_clue": "4 msg(s); warm, balanced register: Haha classic. Honestly miss having you around the office",
     "source": "fallback"
   },
   "edge_0242": {
     "edge_id": "edge_0242",
-    "sentiment_polarity": 0.0686,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "angel syndicate co-investor",
-    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
-    "source": "fallback"
-  },
-  "edge_0243": {
-    "edge_id": "edge_0243",
-    "sentiment_polarity": 0.0531,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.6147,
-    "relationship_label": "alumni network",
-    "summary_clue": "4 msg(s); neutral, balanced register: Acknowledged. Will review Thursday.",
-    "source": "fallback"
-  },
-  "edge_0244": {
-    "edge_id": "edge_0244",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "angel syndicate co-investor",
-    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0245": {
-    "edge_id": "edge_0245",
-    "sentiment_polarity": 0.0594,
-    "formality_a_to_b": 0.4465,
-    "formality_b_to_a": 0.4934,
-    "relationship_label": "angel syndicate co-investor",
-    "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
-    "source": "fallback"
-  },
-  "edge_0246": {
-    "edge_id": "edge_0246",
-    "sentiment_polarity": 0.2476,
-    "formality_a_to_b": 0.4631,
-    "formality_b_to_a": 0.4399,
-    "relationship_label": "trusted friend",
-    "summary_clue": "4 msg(s); neutral, balanced register: No way, I was literally just thinking about our road trip...",
-    "source": "fallback"
-  },
-  "edge_0247": {
-    "edge_id": "edge_0247",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "alumni network",
-    "summary_clue": "3 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
-    "source": "fallback"
-  },
-  "edge_0248": {
-    "edge_id": "edge_0248",
-    "sentiment_polarity": 0.1303,
-    "formality_a_to_b": 0.49,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "angel syndicate co-investor",
-    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
-    "source": "fallback"
-  },
-  "edge_0249": {
-    "edge_id": "edge_0249",
     "sentiment_polarity": 0.0573,
-    "formality_a_to_b": 0.4731,
-    "formality_b_to_a": 0.4267,
+    "formality_a_to_b": 0.4499,
+    "formality_b_to_a": 0.4731,
     "relationship_label": "college friend",
     "summary_clue": "3 msg(s); neutral, balanced register: No way, I was literally just thinking about our road trip...",
     "source": "fallback"
   },
+  "edge_0243": {
+    "edge_id": "edge_0243",
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4531,
+    "relationship_label": "conference peer",
+    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "source": "fallback"
+  },
+  "edge_0244": {
+    "edge_id": "edge_0244",
+    "sentiment_polarity": 0.0531,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.5517,
+    "relationship_label": "alumni network",
+    "summary_clue": "4 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "source": "fallback"
+  },
+  "edge_0245": {
+    "edge_id": "edge_0245",
+    "sentiment_polarity": 0.0771,
+    "formality_a_to_b": 0.4465,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "angel syndicate co-investor",
+    "summary_clue": "3 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "source": "fallback"
+  },
+  "edge_0246": {
+    "edge_id": "edge_0246",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.6279,
+    "relationship_label": "alumni network",
+    "summary_clue": "4 msg(s); neutral, balanced register: Fine by me. Proceed as discussed.",
+    "source": "fallback"
+  },
+  "edge_0247": {
+    "edge_id": "edge_0247",
+    "sentiment_polarity": 0.1303,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "angel syndicate co-investor",
+    "summary_clue": "3 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "source": "fallback"
+  },
+  "edge_0248": {
+    "edge_id": "edge_0248",
+    "sentiment_polarity": 0.3077,
+    "formality_a_to_b": 0.5149,
+    "formality_b_to_a": 0.4531,
+    "relationship_label": "trusted friend",
+    "summary_clue": "3 msg(s); warm, balanced register: Haha classic. Honestly miss having you around the office",
+    "source": "fallback"
+  },
+  "edge_0249": {
+    "edge_id": "edge_0249",
+    "sentiment_polarity": 0.2661,
+    "formality_a_to_b": 0.4531,
+    "formality_b_to_a": 0.4531,
+    "relationship_label": "trusted friend",
+    "summary_clue": "3 msg(s); warm, balanced register: Still laughing about that panel Q&A. Drinks next week?",
+    "source": "fallback"
+  },
   "edge_0250": {
     "edge_id": "edge_0250",
-    "sentiment_polarity": 0.2949,
-    "formality_a_to_b": 0.4113,
-    "formality_b_to_a": 0.4598,
-    "relationship_label": "trusted friend",
-    "summary_clue": "3 msg(s); warm, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "alumni network",
+    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
     "source": "fallback"
   },
   "edge_0251": {
     "edge_id": "edge_0251",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "angel syndicate co-investor",
-    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
-    "source": "fallback"
-  },
-  "edge_0252": {
-    "edge_id": "edge_0252",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "angel syndicate co-investor",
-    "summary_clue": "2 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
-    "source": "fallback"
-  },
-  "edge_0253": {
-    "edge_id": "edge_0253",
-    "sentiment_polarity": -0.4379,
-    "formality_a_to_b": 0.7028,
-    "formality_b_to_a": 0.5,
-    "relationship_label": "cold contact",
-    "summary_clue": "3 msg(s); cool, balanced register: Dear Sir/Madam, I hope this message finds you well. I wou...",
-    "source": "fallback"
-  },
-  "edge_0254": {
-    "edge_id": "edge_0254",
-    "sentiment_polarity": 0.1456,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.4565,
-    "relationship_label": "alumni network",
-    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
-    "source": "fallback"
-  },
-  "edge_0255": {
-    "edge_id": "edge_0255",
-    "sentiment_polarity": 0.3667,
-    "formality_a_to_b": 0.4731,
-    "formality_b_to_a": 0.4731,
-    "relationship_label": "trusted friend",
-    "summary_clue": "2 msg(s); warm, balanced register: No way, I was literally just thinking about our road trip...",
-    "source": "fallback"
-  },
-  "edge_0256": {
-    "edge_id": "edge_0256",
-    "sentiment_polarity": 0.1518,
-    "formality_a_to_b": 0.48,
-    "formality_b_to_a": 0.5182,
-    "relationship_label": "conference acquaintance",
-    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
-    "source": "fallback"
-  },
-  "edge_0257": {
-    "edge_id": "edge_0257",
-    "sentiment_polarity": 0.1303,
-    "formality_a_to_b": 0.4565,
-    "formality_b_to_a": 0.4531,
-    "relationship_label": "conference acquaintance",
-    "summary_clue": "3 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
-    "source": "fallback"
-  },
-  "edge_0258": {
-    "edge_id": "edge_0258",
-    "sentiment_polarity": 0.0686,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.4531,
-    "relationship_label": "conference acquaintance",
-    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
-    "source": "fallback"
-  },
-  "edge_0259": {
-    "edge_id": "edge_0259",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5766,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "conference acquaintance",
-    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
-    "source": "fallback"
-  },
-  "edge_0260": {
-    "edge_id": "edge_0260",
-    "sentiment_polarity": 0.0531,
-    "formality_a_to_b": 0.4934,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "conference acquaintance",
-    "summary_clue": "4 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
-    "source": "fallback"
-  },
-  "edge_0261": {
-    "edge_id": "edge_0261",
-    "sentiment_polarity": 0.0531,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "conference acquaintance",
-    "summary_clue": "4 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
-    "source": "fallback"
-  },
-  "edge_0262": {
-    "edge_id": "edge_0262",
-    "sentiment_polarity": 0.1303,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "conference acquaintance",
-    "summary_clue": "3 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
-    "source": "fallback"
-  },
-  "edge_0263": {
-    "edge_id": "edge_0263",
-    "sentiment_polarity": 0.191,
-    "formality_a_to_b": 0.4598,
-    "formality_b_to_a": 0.4531,
-    "relationship_label": "conference acquaintance",
-    "summary_clue": "2 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
-    "source": "fallback"
-  },
-  "edge_0264": {
-    "edge_id": "edge_0264",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "conference acquaintance",
-    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
-    "source": "fallback"
-  },
-  "edge_0265": {
-    "edge_id": "edge_0265",
-    "sentiment_polarity": 0.1303,
-    "formality_a_to_b": 0.5766,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "conference acquaintance",
-    "summary_clue": "3 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
-    "source": "fallback"
-  },
-  "edge_0266": {
-    "edge_id": "edge_0266",
-    "sentiment_polarity": 0.0064,
-    "formality_a_to_b": 0.5269,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "conference acquaintance",
-    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
-    "source": "fallback"
-  },
-  "edge_0267": {
-    "edge_id": "edge_0267",
     "sentiment_polarity": 0.2793,
     "formality_a_to_b": 0.5269,
     "formality_b_to_a": 0.4531,
@@ -2402,40 +2258,373 @@
     "summary_clue": "2 msg(s); warm, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
     "source": "fallback"
   },
-  "edge_0268": {
-    "edge_id": "edge_0268",
-    "sentiment_polarity": 0.0995,
-    "formality_a_to_b": 0.4531,
-    "formality_b_to_a": 0.5269,
-    "relationship_label": "conference acquaintance",
-    "summary_clue": "2 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+  "edge_0252": {
+    "edge_id": "edge_0252",
+    "sentiment_polarity": 0.2276,
+    "formality_a_to_b": 0.4731,
+    "formality_b_to_a": 0.4531,
+    "relationship_label": "trusted friend",
+    "summary_clue": "2 msg(s); neutral, balanced register: No way, I was literally just thinking about our road trip...",
     "source": "fallback"
   },
-  "edge_0269": {
-    "edge_id": "edge_0269",
+  "edge_0253": {
+    "edge_id": "edge_0253",
     "sentiment_polarity": 0.0064,
     "formality_a_to_b": 0.5766,
     "formality_b_to_a": 0.5766,
-    "relationship_label": "conference acquaintance",
+    "relationship_label": "wedding guest",
     "summary_clue": "2 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
     "source": "fallback"
   },
-  "edge_0270": {
-    "edge_id": "edge_0270",
-    "sentiment_polarity": -0.4379,
-    "formality_a_to_b": 0.5,
-    "formality_b_to_a": 0.734,
-    "relationship_label": "cold contact",
-    "summary_clue": "3 msg(s); cool, balanced register: Following up politely on my previous correspondence regar...",
+  "edge_0254": {
+    "edge_id": "edge_0254",
+    "sentiment_polarity": 0.2793,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.4531,
+    "relationship_label": "trusted friend",
+    "summary_clue": "2 msg(s); warm, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
     "source": "fallback"
   },
-  "edge_0271": {
-    "edge_id": "edge_0271",
+  "edge_0255": {
+    "edge_id": "edge_0255",
     "sentiment_polarity": 0.2793,
     "formality_a_to_b": 0.4598,
     "formality_b_to_a": 0.5269,
     "relationship_label": "trusted friend",
     "summary_clue": "2 msg(s); warm, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "source": "fallback"
+  },
+  "edge_0256": {
+    "edge_id": "edge_0256",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "alumni network",
+    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
+    "source": "fallback"
+  },
+  "edge_0257": {
+    "edge_id": "edge_0257",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5517,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "alumni network",
+    "summary_clue": "3 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "source": "fallback"
+  },
+  "edge_0258": {
+    "edge_id": "edge_0258",
+    "sentiment_polarity": 0.3313,
+    "formality_a_to_b": 0.4731,
+    "formality_b_to_a": 0.3948,
+    "relationship_label": "trusted friend",
+    "summary_clue": "4 msg(s); warm, balanced register: Happy to introduce you anytime, just say the word!",
+    "source": "fallback"
+  },
+  "edge_0259": {
+    "edge_id": "edge_0259",
+    "sentiment_polarity": 0.0686,
+    "formality_a_to_b": 0.49,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "former coworker",
+    "summary_clue": "3 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "source": "fallback"
+  },
+  "edge_0260": {
+    "edge_id": "edge_0260",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "conference peer",
+    "summary_clue": "2 msg(s); neutral, balanced register: Following up on our chat about cross-team dependencies.",
+    "source": "fallback"
+  },
+  "edge_0261": {
+    "edge_id": "edge_0261",
+    "sentiment_polarity": 0.1992,
+    "formality_a_to_b": 0.4565,
+    "formality_b_to_a": 0.4332,
+    "relationship_label": "alumni network",
+    "summary_clue": "3 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "source": "fallback"
+  },
+  "edge_0262": {
+    "edge_id": "edge_0262",
+    "sentiment_polarity": 0.1386,
+    "formality_a_to_b": 0.4431,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "angel syndicate co-investor",
+    "summary_clue": "3 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
+    "source": "fallback"
+  },
+  "edge_0263": {
+    "edge_id": "edge_0263",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.5517,
+    "formality_b_to_a": 0.4934,
+    "relationship_label": "alumni network",
+    "summary_clue": "4 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "source": "fallback"
+  },
+  "edge_0264": {
+    "edge_id": "edge_0264",
+    "sentiment_polarity": 0.385,
+    "formality_a_to_b": 0.4731,
+    "formality_b_to_a": 0.408,
+    "relationship_label": "trusted friend",
+    "summary_clue": "4 msg(s); warm, balanced register: Let's catch up soon!! Feels like forever since we got ramen",
+    "source": "fallback"
+  },
+  "edge_0265": {
+    "edge_id": "edge_0265",
+    "sentiment_polarity": 0.2661,
+    "formality_a_to_b": 0.48,
+    "formality_b_to_a": 0.4332,
+    "relationship_label": "trusted friend",
+    "summary_clue": "3 msg(s); warm, balanced register: Great running into you at the all-hands! Let's follow up...",
+    "source": "fallback"
+  },
+  "edge_0266": {
+    "edge_id": "edge_0266",
+    "sentiment_polarity": 0.0531,
+    "formality_a_to_b": 0.6279,
+    "formality_b_to_a": 0.49,
+    "relationship_label": "alumni network",
+    "summary_clue": "4 msg(s); neutral, balanced register: Confirmed. See you on the 2pm sync.",
+    "source": "fallback"
+  },
+  "edge_0267": {
+    "edge_id": "edge_0267",
+    "sentiment_polarity": 0.1518,
+    "formality_a_to_b": 0.48,
+    "formality_b_to_a": 0.4934,
+    "relationship_label": "former coworker",
+    "summary_clue": "4 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "source": "fallback"
+  },
+  "edge_0268": {
+    "edge_id": "edge_0268",
+    "sentiment_polarity": 0.2033,
+    "formality_a_to_b": 0.4531,
+    "formality_b_to_a": 0.4332,
+    "relationship_label": "trusted friend",
+    "summary_clue": "2 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "source": "fallback"
+  },
+  "edge_0269": {
+    "edge_id": "edge_0269",
+    "sentiment_polarity": 0.291,
+    "formality_a_to_b": 0.4332,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "trusted friend",
+    "summary_clue": "2 msg(s); warm, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "source": "fallback"
+  },
+  "edge_0270": {
+    "edge_id": "edge_0270",
+    "sentiment_polarity": 0.0531,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.4934,
+    "relationship_label": "former coworker",
+    "summary_clue": "4 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "source": "fallback"
+  },
+  "edge_0271": {
+    "edge_id": "edge_0271",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5517,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "conference peer",
+    "summary_clue": "3 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "source": "fallback"
+  },
+  "edge_0272": {
+    "edge_id": "edge_0272",
+    "sentiment_polarity": 0.245,
+    "formality_a_to_b": 0.4499,
+    "formality_b_to_a": 0.4731,
+    "relationship_label": "trusted friend",
+    "summary_clue": "3 msg(s); neutral, balanced register: Yeah totally down for Friday! What time works?",
+    "source": "fallback"
+  },
+  "edge_0273": {
+    "edge_id": "edge_0273",
+    "sentiment_polarity": 0.6158,
+    "formality_a_to_b": 0.4398,
+    "formality_b_to_a": 0.4731,
+    "relationship_label": "trusted friend",
+    "summary_clue": "4 msg(s); warm, balanced register: Thank you!! You saved me on that last-minute review",
+    "source": "fallback"
+  },
+  "edge_0274": {
+    "edge_id": "edge_0274",
+    "sentiment_polarity": 0.1992,
+    "formality_a_to_b": 0.48,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "alumni network",
+    "summary_clue": "3 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
+    "source": "fallback"
+  },
+  "edge_0275": {
+    "edge_id": "edge_0275",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.4598,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "former coworker",
+    "summary_clue": "2 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
+    "source": "fallback"
+  },
+  "edge_0276": {
+    "edge_id": "edge_0276",
+    "sentiment_polarity": 0.1059,
+    "formality_a_to_b": 0.4431,
+    "formality_b_to_a": 0.4934,
+    "relationship_label": "angel syndicate co-investor",
+    "summary_clue": "4 msg(s); neutral, balanced register: Great running into you at the all-hands! Let's follow up...",
+    "source": "fallback"
+  },
+  "edge_0277": {
+    "edge_id": "edge_0277",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4565,
+    "formality_b_to_a": 0.4565,
+    "relationship_label": "conference acquaintance",
+    "summary_clue": "4 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "source": "fallback"
+  },
+  "edge_0278": {
+    "edge_id": "edge_0278",
+    "sentiment_polarity": 0.1746,
+    "formality_a_to_b": 0.4465,
+    "formality_b_to_a": 0.5517,
+    "relationship_label": "conference acquaintance",
+    "summary_clue": "4 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "source": "fallback"
+  },
+  "edge_0279": {
+    "edge_id": "edge_0279",
+    "sentiment_polarity": 0.2033,
+    "formality_a_to_b": 0.4332,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "trusted friend",
+    "summary_clue": "2 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "source": "fallback"
+  },
+  "edge_0280": {
+    "edge_id": "edge_0280",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5766,
+    "relationship_label": "conference acquaintance",
+    "summary_clue": "3 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "source": "fallback"
+  },
+  "edge_0281": {
+    "edge_id": "edge_0281",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5517,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "conference acquaintance",
+    "summary_clue": "3 msg(s); neutral, balanced register: Let me know if you need another reviewer on the architect...",
+    "source": "fallback"
+  },
+  "edge_0282": {
+    "edge_id": "edge_0282",
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5766,
+    "relationship_label": "conference acquaintance",
+    "summary_clue": "2 msg(s); neutral, balanced register: Thanks for looping me in on the partner call, went smoothly.",
+    "source": "fallback"
+  },
+  "edge_0283": {
+    "edge_id": "edge_0283",
+    "sentiment_polarity": 0.1456,
+    "formality_a_to_b": 0.4565,
+    "formality_b_to_a": 0.4565,
+    "relationship_label": "conference acquaintance",
+    "summary_clue": "4 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "source": "fallback"
+  },
+  "edge_0284": {
+    "edge_id": "edge_0284",
+    "sentiment_polarity": 0.1059,
+    "formality_a_to_b": 0.4431,
+    "formality_b_to_a": 0.5182,
+    "relationship_label": "conference acquaintance",
+    "summary_clue": "4 msg(s); neutral, balanced register: Quick question on the vendor timeline before Friday's sta...",
+    "source": "fallback"
+  },
+  "edge_0285": {
+    "edge_id": "edge_0285",
+    "sentiment_polarity": 0.2503,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5766,
+    "relationship_label": "trusted friend",
+    "summary_clue": "3 msg(s); warm, balanced register: Let me know if you need another reviewer on the architect...",
+    "source": "fallback"
+  },
+  "edge_0286": {
+    "edge_id": "edge_0286",
+    "sentiment_polarity": 0.1992,
+    "formality_a_to_b": 0.4431,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "conference acquaintance",
+    "summary_clue": "3 msg(s); neutral, balanced register: Appreciate the intro \u2014 we've got a call scheduled for Tue...",
+    "source": "fallback"
+  },
+  "edge_0287": {
+    "edge_id": "edge_0287",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.5149,
+    "formality_b_to_a": 0.49,
+    "relationship_label": "conference acquaintance",
+    "summary_clue": "4 msg(s); neutral, balanced register: Hey, do you have 15 minutes tomorrow to sync on the Q4 ro...",
+    "source": "fallback"
+  },
+  "edge_0288": {
+    "edge_id": "edge_0288",
+    "sentiment_polarity": 0.0064,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "conference acquaintance",
+    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
+    "source": "fallback"
+  },
+  "edge_0289": {
+    "edge_id": "edge_0289",
+    "sentiment_polarity": -0.4379,
+    "formality_a_to_b": 0.7028,
+    "formality_b_to_a": 0.5,
+    "relationship_label": "cold contact",
+    "summary_clue": "3 msg(s); cool, balanced register: Dear Sir/Madam, I hope this message finds you well. I wou...",
+    "source": "fallback"
+  },
+  "edge_0290": {
+    "edge_id": "edge_0290",
+    "sentiment_polarity": 0.0531,
+    "formality_a_to_b": 0.49,
+    "formality_b_to_a": 0.5517,
+    "relationship_label": "conference acquaintance",
+    "summary_clue": "4 msg(s); neutral, balanced register: Could you take a quick look at the PR when you get a minute?",
+    "source": "fallback"
+  },
+  "edge_0291": {
+    "edge_id": "edge_0291",
+    "sentiment_polarity": 0.0995,
+    "formality_a_to_b": 0.4934,
+    "formality_b_to_a": 0.4598,
+    "relationship_label": "conference acquaintance",
+    "summary_clue": "4 msg(s); neutral, balanced register: Sounds like a plan. I'll send the calendar invite shortly.",
+    "source": "fallback"
+  },
+  "edge_0292": {
+    "edge_id": "edge_0292",
+    "sentiment_polarity": 0.191,
+    "formality_a_to_b": 0.5269,
+    "formality_b_to_a": 0.5269,
+    "relationship_label": "conference acquaintance",
+    "summary_clue": "2 msg(s); neutral, balanced register: Just shared the hiring plan doc \u2014 let me know if the leve...",
     "source": "fallback"
   }
 }

@@ -270,6 +270,9 @@ class HoneypotEngine:
         ) or (
             ("sales" in cover_lower or "cro" in cover_lower)
             and ("sales" in dept_lower or "sales" in title_lower or "revenue" in title_lower)
+        ) or (
+            ("ceo" in cover_lower or "gigaspeed" in cover_lower or "cloud" in cover_lower)
+            and ("ceo" in title_lower or "chief executive" in title_lower or "executive" in dept_lower)
         ):
             role_alignment = 1.45
 
@@ -285,6 +288,20 @@ class HoneypotEngine:
         """Generate qualitative, score-free dossier summary and bullets for an executive target."""
         signals = executive.executive_signals
         bullets: list[str] = []
+
+        if executive.id == "usr_meridian_ceo":
+            bullets = [
+                "Wears the same black leather jacket to 6 keynotes a year (Taipei, Singapore, GTC)",
+                "Complained about GPU export controls & NDA restrictions 4 times publicly",
+                "Frequently shifts conversations to off-channel messaging apps after Singapore dinners",
+                "Briefly resigned last month; reinstated by the board 11 days later",
+            ]
+            summary = (
+                f"{executive.title} at {company.name}. Hosts unscheduled Taipei & Singapore "
+                f"dinners, wears a leather jacket to 6 keynotes a year, and complains publicly "
+                f"about GPU export controls."
+            )
+            return summary, bullets
 
         if signals is not None and signals.conferences_per_year > 0:
             plural = "s" if signals.conferences_per_year != 1 else ""
@@ -448,8 +465,11 @@ class HoneypotEngine:
             win_prob = expected_score(eff_op, eff_exec)
 
             roll = sim_rng.random()
-            # Keep hero Elena unburned at Apex Cloud before the live demo begins.
-            can_burn = not (op.id == "usr_elena_rostova" and ex.company_id == "comp_apex")
+            # Keep hero operatives unburned at their primary demo targets before the live demo begins.
+            can_burn = not (
+                (op.id == "usr_elena_rostova" and ex.company_id == "comp_apex")
+                or (op.id == "usr_op_viktor" and ex.company_id == "comp_meridian")
+            )
             diff, _ = self._approach_difficulty(ex)
             burn_prob = 0.06 * (0.5 + diff) if can_burn else 0.0
 

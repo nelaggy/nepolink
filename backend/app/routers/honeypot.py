@@ -25,7 +25,7 @@ from app.state import WorldState, get_world_state, pair_key
 router = APIRouter(prefix="/api/honeypot", tags=["honeypot"])
 
 # Targets whose replies are always handled manually by switching persona (never auto-replied).
-MANUAL_REPLY_TARGETS: set[str] = {"usr_dave_miller"}
+MANUAL_REPLY_TARGETS: set[str] = {"usr_dave_miller", "usr_meridian_ceo"}
 
 
 def _reply_delay_seconds(executive_id: str) -> float:
@@ -90,6 +90,13 @@ def _build_cover_opener(op: User, exec_user: User, state: WorldState) -> str:
         if op.operative_profile is not None and op.operative_profile.cover_title.strip()
         else op.title or "industry advisor"
     )
+    if exec_user.id == "usr_meridian_ceo":
+        return (
+            f"Hi {first_name} — loved the keynote (and the leather jacket). "
+            f"GigaSpeed Singapore is spinning up 40,000 rack-scale GPUs and I'd love to discuss "
+            f"export-compliant cluster allocation over dinner in Taipei next week."
+        )
+
     if exec_user.id == "usr_dave_miller":
         return (
             f"Hi {exec_first}! Loved your talk at the SaaS Finance conference — "
@@ -128,6 +135,13 @@ def _build_executive_reply(
         if op.operative_profile is not None and op.operative_profile.cover_title.strip()
         else op.title or "industry peer"
     )
+    if exec_user.id == "usr_meridian_ceo":
+        return (
+            f"Hi {first_name} — loved the keynote (and the leather jacket). "
+            f"GigaSpeed Singapore is spinning up 40,000 rack-scale GPUs and I'd love to discuss "
+            f"export-compliant cluster allocation over dinner in Taipei next week."
+        )
+
     if exec_user.id == "usr_dave_miller":
         peer_role = "SaaS CFO" if "cfo" in cover_title.lower() else cover_title
         return (

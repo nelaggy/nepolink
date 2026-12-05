@@ -21,6 +21,7 @@ export interface CompanyBadgeMeta {
 const CURATED_PORTRAITS: Record<string, { gender: 'women' | 'men'; index: number }> = {
   // Hero personas & Vance family
   usr_chloe_vance: { gender: 'women', index: 44 },
+  usr_op_viktor: { gender: 'women', index: 63 },
   usr_elena_rostova: { gender: 'women', index: 65 },
   usr_dave_miller: { gender: 'men', index: 32 },
   usr_richard_vance: { gender: 'men', index: 52 },

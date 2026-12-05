@@ -221,7 +221,7 @@ def _build_employee_specs() -> dict[str, list[_EmployeeSpec]]:
             _EmployeeSpec("usr_apex_ic1_sales", "Hailey Novak", "Sales Development Rep", 1, "Sales", "Enterprise", "usr_apex_mgr_sales"),
         ],
         "comp_meridian": [
-            _EmployeeSpec("usr_meridian_ceo", "Aris Thorne", "Chief Executive Officer", 6, "Executive", "Executive", None),
+            _EmployeeSpec("usr_meridian_ceo", "Jenson Hwang", "Co-Founder & CEO", 6, "Executive", "Executive", None),
             _EmployeeSpec("usr_meridian_vp_res", "Kieran Walsh", "VP Research", 5, "Research", "Foundation Models", "usr_meridian_ceo"),
             _EmployeeSpec("usr_meridian_vp_inf", "Camille Laurent", "VP Infrastructure", 5, "Engineering", "Training Infra", "usr_meridian_ceo"),
             _EmployeeSpec("usr_priya_nair", "Priya Nair", "Director of Applied AI", 4, "Research", "Alignment & Eval", "usr_meridian_vp_res"),
@@ -282,11 +282,21 @@ def _build_users(rng: random.Random) -> list[User]:
                     insecure_messaging=True,
                 )
             elif spec.level >= 3:
-                exec_signals = ExecutiveSignals(
-                    conferences_per_year=rng.randint(1, 5) if spec.level >= 4 else rng.randint(0, 2),
-                    nda_complaints=rng.randint(0, 4) if spec.level >= 4 else rng.randint(0, 1),
-                    insecure_messaging=rng.random() < (0.45 if spec.level >= 5 else 0.25),
-                )
+                confs = rng.randint(1, 5) if spec.level >= 4 else rng.randint(0, 2)
+                ndas = rng.randint(0, 4) if spec.level >= 4 else rng.randint(0, 1)
+                insec = rng.random() < (0.45 if spec.level >= 5 else 0.25)
+                if spec.id == "usr_meridian_ceo":
+                    exec_signals = ExecutiveSignals(
+                        conferences_per_year=6,
+                        nda_complaints=4,
+                        insecure_messaging=True,
+                    )
+                else:
+                    exec_signals = ExecutiveSignals(
+                        conferences_per_year=confs,
+                        nda_complaints=ndas,
+                        insecure_messaging=insec,
+                    )
 
             users.append(
                 User(
@@ -356,7 +366,7 @@ def _build_users(rng: random.Random) -> list[User]:
     # 8 Honeypot operatives
     operative_specs = [
         ("usr_elena_rostova", "Elena Rostova", "Fractional SaaS CFO", "Enterprise SaaS", 0.92, 0.91, True),
-        ("usr_op_viktor", "Viktor Sorokin", "AI Infrastructure Advisor", "AI Infrastructure", 0.81, 0.86, False),
+        ("usr_op_viktor", "Alicia Wong", "CEO, GigaSpeed Cloud (Singapore)", "AI Infrastructure", 0.95, 0.94, False),
         ("usr_op_nadia", "Nadia Volkov", "FinTech M&A Strategist", "FinTech", 0.88, 0.84, False),
         ("usr_op_julian", "Julian Moreau", "Stealth Venture Partner", "Venture Capital", 0.79, 0.87, False),
         ("usr_op_sloane", "Sloane Mercer", "Enterprise GTM Consultant", "Enterprise SaaS", 0.84, 0.78, False),
@@ -889,13 +899,18 @@ def _build_posts(users: list[User], edges: list[SocialEdge], rng: random.Random)
         author_id = conn_authors[idx % len(conn_authors)]
         add_post(author_id, text, rng.uniform(1.0, 20.0))
 
-    # Include 1 post from Dave Miller (executive) and 22 other stranger posts -> 35 total
+    # Include 1 post from Dave Miller, 1 from Jenson Hwang, and 21 other stranger posts -> 35 total
     add_post(
         "usr_dave_miller",
         "Attending my fourth enterprise finance summit this year — why do SaaS NDAs still take six weeks for redlines?",
         rng.uniform(0.5, 6.0),
     )
-    for idx, text in enumerate(STRANGER_THOUGHT_LEADERSHIP[:22]):
+    add_post(
+        "usr_meridian_ceo",
+        "Thrilled to be back at Meridian AI after a brief 11-day sabbatical. I should have been more careful with my LinkedIn DMs, and I'm deeply grateful to the board for reinstating me. Anyway, who's in Singapore or Taipei next week?",
+        rng.uniform(0.3, 3.0),
+    )
+    for idx, text in enumerate(STRANGER_THOUGHT_LEADERSHIP[:21]):
         author_id = stranger_authors[idx % len(stranger_authors)]
         add_post(author_id, text, rng.uniform(0.2, 25.0))
 
