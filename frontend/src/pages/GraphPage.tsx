@@ -84,7 +84,7 @@ export function GraphPage({ refreshKey = 0 }: GraphPageProps) {
 
   if (loading && !graph) {
     return (
-      <div className="rounded-xl border border-slate-700 bg-slate-900 p-8 text-center font-mono text-sm text-slate-300">
+      <div className="rounded-lg border border-slate-800 bg-slate-900 p-8 text-center font-mono text-xs text-slate-300">
         Constructing weighted NepoRank force graph…
       </div>
     )
@@ -92,7 +92,7 @@ export function GraphPage({ refreshKey = 0 }: GraphPageProps) {
 
   if (error && !graph) {
     return (
-      <div className="rounded-xl border border-rose-500/40 bg-rose-950 p-6 font-mono text-sm text-rose-200">
+      <div className="rounded-lg border border-rose-500/40 bg-rose-950/70 p-6 font-mono text-xs text-rose-200">
         {error}
       </div>
     )

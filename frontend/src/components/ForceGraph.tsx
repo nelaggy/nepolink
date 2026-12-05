@@ -1,4 +1,5 @@
 import * as d3 from 'd3'
+import { X } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type {
   InspectorGraphEdge,
@@ -289,12 +290,13 @@ export function ForceGraph({
 
   return (
     <div className="space-y-4">
-      <div className="rounded-xl border border-slate-700 bg-slate-900 p-4 text-slate-100 shadow-lg">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div className="flex-1 min-w-[240px]">
+      {/* Path to Power Control & Formula Bar */}
+      <section className="rounded-lg border border-slate-800 bg-slate-900 text-slate-100">
+        <div className="flex flex-wrap items-end justify-between gap-4 px-5 py-4">
+          <div className="min-w-[240px] flex-1">
             <label
               htmlFor="path-to-power-select"
-              className="block font-mono text-xs font-semibold uppercase tracking-wider text-emerald-300"
+              className="block font-mono text-[11px] font-semibold uppercase tracking-wider text-emerald-300"
             >
               Path to Power Target
             </label>
@@ -303,14 +305,14 @@ export function ForceGraph({
               <span className="font-semibold text-white">
                 {focusNode?.name ?? focusUserId}
               </span>{' '}
-              minimizing -ln(w)
+              minimizing <code className="font-mono text-slate-300">-ln(w)</code>
             </p>
             <select
               id="path-to-power-select"
               aria-label="Path to Power target"
               value={selectedTargetId}
               onChange={(e) => onSelectTarget(e.target.value)}
-              className="mt-2 w-full max-w-md rounded-lg border border-slate-700 bg-slate-800 px-3 py-2 text-sm text-slate-100 focus:border-emerald-400 focus:outline-none"
+              className="mt-2.5 w-full max-w-md rounded-md border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-slate-100 transition-colors focus:border-emerald-400 focus:outline-none"
             >
               <option value="">Select a target executive or node…</option>
               {targetOptions.map((node) => (
@@ -323,66 +325,74 @@ export function ForceGraph({
           </div>
 
           {pathResult && (
-            <div className="rounded-lg border border-emerald-500/40 bg-emerald-950/50 px-3.5 py-2 font-mono text-xs">
+            <div className="rounded-md border border-emerald-500/35 bg-slate-950 px-4 py-2.5 font-mono text-xs tabular-nums">
               <div className="text-emerald-300">
-                Chain strength: <span className="font-bold">{pathResult.total_strength.toFixed(4)}</span>
+                Chain strength:{' '}
+                <span className="font-semibold text-emerald-200">
+                  {pathResult.total_strength.toFixed(4)}
+                </span>
               </div>
-              <div className="text-slate-300">
-                Total cost (-ln): {pathResult.total_cost.toFixed(4)} ({pathResult.hops.length} hops)
+              <div className="mt-0.5 text-slate-400">
+                Cost (-ln): {pathResult.total_cost.toFixed(4)} · {pathResult.hops.length}{' '}
+                {pathResult.hops.length === 1 ? 'hop' : 'hops'}
               </div>
             </div>
           )}
         </div>
 
-        {isLoadingPath && (
-          <p className="mt-3 font-mono text-xs text-slate-400">Computing shortest weighted path…</p>
-        )}
-        {pathError && (
-          <p className="mt-3 font-mono text-xs text-rose-300">{pathError}</p>
-        )}
-
-        {pathResult && pathResult.hops.length > 0 && (
-          <div className="mt-4 rounded-lg border border-slate-800 bg-slate-950/70 p-3">
-            <p className="font-mono text-[11px] uppercase tracking-wider text-slate-400">
-              Hop-by-hop formula breakdown
-            </p>
-            <p className="mt-2 font-mono text-xs text-emerald-300">
-              {pathResult.hops
-                .map(
-                  (hop, idx) =>
-                    `${idx + 1}. ${hop.from_name} → ${hop.to_name} (${hop.relationship_label}): ${hop.weight.toFixed(2)} × ${formatFamFactor(hop.fam_factor)}`
-                )
-                .join('  |  ')}
-            </p>
+        {(isLoadingPath || pathError || (pathResult && pathResult.hops.length > 0)) && (
+          <div className="border-t border-slate-800 bg-slate-950 px-5 py-3">
+            {isLoadingPath && (
+              <p className="font-mono text-xs text-slate-400">Computing shortest weighted path…</p>
+            )}
+            {pathError && (
+              <p className="font-mono text-xs text-rose-300">{pathError}</p>
+            )}
+            {pathResult && pathResult.hops.length > 0 && (
+              <div>
+                <p className="font-mono text-[10px] uppercase tracking-wider text-slate-500">
+                  Hop-by-hop formula breakdown
+                </p>
+                <p className="mt-1.5 overflow-x-auto font-mono text-xs leading-relaxed tabular-nums text-emerald-300">
+                  {pathResult.hops
+                    .map(
+                      (hop, idx) =>
+                        `${idx + 1}. ${hop.from_name} → ${hop.to_name} (${hop.relationship_label}): ${hop.weight.toFixed(2)} × ${formatFamFactor(hop.fam_factor)}`
+                    )
+                    .join('  |  ')}
+                </p>
+              </div>
+            )}
           </div>
         )}
-      </div>
+      </section>
 
-      <div className="relative overflow-hidden rounded-xl border border-slate-700 bg-slate-950 shadow-lg">
-        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 bg-slate-900/80 px-4 py-2.5 font-mono text-[11px] text-slate-300">
-          <div className="flex flex-wrap items-center gap-4">
+      {/* Force Graph Viewport */}
+      <section className="overflow-hidden rounded-lg border border-slate-800 bg-slate-950">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 bg-slate-900 px-4 py-2.5 font-mono text-[11px] text-slate-300">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5">
             <span className="inline-flex items-center gap-1.5">
-              <span className="inline-block h-2.5 w-4 rounded-xs bg-red-600" />
-              Verified family (blood-red)
+              <span className="inline-block h-2 w-3.5 rounded-[2px] bg-red-600" />
+              Verified family
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <span className="inline-block h-0 w-4 border-t-2 border-dashed border-amber-500" />
+              <span className="inline-block h-0 w-3.5 border-t-2 border-dashed border-amber-500" />
               Unverified family
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <span className="inline-block h-0 w-4 border-t-2 border-dashed border-slate-400" />
+              <span className="inline-block h-0 w-3.5 border-t-2 border-dashed border-slate-400" />
               Rotting tie
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <span className="inline-block h-3 w-3 rounded-full border-2 border-amber-500 bg-slate-800" />
+              <span className="inline-block h-2.5 w-2.5 rounded-full border-2 border-amber-500 bg-slate-800" />
               Certified Nepo
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <span className="inline-block h-3 w-3 rounded-full bg-rose-500" />
-              Operative (+)
+              <span className="inline-block h-2.5 w-2.5 rounded-full bg-rose-500" />
+              Operative
             </span>
           </div>
-          <span className="text-slate-400">Scroll to zoom · Drag nodes or canvas</span>
+          <span className="text-slate-500">Scroll to zoom · Drag nodes</span>
         </div>
 
         <svg
@@ -396,25 +406,34 @@ export function ForceGraph({
         </svg>
 
         {selectedNode && (
-          <div className="border-t border-slate-800 bg-slate-900/95 px-4 py-3 font-mono text-xs text-slate-200">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <div>
-                <span className="font-semibold text-white">{selectedNode.name}</span> —{' '}
-                {selectedNode.title}
+          <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-800 bg-slate-900 px-4 py-3 font-mono text-xs text-slate-200">
+            <div className="min-w-0">
+              <span className="font-semibold text-white">{selectedNode.name}</span>
+              <span className="text-slate-400">
+                {' '}
+                — {selectedNode.title}
                 {selectedNode.company_name ? ` · ${selectedNode.company_name}` : ''}
-              </div>
-              <div className="flex flex-wrap items-center gap-3 text-emerald-300">
-                <span>NepoScore: {selectedNode.nepo_score.toFixed(1)}</span>
-                <span>Rank #{selectedNode.global_rank}</span>
-                {selectedNode.within_company_influence !== null && (
-                  <span>Company PR: {selectedNode.within_company_influence.toFixed(2)}</span>
-                )}
-                {selectedNode.elo !== null && <span>Elo: {selectedNode.elo.toFixed(1)}</span>}
-              </div>
+              </span>
+            </div>
+            <div className="flex flex-wrap items-center gap-3 tabular-nums text-emerald-300">
+              <span>NepoScore: {selectedNode.nepo_score.toFixed(1)}</span>
+              <span>Rank #{selectedNode.global_rank}</span>
+              {selectedNode.within_company_influence !== null && (
+                <span>Company PR: {selectedNode.within_company_influence.toFixed(2)}</span>
+              )}
+              {selectedNode.elo !== null && <span>Elo: {selectedNode.elo.toFixed(1)}</span>}
+              <button
+                type="button"
+                onClick={() => setSelectedNode(null)}
+                aria-label="Clear selected node"
+                className="ml-1 inline-flex h-5 w-5 cursor-pointer items-center justify-center rounded text-slate-400 hover:bg-slate-800 hover:text-white"
+              >
+                <X className="h-3.5 w-3.5" aria-hidden="true" />
+              </button>
             </div>
           </div>
         )}
-      </div>
+      </section>
     </div>
   )
 }

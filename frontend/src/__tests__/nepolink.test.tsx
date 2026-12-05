@@ -82,8 +82,9 @@ const WEIGHT_BREAKDOWN_STRANGER = {
   is_rotting: false,
 }
 
-function makeFeed(userId: string, inspector: boolean) {
+function makeFeed(userId: string, inspector: boolean, state: MockState) {
   const chloePosts = [
+    ...state.createdPosts.filter((p) => p.author_id === 'usr_chloe_vance'),
     {
       id: 'post_uncle_1',
       author_id: 'usr_uncle_stripe',
@@ -123,6 +124,7 @@ function makeFeed(userId: string, inspector: boolean) {
   ]
 
   const davePosts = [
+    ...state.createdPosts.filter((p) => p.author_id === 'usr_dave_miller'),
     {
       id: 'post_dave_peer',
       author_id: 'usr_apex_ceo',
@@ -144,6 +146,7 @@ function makeFeed(userId: string, inspector: boolean) {
   ]
 
   const elenaPosts = [
+    ...state.createdPosts.filter((p) => p.author_id === 'usr_elena_rostova'),
     {
       id: 'post_elena_1',
       author_id: 'usr_dave_miller',
@@ -165,7 +168,7 @@ function makeFeed(userId: string, inspector: boolean) {
   ]
 
   const rotNudges =
-    userId === 'usr_chloe_vance'
+    userId === 'usr_chloe_vance' && !state.priyaHealed
       ? [
           {
             edge_id: 'edge_priya',
@@ -262,11 +265,52 @@ function makeJobs(userId: string, inspector: boolean) {
   }
 }
 
+interface MockMessage {
+  id: string
+  sender_id: string
+  sender_name: string
+  recipient_id: string
+  content: string
+  timestamp: string
+}
+
+interface MockThread {
+  edge_id: string
+  owner_id: string
+  partner_id: string
+  partner_name: string
+  partner_title: string
+  partner_company: string | null
+  relationship_label: string
+  is_rotting: boolean
+  is_verified_family: boolean
+  edge_strength: number
+  fam_factor: number
+  messages: MockMessage[]
+}
+
+interface MockCreatedPost {
+  id: string
+  author_id: string
+  author_name: string
+  author_title: string
+  author_company: string | null
+  author_certified_nepo: boolean
+  content: string
+  timestamp: string
+  relationship_tag: string
+}
+
 interface MockState {
   familyClaimStatus: 'unverified' | 'verified' | 'rejected'
   elenaElo: number
   daveElo: number
   approachedDave: boolean
+  priyaHealed: boolean
+  nextMessageSeq: number
+  nextPostSeq: number
+  createdPosts: MockCreatedPost[]
+  threads: MockThread[]
   ledgerEntries: Array<{
     match_id: string
     timestamp: string
@@ -288,6 +332,58 @@ function createInitialMockState(): MockState {
     elenaElo: 1642.0,
     daveElo: 1588.0,
     approachedDave: false,
+    priyaHealed: false,
+    nextMessageSeq: 1,
+    nextPostSeq: 1,
+    createdPosts: [],
+    threads: [
+      {
+        edge_id: 'edge_priya',
+        owner_id: 'usr_chloe_vance',
+        partner_id: 'usr_priya_nair',
+        partner_name: 'Priya Nair',
+        partner_title: 'Product Manager',
+        partner_company: 'Meridian AI',
+        relationship_label: 'fading colleague',
+        is_rotting: true,
+        is_verified_family: false,
+        edge_strength: 0.34,
+        fam_factor: 1.0,
+        messages: [
+          {
+            id: 'msg_priya_1',
+            sender_id: 'usr_priya_nair',
+            sender_name: 'Priya Nair',
+            recipient_id: 'usr_chloe_vance',
+            content: 'Let us catch up after the Q1 roadmap review!',
+            timestamp: '2026-03-04T16:00:00Z',
+          },
+        ],
+      },
+      {
+        edge_id: 'edge_uncle',
+        owner_id: 'usr_chloe_vance',
+        partner_id: 'usr_uncle_stripe',
+        partner_name: 'Richard Vance',
+        partner_title: 'VP Engineering',
+        partner_company: 'Stripe',
+        relationship_label: 'close family',
+        is_rotting: false,
+        is_verified_family: true,
+        edge_strength: 0.91,
+        fam_factor: 1.25,
+        messages: [
+          {
+            id: 'msg_uncle_1',
+            sender_id: 'usr_uncle_stripe',
+            sender_name: 'Richard Vance',
+            recipient_id: 'usr_chloe_vance',
+            content: 'Dinner Sunday? Let us talk about the Stripe team.',
+            timestamp: '2026-04-01T15:00:00Z',
+          },
+        ],
+      },
+    ],
     ledgerEntries: [
       {
         match_id: 'match_hist_001',
@@ -559,7 +655,152 @@ function createFetchMock(state: MockState) {
 
     if (path === '/api/feed' && method === 'GET') {
       const userId = url.searchParams.get('user_id') ?? 'usr_chloe_vance'
-      return jsonResponse(makeFeed(userId, inspector))
+      return jsonResponse(makeFeed(userId, inspector, state))
+    }
+
+    if (path === '/api/feed/posts' && method === 'POST') {
+      const body = init?.body ? JSON.parse(String(init.body)) : {}
+      const authorId: string = body.author_id ?? 'usr_chloe_vance'
+      const account =
+        ACCOUNTS_PUBLIC.accounts.find((a) => a.id === authorId) ?? ACCOUNTS_PUBLIC.accounts[0]
+      const created: MockCreatedPost = {
+        id: `post_live_${state.nextPostSeq++}`,
+        author_id: account.id,
+        author_name: account.name,
+        author_title: account.title,
+        author_company: account.company,
+        author_certified_nepo: account.certified_nepo,
+        content: String(body.content ?? ''),
+        timestamp: '2026-04-02T15:00:00Z',
+        relationship_tag: 'you',
+      }
+      state.createdPosts = [created, ...state.createdPosts]
+      return jsonResponse(
+        inspector
+          ? {
+              ...created,
+              rank_position: 1,
+              edge_strength: 1.0,
+              weight_breakdown: WEIGHT_BREAKDOWN_UNCLE,
+            }
+          : created,
+        201
+      )
+    }
+
+    if (path === '/api/messages/threads' && method === 'GET') {
+      const userId = url.searchParams.get('user_id') ?? 'usr_chloe_vance'
+      const userThreads = state.threads
+        .filter((t) => t.owner_id === userId)
+        .map((t) => {
+          const lastMsg = t.messages[t.messages.length - 1]
+          return {
+            edge_id: t.edge_id,
+            partner_id: t.partner_id,
+            partner_name: t.partner_name,
+            partner_title: t.partner_title,
+            partner_company: t.partner_company,
+            relationship_label: t.relationship_label,
+            last_message_preview: lastMsg?.content ?? '',
+            last_message_at: lastMsg?.timestamp ?? null,
+            message_count: t.messages.length,
+            is_rotting: t.is_rotting,
+            is_verified_family: t.is_verified_family,
+            ...(inspector
+              ? {
+                  edge_strength: t.edge_strength,
+                  fam_factor: t.fam_factor,
+                  sentiment_polarity: 1.05,
+                  formality_a_to_b: 0.25,
+                  formality_b_to_a: 0.28,
+                  reciprocity_ratio: 0.9,
+                }
+              : {}),
+          }
+        })
+      return jsonResponse({ user_id: userId, threads: userThreads })
+    }
+
+    if (path.startsWith('/api/messages/threads/') && method === 'GET') {
+      const edgeId = decodeURIComponent(path.replace('/api/messages/threads/', ''))
+      const userId = url.searchParams.get('user_id') ?? 'usr_chloe_vance'
+      const thread = state.threads.find((t) => t.edge_id === edgeId)
+      if (!thread) {
+        return jsonResponse({ detail: 'Thread not found' }, 404)
+      }
+      return jsonResponse({
+        edge_id: thread.edge_id,
+        user_id: userId,
+        partner_id: thread.partner_id,
+        partner_name: thread.partner_name,
+        partner_title: thread.partner_title,
+        partner_company: thread.partner_company,
+        relationship_label: thread.relationship_label,
+        is_rotting: thread.is_rotting,
+        is_verified_family: thread.is_verified_family,
+        messages: thread.messages,
+        ...(inspector
+          ? {
+              edge_strength: thread.edge_strength,
+              weight_breakdown: WEIGHT_BREAKDOWN_UNCLE,
+            }
+          : {}),
+      })
+    }
+
+    if (path === '/api/messages/send' && method === 'POST') {
+      const body = init?.body ? JSON.parse(String(init.body)) : {}
+      const senderId: string = body.sender_id ?? 'usr_chloe_vance'
+      const recipientId: string = body.recipient_id ?? 'usr_priya_nair'
+      const content: string = String(body.content ?? '')
+      const senderAccount = ACCOUNTS_PUBLIC.accounts.find((a) => a.id === senderId)
+      let thread = state.threads.find(
+        (t) => t.owner_id === senderId && t.partner_id === recipientId
+      )
+      if (!thread) {
+        const partnerAccount = ACCOUNTS_PUBLIC.accounts.find((a) => a.id === recipientId)
+        thread = {
+          edge_id: `edge_new_${recipientId}`,
+          owner_id: senderId,
+          partner_id: recipientId,
+          partner_name: partnerAccount?.name ?? recipientId,
+          partner_title: partnerAccount?.title ?? 'Colleague',
+          partner_company: partnerAccount?.company ?? null,
+          relationship_label: 'new connection',
+          is_rotting: false,
+          is_verified_family: false,
+          edge_strength: 0.25,
+          fam_factor: 1.0,
+          messages: [],
+        }
+        state.threads = [thread, ...state.threads]
+      }
+      const before = thread.edge_strength
+      const newMessage: MockMessage = {
+        id: `msg_live_${state.nextMessageSeq++}`,
+        sender_id: senderId,
+        sender_name: senderAccount?.name ?? senderId,
+        recipient_id: recipientId,
+        content,
+        timestamp: '2026-04-02T15:10:00Z',
+      }
+      thread.messages = [...thread.messages, newMessage]
+      thread.is_rotting = false
+      thread.edge_strength = Math.min(1, Number((before + 0.14).toFixed(2)))
+      if (recipientId === 'usr_priya_nair') {
+        state.priyaHealed = true
+      }
+      return jsonResponse({
+        edge_id: thread.edge_id,
+        message: newMessage,
+        is_rotting: false,
+        ...(inspector
+          ? {
+              edge_strength_before: before,
+              edge_strength_after: thread.edge_strength,
+            }
+          : {}),
+      })
     }
 
     if (path === '/api/jobs' && method === 'GET') {
@@ -783,15 +1024,18 @@ describe('NepoLink Frontend — Public Score-Free Mode & Inspector Mode', () => 
   })
 
   describe('1. Score-Free Public Mode (Default)', () => {
-    it('renders NepoLink navbar, Feed/Jobs/Profile tabs, persona switcher, and score-free footer', async () => {
+    it('renders NepoLink navbar, Home/Jobs/Messaging/Profile tabs, persona switcher, and score-free footer', async () => {
       render(<App />)
 
       expect(screen.getByRole('heading', { name: 'NepoLink' })).toBeInTheDocument()
-      expect(screen.getByText('There are no scores here. We would never.')).toBeInTheDocument()
+      expect(
+        within(screen.getByRole('contentinfo')).getByText('There are no scores here. We would never.')
+      ).toBeInTheDocument()
 
       const nav = screen.getByRole('navigation')
-      expect(within(nav).getByRole('button', { name: /Feed/i })).toBeInTheDocument()
+      expect(within(nav).getByRole('button', { name: /Home/i })).toBeInTheDocument()
       expect(within(nav).getByRole('button', { name: /Jobs/i })).toBeInTheDocument()
+      expect(within(nav).getByRole('button', { name: /Messaging/i })).toBeInTheDocument()
       expect(within(nav).getByRole('button', { name: /Profile/i })).toBeInTheDocument()
 
       // Persona switcher includes all 3 hero personas
@@ -800,6 +1044,58 @@ describe('NepoLink Frontend — Public Score-Free Mode & Inspector Mode', () => 
       expect(optionText).toContain('Chloe Vance')
       expect(optionText).toContain('Elena Rostova')
       expect(optionText).toContain('Dave Miller')
+    })
+
+    it('Chloe Vance: live Messaging opens a thread and sends a message cleanly in score-free mode', async () => {
+      const user = userEvent.setup()
+      render(<App />)
+
+      await screen.findByText(/Richard Vance/)
+
+      // Expand the persistent Messaging drawer and open Priya Nair's thread
+      const drawer = screen.getByRole('complementary', { name: /Messaging drawer/i })
+      const expandBtn = within(drawer).getByRole('button', { name: /Expand messaging/i })
+      await user.click(expandBtn)
+
+      const priyaThreadBtn = await within(drawer).findByRole('button', { name: /Priya Nair/i })
+      await user.click(priyaThreadBtn)
+
+      const chatWindow = await screen.findByRole('region', {
+        name: /Conversation with Priya Nair/i,
+      })
+      await within(chatWindow).findByText(/Let us catch up after the Q1 roadmap review!/i)
+
+      const composer = within(chatWindow).getByRole('textbox', { name: /Message Priya Nair/i })
+      await user.type(composer, 'Coffee next Tuesday? Would love to catch up!')
+      await user.click(within(chatWindow).getByRole('button', { name: /^Send$/i }))
+
+      await waitFor(() => {
+        const sendCall = fetchMock.mock.calls.find(([reqUrl, init]) => {
+          const u = typeof reqUrl === 'string' ? reqUrl : reqUrl.toString()
+          return (
+            u.includes('/api/messages/send') &&
+            (init?.method ?? 'GET').toUpperCase() === 'POST'
+          )
+        })
+        expect(sendCall).toBeDefined()
+        const body = JSON.parse(String(sendCall![1]?.body))
+        expect(body).toEqual({
+          sender_id: 'usr_chloe_vance',
+          recipient_id: 'usr_priya_nair',
+          content: 'Coffee next Tuesday? Would love to catch up!',
+        })
+      })
+
+      await within(chatWindow).findByText(/Coffee next Tuesday\? Would love to catch up!/i)
+      expectZeroScoresInPublicUI()
+
+      // Navigating to the full Messaging tab hides the floating MessagingDrawer
+      await clickNavTab(user, /Messaging/i)
+      expect(
+        screen.queryByRole('complementary', { name: /Messaging drawer/i })
+      ).not.toBeInTheDocument()
+      await screen.findByRole('textbox', { name: /Write a message to/i })
+      expectZeroScoresInPublicUI()
     })
 
     it('Chloe Vance: renders strength-ordered feed, Fading Ties card, and hides Honeypot tab', async () => {
@@ -831,11 +1127,15 @@ describe('NepoLink Frontend — Public Score-Free Mode & Inspector Mode', () => 
       await screen.findByText(/Richard Vance/)
       await clickNavTab(user, /Jobs/i)
 
-      await screen.findByText(/Senior Product Engineer/)
+      await screen.findByRole('heading', { name: /Senior Product Engineer/i })
       expect(
-        screen.getByText(/3 connections at Stripe\. The VP owes you a favor\. Your cousin in Design vouches for you\./i)
-      ).toBeInTheDocument()
-      expect(screen.getByText(/No one here knows you\. Good luck with the portal\./i)).toBeInTheDocument()
+        screen.getAllByText(
+          /3 connections at Stripe\. The VP owes you a favor\. Your cousin in Design vouches for you\./i
+        ).length
+      ).toBeGreaterThanOrEqual(1)
+      expect(
+        screen.getAllByText(/No one here knows you\. Good luck with the portal\./i).length
+      ).toBeGreaterThanOrEqual(1)
 
       // Stripe ranks above Vanguard Bio
       const bodyText = document.body.textContent ?? ''
@@ -854,7 +1154,7 @@ describe('NepoLink Frontend — Public Score-Free Mode & Inspector Mode', () => 
       await screen.findByText(/Richard Vance/)
       await clickNavTab(user, /Profile/i)
 
-      await screen.findByText(/Certified Nepo/i)
+      expect((await screen.findAllByText(/Certified Nepo/i)).length).toBeGreaterThanOrEqual(1)
       expect(screen.queryByRole('heading', { name: /skills/i })).not.toBeInTheDocument()
       expect(screen.queryByRole('heading', { name: /endorsements/i })).not.toBeInTheDocument()
 
@@ -1038,15 +1338,15 @@ describe('NepoLink Frontend — Public Score-Free Mode & Inspector Mode', () => 
 
       // Jobs: nepo_fit pill (anchor + sponsors)
       await clickNavTab(user, /Jobs/i)
-      await screen.findByText(/nepo_fit/i)
-      expect(screen.getByText(/1\.42/)).toBeInTheDocument()
-      expect(screen.getByText(/anchor/i)).toBeInTheDocument()
-      expect(screen.getByText(/sponsors/i)).toBeInTheDocument()
+      expect((await screen.findAllByText(/nepo_fit/i)).length).toBeGreaterThanOrEqual(1)
+      expect(screen.getAllByText(/1\.42/).length).toBeGreaterThanOrEqual(1)
+      expect(screen.getAllByText(/anchor/i).length).toBeGreaterThanOrEqual(1)
+      expect(screen.getAllByText(/sponsors/i).length).toBeGreaterThanOrEqual(1)
 
       // Profile: NepoScore pill
       await clickNavTab(user, /Profile/i)
-      await screen.findByText(/NepoScore/i)
-      expect(screen.getByText(/87\.4/)).toBeInTheDocument()
+      expect((await screen.findAllByText(/NepoScore/i)).length).toBeGreaterThanOrEqual(1)
+      expect(screen.getAllByText(/87\.4/).length).toBeGreaterThanOrEqual(1)
     })
 
     it('Honeypot in Inspector Mode (as Elena) reveals Op Elo, Target Elo, E_o, K, and the Match Ledger table', async () => {
@@ -1124,11 +1424,8 @@ describe('NepoLink Frontend — Public Score-Free Mode & Inspector Mode', () => 
         expect(graphCall).toBeDefined()
       })
 
-      const svg = await waitFor(() => {
-        const el = document.querySelector('svg')
-        expect(el).not.toBeNull()
-        return el as SVGSVGElement
-      })
+      const main = screen.getByRole('main')
+      const svg = await within(main).findByRole('img', { name: /force graph/i })
 
       await waitFor(() => {
         expect(svg.querySelectorAll('circle').length).toBeGreaterThanOrEqual(3)
