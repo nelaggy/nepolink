@@ -239,7 +239,7 @@ class HoneypotEngine:
         return ApproachProspect.DIFFICULT
 
     def _pairing_prob(self, operative: User, executive: User, ind_sim: float) -> float:
-        """Compute matchmaking pairing probability using industry, cover appeal, and Elo fairness."""
+        """Compute matchmaking pairing probability using industry, cover appeal, Elo fairness, and target stakes."""
         if ind_sim <= 0.0 or operative.operative_profile is None:
             return 0.0
         r_op = self.ratings.get(operative.id, ELO_INITIAL_RATING)
@@ -249,7 +249,31 @@ class HoneypotEngine:
             0.55 * operative.operative_profile.attractiveness
             + 0.45 * operative.operative_profile.cover_sophistication
         )
-        return ind_sim * op_appeal * elo_fairness
+        # Access & leak-plausibility signals shape how preferentially an exec is targeted (not their Elo).
+        nepo_score = self.nepo_scores.get(executive.id, 0.0)
+        k_stakes = compute_k_stakes(executive, nepo_score)
+        stakes_norm = (k_stakes - ELO_K_BASE) / max(1.0, ELO_K_RANGE)
+        leak_norm = _leak_plausibility(executive.executive_signals)
+        target_priority = 0.40 + 0.35 * stakes_norm + 0.55 * leak_norm
+
+        # Plausible functional cover alignment (e.g., SaaS CFO cover -> Finance executive)
+        cover_lower = operative.operative_profile.cover_title.lower()
+        dept_lower = (executive.department or "").lower()
+        title_lower = executive.title.lower()
+        role_alignment = 1.0
+        if (
+            ("cfo" in cover_lower or "finance" in cover_lower)
+            and ("finance" in dept_lower or "finance" in title_lower or "cfo" in title_lower)
+        ) or (
+            ("cto" in cover_lower or "eng" in cover_lower)
+            and ("eng" in dept_lower or "eng" in title_lower or "cto" in title_lower)
+        ) or (
+            ("sales" in cover_lower or "cro" in cover_lower)
+            and ("sales" in dept_lower or "sales" in title_lower or "revenue" in title_lower)
+        ):
+            role_alignment = 1.45
+
+        return min(1.0, ind_sim * op_appeal * elo_fairness * target_priority * role_alignment)
 
     def _build_dossier(
         self,
